@@ -19,6 +19,7 @@ export default function Buscador({ estudios }) {
   const [total, setTotal] = useState(estudios.length);
   const [fuente, setFuente] = useState('local');
   const [actualizado, setActualizado] = useState('');
+  const [reintentos, setReintentos] = useState(0);
 
   const temas = [...new Set(estudios.flatMap((e) => e.temas))].sort();
   const anios = [...new Set(estudios.map((e) => e.anio))].sort((a, b) => b - a);
@@ -67,10 +68,16 @@ export default function Buscador({ estudios }) {
         setVisibles(filtrados);
         setTotal(filtrados.length);
         setFuente('local');
+        // La API gratuita duerme tras 15 min y tarda en despertar:
+        // reintenta sola unas veces para pasar a modo API en vivo
+        // sin que el visitante tenga que escribir algo.
+        if (reintentos < 4) {
+          setTimeout(() => setReintentos((r) => r + 1), 7000);
+        }
       }
     }, 300);
     return () => clearTimeout(id);
-  }, [texto, tema, tipo, poblacion, respaldoMin, anioDesde, orden]);
+  }, [texto, tema, tipo, poblacion, respaldoMin, anioDesde, orden, reintentos]);
 
   function limpiar() {
     setTexto(''); setTema(''); setTipo(''); setPoblacion('');
