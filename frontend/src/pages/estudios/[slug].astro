@@ -80,7 +80,7 @@ const revision = e.resumen_estado === 'aprobado'
       {e.resumen ? (
         <>
           <section class="tarjeta bloque">
-            <h2><Icon nombre="libro" tamano={20} /> Resumen en español</h2>
+            <h2><Icon nombre="libro" tamano={20} /> Resumen estructurado</h2>
             <span class={`revision ${revision.clase}`}><Icon nombre={revision.icono} tamano={14} /> {revision.texto}</span>
             <p style="margin-top:10px">Generado solo desde el abstract publicado; cada número se validó contra la fuente. Verifica siempre en PubMed antes de aplicar cualquier conclusión.</p>
             {Object.keys(e.resumen.datos_clave ?? {}).length > 0 && (
@@ -115,7 +115,7 @@ const revision = e.resumen_estado === 'aprobado'
               <p>{b.texto}</p>
             </section>
           ))}
-          <p><em>El resumen en español de este estudio aún no se genera; arriba está el abstract original por secciones.</em></p>
+          <p><em>El resumen estructurado de este estudio aún no se genera; arriba está el abstract original por secciones.</em></p>
         </>
       )}
       {e.pmid === '41343037' && (
