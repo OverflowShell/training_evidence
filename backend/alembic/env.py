@@ -17,7 +17,13 @@ if config.config_file_name is not None:
     fileConfig(config.config_file_name)
 
 if os.environ.get("DATABASE_URL"):
-    config.set_main_option("sqlalchemy.url", os.environ["DATABASE_URL"])
+    url = os.environ["DATABASE_URL"]
+    # Neon entrega postgresql://...; el proyecto usa psycopg 3.
+    if url.startswith("postgresql://"):
+        url = "postgresql+psycopg://" + url.removeprefix("postgresql://")
+    elif url.startswith("postgres://"):
+        url = "postgresql+psycopg://" + url.removeprefix("postgres://")
+    config.set_main_option("sqlalchemy.url", url)
 
 target_metadata = Base.metadata
 

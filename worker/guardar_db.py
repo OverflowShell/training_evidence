@@ -28,6 +28,11 @@ URL = os.environ.get(
     "DATABASE_URL",
     "postgresql+psycopg://evidencia:cambia-esta-clave@localhost:5432/evidencia",
 )
+# Neon entrega postgresql://...; el proyecto usa psycopg 3.
+if URL.startswith("postgresql://"):
+    URL = "postgresql+psycopg://" + URL.removeprefix("postgresql://")
+elif URL.startswith("postgres://"):
+    URL = "postgresql+psycopg://" + URL.removeprefix("postgres://")
 DATOS = Path(__file__).parent / "data" / "estudios.json"
 
 
