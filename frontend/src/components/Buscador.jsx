@@ -45,12 +45,16 @@ export default function Buscador({ estudios }) {
           anio_desde: String(anioDesde),
           limite: '500',
         });
-        const r = await fetch(`${API}/api/studies?${params}`);
+        const ctrl = new AbortController();
+        const limite = setTimeout(() => ctrl.abort(), 20000);
+        const r = await fetch(`${API}/api/studies?${params}`, { signal: ctrl.signal });
+        clearTimeout(limite);
         if (!r.ok) throw new Error('API no disponible');
         const datos = await r.json();
         setVisibles(datos.estudios);
         setTotal(datos.total);
         setFuente('api');
+        setReintentos(0);
       } catch {
         const t = texto.toLowerCase();
         let filtrados = estudios.filter((e) => {
@@ -67,12 +71,15 @@ export default function Buscador({ estudios }) {
         else filtrados.sort((a, b) => b.anio - a.anio || b.puntaje - a.puntaje);
         setVisibles(filtrados);
         setTotal(filtrados.length);
-        setFuente('local');
-        // La API gratuita duerme tras 15 min y tarda en despertar:
-        // reintenta sola unas veces para pasar a modo API en vivo
-        // sin que el visitante tenga que escribir algo.
-        if (reintentos < 4) {
-          setTimeout(() => setReintentos((r) => r + 1), 7000);
+        // La API gratuita duerme tras 15 min sin tráfico y despertar
+        // puede tomar ~1 minuto: reintenta sola cada 10 s hasta 18
+        // veces (3 min) para pasar a modo API en vivo sin que el
+        // visitante tenga que escribir algo.
+        if (reintentos < 18) {
+          setFuente('despertando');
+          setTimeout(() => setReintentos((r) => r + 1), 10000);
+        } else {
+          setFuente('local');
         }
       }
     }, 300);
@@ -148,7 +155,7 @@ export default function Buscador({ estudios }) {
         </div>
         <p className="estado-busqueda">
           <span><Icono nombre="libro" tamano={14} /> {total} estudios</span>
-          <span><Icono nombre="base" tamano={14} /> {fuente === 'api' ? 'Buscando en la API en vivo (acepta español)' : 'Modo local: la API no responde'}</span>
+          <span><Icono nombre="base" tamano={14} /> {fuente === 'api' ? 'Buscando en la API en vivo (acepta español)' : fuente === 'despertando' ? 'Despertando la API, puede tardar ~1 minuto…' : 'Modo local: la API no responde'}</span>
           {actualizado && <span><Icono nombre="reloj" tamano={14} /> Colección actualizada el {actualizado}</span>}
         </p>
       </div>
