@@ -12,7 +12,7 @@ name: Actualizar estudios
 
 on:
   schedule:
-    - cron: "0 11 * * *"  # diario 11:00 UTC = 06:00 en Lima
+    - cron: "17 11 * * *"  # diario 11:00 UTC = 06:00 en Lima
   workflow_dispatch: {}    # también se puede correr a mano
 
 permissions:
@@ -22,9 +22,9 @@ jobs:
   actualizar:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
