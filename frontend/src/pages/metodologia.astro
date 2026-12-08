@@ -1,0 +1,78 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Icon from '../components/Icon.astro';
+
+const escala = [
+  { tipo: 'Metaanálisis', puntos: 40, clase: 'alto' },
+  { tipo: 'Revisión sistemática', puntos: 35, clase: 'alto' },
+  { tipo: 'Ensayo controlado aleatorizado', puntos: 25, clase: 'medio' },
+  { tipo: 'Ensayo clínico', puntos: 20, clase: 'medio' },
+  { tipo: 'Revisión narrativa', puntos: 10, clase: 'bajo' },
+  { tipo: 'Otros tipos', puntos: 5, clase: 'bajo' },
+];
+---
+<Layout titulo="Metodología | Evidencia de Ejercicio" descripcion="Cómo se recopilan los estudios, cómo se calcula el puntaje de respaldo y qué limitaciones tiene este sitio.">
+  <h1 class="seccion-titulo" style="margin-top:0"><Icon nombre="ciencia" tamano={26} /> Cómo funciona este sitio</h1>
+
+  <section class="tarjeta bloque">
+    <h2><Icon nombre="base" tamano={20} /> De dónde salen los estudios</h2>
+    <p>
+      Un programa en Python consulta cada día la API pública de PubMed buscando estudios de
+      entrenamiento de fuerza: hipertrofia, fuerza, volumen, frecuencia, cargas, descanso,
+      proximidad al fallo y ejercicios específicos. Los estudios se deduplican por DOI/PMID y
+      pasan un filtro de relevancia que excluye reportes de caso y series quirúrgicas antes de
+      publicarse. En fases siguientes se sumarán Europe PMC, OpenAlex y Crossref para enriquecer
+      cada ficha.
+    </p>
+  </section>
+
+  <section class="tarjeta bloque">
+    <h2><Icon nombre="escudo" tamano={20} /> Por qué puedes confiar en los datos de cada ficha</h2>
+    <p>
+      El título, los autores, la revista, el año y el tipo de estudio se copian directamente de
+      PubMed durante la ingesta; nunca se escriben a mano. Si PubMed corrige o retracta un
+      estudio, la ficha lo refleja en la siguiente actualización y las retractaciones se marcan
+      con una alerta visible.
+    </p>
+  </section>
+
+  <section class="tarjeta bloque">
+    <h2><Icon nombre="medidor" tamano={20} /> El puntaje de respaldo</h2>
+    <p>
+      Cada estudio recibe un puntaje transparente según su diseño. Mide la solidez de la
+      evidencia, no si el resultado te conviene: un estudio con puntaje bajo puede ser
+      interesante, pero sus conclusiones deben tomarse con más cautela.
+    </p>
+    <div style="display:grid;gap:8px;margin-top:12px">
+      {escala.map((f) => (
+        <div style="display:flex;align-items:center;gap:12px">
+          <span style="flex:1">{f.tipo}</span>
+          <span class="medidor" style="flex:2;margin:0"><div style={`width:${(f.puntos / 40) * 100}%;background:var(--${f.clase})`}></div></span>
+          <strong style="width:52px;text-align:right">{f.puntos}/40</strong>
+        </div>
+      ))}
+    </div>
+    <p style="margin-top:12px">Los estudios con respaldo de 35 o más se revisan a mano antes de marcar su resumen como aprobado. Los preprints, cuando se incluyan, se etiquetarán como “sin revisión por pares todavía”.</p>
+  </section>
+
+  <section class="tarjeta bloque">
+    <h2><Icon nombre="libro" tamano={20} /> Cómo se generan los resúmenes</h2>
+    <p>
+      Cada resumen se construye solo desde el abstract publicado, con campos fijos: objetivo,
+      entrenamiento aplicado, población, resultados, conclusión, aplicación práctica y
+      limitaciones. Cada número del resumen se valida contra la fuente; si un número no aparece
+      en el abstract, el resumen se rechaza. Lo que el abstract no reporta se escribe como “No
+      reportado en el resumen”, nunca se inventa. El abstract original completo queda visible en
+      cada ficha para verificarlo.
+    </p>
+  </section>
+
+  <section class="tarjeta bloque">
+    <h2><Icon nombre="limitaciones" tamano={20} /> Limitaciones</h2>
+    <p>
+      Los resúmenes se basan en el abstract publicado; no sustituyen la lectura del artículo
+      completo. Este sitio es educativo y no ofrece consejo médico ni de entrenamiento
+      personalizado. Ante dudas de salud, consulta a un profesional.
+    </p>
+  </section>
+</Layout>

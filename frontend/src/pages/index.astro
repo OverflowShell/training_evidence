@@ -1,0 +1,91 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Buscador from '../components/Buscador.jsx';
+import Icon from '../components/Icon.astro';
+import { cargarEstudios } from '../lib/estudios.js';
+import { ICONO_TEMA, NOMBRE_TEMA, nivelRespaldo, tipoPrincipal, fechaLarga } from '../lib/formato.js';
+
+const { estudios, generado_en } = await cargarEstudios();
+// Destacado: el estudio hito de Pelland si está en la colección;
+// si no, el de mayor respaldo.
+const destacado = estudios.find((e) => e.pmid === '41343037')
+  ?? [...estudios].sort((a, b) => b.puntaje - a.puntaje)[0];
+const conteo = new Map();
+for (const e of estudios) for (const t of e.temas) conteo.set(t, (conteo.get(t) ?? 0) + 1);
+const temas = [...conteo.entries()].sort((a, b) => b[1] - a[1]);
+const altoRespaldo = estudios.filter((e) => e.puntaje >= 35).length;
+const nivelDestacado = destacado ? nivelRespaldo(destacado.puntaje) : null;
+---
+<Layout>
+  <section class="hero">
+    <h1>Entrena con evidencia, no con mitos</h1>
+    <p>
+      Estudios recientes de hipertrofia, fuerza, cargas, volumen, frecuencia y ejercicios
+      específicos, recopilados a diario desde PubMed con su resumen en español y la
+      fuente original para verificar cada afirmación.
+    </p>
+    <div class="hero-stats">
+      <span class="hero-stat"><Icon nombre="libro" tamano={17} /><strong>{estudios.length}</strong> estudios</span>
+      <span class="hero-stat"><Icon nombre="escudo" tamano={17} /><strong>{altoRespaldo}</strong> con respaldo alto</span>
+      <span class="hero-stat"><Icon nombre="capas" tamano={17} /><strong>{temas.length}</strong> temas</span>
+      <span class="hero-stat"><Icon nombre="reloj" tamano={17} /> Actualizado el {fechaLarga(generado_en)}</span>
+    </div>
+  </section>
+
+  {destacado && (
+    <article class="tarjeta destacado">
+      <span class="sello"><Icon nombre="estrella" tamano={14} /> Estudio destacado</span>
+      <h3><a href={`/estudios/${destacado.slug}/`}>{destacado.titulo}</a></h3>
+      <div class="fila-meta">
+        <span class="chip tipo"><Icon nombre="ciencia" tamano={13} /> {tipoPrincipal(destacado.tipos)}</span>
+        <span class="chip"><Icon nombre="archivo" tamano={13} /> {destacado.revista}</span>
+        <span class="chip"><Icon nombre="calendario" tamano={13} /> {destacado.anio}</span>
+        <span class={`respaldo ${nivelDestacado.clase}`}>
+          <span class="barra"><span class="relleno" style={`display:block;width:${(destacado.puntaje / 40) * 100}%`}></span></span>
+          {nivelDestacado.etiqueta} · {destacado.puntaje}/40
+        </span>
+      </div>
+      <p class="conclusion">{(destacado.resumen?.conclusion ?? destacado.abstract).slice(0, 340)}…</p>
+      <div class="estudio-pie">
+        <span class="pmid">PMID {destacado.pmid}</span>
+        <a class="ver-ficha" href={`/estudios/${destacado.slug}/`}>Ver ficha completa <Icon nombre="flecha" tamano={15} /></a>
+      </div>
+    </article>
+  )}
+
+  <h2 class="seccion-titulo"><Icon nombre="capas" tamano={22} /> Explorar por tema</h2>
+  <div class="rejilla">
+    {temas.map(([tema, total]) => (
+      <article class="tarjeta tema-tarjeta">
+        <span class="tema-icono"><Icon nombre={ICONO_TEMA[tema] ?? 'actividad'} tamano={22} /></span>
+        <h3><a href={`/temas/${tema}/`}>{NOMBRE_TEMA[tema] ?? tema}</a></h3>
+        <p>{total} estudios</p>
+      </article>
+    ))}
+  </div>
+
+  <h2 class="seccion-titulo"><Icon nombre="zap" tamano={22} /> Herramientas</h2>
+  <div class="rejilla">
+    <article class="tarjeta tema-tarjeta">
+      <span class="tema-icono"><Icon nombre="calculadora" tamano={22} /></span>
+      <h3><a href="/calculadora/">Calculadora de volumen semanal</a></h3>
+      <p>Arma tu rutina y mira el volumen por músculo con el método fraccional de Pelland et al. 2026.</p>
+      <div class="estudio-pie"><span class="pmid">Series directas e indirectas</span><a class="ver-ficha" href="/calculadora/">Calcular <Icon nombre="flecha" tamano={15} /></a></div>
+    </article>
+    <article class="tarjeta tema-tarjeta">
+      <span class="tema-icono"><Icon nombre="comparar" tamano={22} /></span>
+      <h3><a href="/comparar/">Comparador de estudios</a></h3>
+      <p>Pon hasta tres estudios lado a lado: población, entrenamiento, resultados y respaldo.</p>
+      <div class="estudio-pie"><span class="pmid">URL compartible</span><a class="ver-ficha" href="/comparar/">Comparar <Icon nombre="flecha" tamano={15} /></a></div>
+    </article>
+    <article class="tarjeta tema-tarjeta">
+      <span class="tema-icono"><Icon nombre="peso" tamano={22} /></span>
+      <h3><a href="/calculadora-1rm/">Calculadora de 1RM</a></h3>
+      <p>Estima tu repetición máxima desde una serie submáxima y genera tu tabla de cargas por porcentaje.</p>
+      <div class="estudio-pie"><span class="pmid">5 fórmulas publicadas</span><a class="ver-ficha" href="/calculadora-1rm/">Calcular <Icon nombre="flecha" tamano={15} /></a></div>
+    </article>
+  </div>
+
+  <h2 class="seccion-titulo"><Icon nombre="buscar" tamano={22} /> Buscar estudios</h2>
+  <Buscador estudios={estudios} client:load />
+</Layout>

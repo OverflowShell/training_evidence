@@ -1,0 +1,179 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Icon from '../../components/Icon.astro';
+import GraficoPelland from '../../components/GraficoPelland.jsx';
+import { cargarEstudios } from '../../lib/estudios.js';
+import { ICONO_TEMA, NOMBRE_TEMA, citaAPA, citaBibtex, nivelRespaldo, tipoPrincipal } from '../../lib/formato.js';
+
+export async function getStaticPaths() {
+  const { estudios } = await cargarEstudios();
+  return estudios.map((e) => ({ params: { slug: e.slug }, props: { e } }));
+}
+
+const { e } = Astro.props;
+const nivel = nivelRespaldo(e.puntaje);
+
+// El abstract de PubMed suele venir con etiquetas (BACKGROUND, METHODS,
+// RESULTS, CONCLUSIONS). Las convertimos en bloques legibles sin inventar
+// texto: cada bloque es el texto original de esa sección.
+const ETIQUETAS = {
+  BACKGROUND: { titulo: '¿Qué se estudió?', icono: 'objetivo' },
+  OBJECTIVE: { titulo: '¿Qué se estudió?', icono: 'objetivo' },
+  OBJECTIVES: { titulo: '¿Qué se estudió?', icono: 'objetivo' },
+  METHODS: { titulo: '¿Qué entrenamiento se aplicó?', icono: 'entrenamiento' },
+  METHOD: { titulo: '¿Qué entrenamiento se aplicó?', icono: 'entrenamiento' },
+  RESULTS: { titulo: 'Resultados', icono: 'resultados' },
+  CONCLUSIONS: { titulo: 'Conclusión principal del estudio', icono: 'conclusion' },
+  CONCLUSION: { titulo: 'Conclusión principal del estudio', icono: 'conclusion' },
+};
+const bloques = e.abstract.split('\n').map((linea) => {
+  const m = linea.match(/^([A-Z ]+):\s*(.*)$/s);
+  const et = m && ETIQUETAS[m[1].trim()];
+  return et ? { ...et, texto: m[2] } : { titulo: 'Resumen', icono: 'archivo', texto: linea };
+});
+
+const SECCIONES_RESUMEN = [
+  { campo: 'objetivo', titulo: '¿Qué se estudió?', icono: 'objetivo' },
+  { campo: 'entrenamiento', titulo: '¿Qué entrenamiento se aplicó?', icono: 'entrenamiento' },
+  { campo: 'poblacion', titulo: '¿Quiénes participaron?', icono: 'poblacion' },
+  { campo: 'resultados', titulo: 'Resultados', icono: 'resultados' },
+  { campo: 'conclusion', titulo: 'Conclusión principal', icono: 'conclusion', clase: 'conclusion-bloque' },
+  { campo: 'aplicacion_practica', titulo: 'Aplicación práctica', icono: 'aplicacion' },
+  { campo: 'limitaciones', titulo: 'Limitaciones', icono: 'limitaciones' },
+];
+const ETIQUETA_DATO = {
+  participantes: 'Participantes',
+  estudios_incluidos: 'Estudios incluidos',
+  duracion_semanas: 'Duración (semanas)',
+  intensidad_1rm: 'Intensidad (%1RM)',
+};
+const revision = e.resumen_estado === 'aprobado'
+  ? { texto: 'Resumen revisado por una persona', clase: 'aprobado', icono: 'check' }
+  : e.resumen_estado === 'pendiente_revision'
+    ? { texto: 'Resumen automático, pendiente de revisión', clase: 'pendiente', icono: 'reloj' }
+    : { texto: 'Resumen automático desde el abstract', clase: '', icono: 'zap' };
+---
+<Layout titulo={e.titulo} descripcion={e.abstract.slice(0, 155)}>
+  <a class="volver" href="/"><Icon nombre="flecha" tamano={15} /> Volver a estudios</a>
+
+  <div class="fila-meta">
+    <span class="chip tipo"><Icon nombre="ciencia" tamano={13} /> {tipoPrincipal(e.tipos)}</span>
+    <span class="chip"><Icon nombre="calendario" tamano={13} /> {e.anio}</span>
+    <span class="chip"><Icon nombre="archivo" tamano={13} /> {e.revista}</span>
+    {e.temas.map((t) => (
+      <a class="chip" href={`/temas/${t}/`}><Icon nombre={ICONO_TEMA[t] ?? 'actividad'} tamano={12} /> {NOMBRE_TEMA[t] ?? t}</a>
+    ))}
+  </div>
+
+  <h1 class="ficha-titulo">{e.titulo}</h1>
+  <p class="autores">{e.autores.join(', ')}</p>
+
+  {e.retractado && (
+    <div class="alerta">
+      <Icon nombre="limitaciones" tamano={20} />
+      <span><strong>Este estudio figura como retractado en PubMed.</strong> Sus conclusiones no deben usarse como evidencia.</span>
+    </div>
+  )}
+
+  <div class="ficha-rejilla">
+    <div>
+      {e.resumen ? (
+        <>
+          <section class="tarjeta bloque">
+            <h2><Icon nombre="libro" tamano={20} /> Resumen en español</h2>
+            <span class={`revision ${revision.clase}`}><Icon nombre={revision.icono} tamano={14} /> {revision.texto}</span>
+            <p style="margin-top:10px">Generado solo desde el abstract publicado; cada número se validó contra la fuente. Verifica siempre en PubMed antes de aplicar cualquier conclusión.</p>
+            {Object.keys(e.resumen.datos_clave ?? {}).length > 0 && (
+              <div class="datos-clave">
+                {Object.entries(e.resumen.datos_clave).map(([k, v]) => (
+                  <span class="dato"><strong>{v}</strong>{ETIQUETA_DATO[k] ?? k.replaceAll('_', ' ')}</span>
+                ))}
+              </div>
+            )}
+          </section>
+          {SECCIONES_RESUMEN.map((s) => (
+            <section class={`tarjeta bloque ${s.clase ?? ''}`}>
+              <h2><Icon nombre={s.icono} tamano={20} /> {s.titulo}</h2>
+              <p>{e.resumen[s.campo]}</p>
+            </section>
+          ))}
+          <details class="abstract">
+            <summary>Ver abstract original completo (en inglés)</summary>
+            {bloques.map((b) => (
+              <section class="tarjeta bloque">
+                <h2><Icon nombre={b.icono} tamano={20} /> {b.titulo}</h2>
+                <p>{b.texto}</p>
+              </section>
+            ))}
+          </details>
+        </>
+      ) : (
+        <>
+          {bloques.map((b) => (
+            <section class="tarjeta bloque">
+              <h2><Icon nombre={b.icono} tamano={20} /> {b.titulo}</h2>
+              <p>{b.texto}</p>
+            </section>
+          ))}
+          <p><em>El resumen en español de este estudio aún no se genera; arriba está el abstract original por secciones.</em></p>
+        </>
+      )}
+      {e.pmid === '41343037' && (
+        <section class="tarjeta bloque">
+          <h2><Icon nombre="resultados" tamano={20} /> Gráficos de dosis-respuesta</h2>
+          <GraficoPelland urlDoi={e.url_doi} urlPubmed={e.url_pubmed} client:load />
+        </section>
+      )}
+    </div>
+
+    <aside class="lateral">
+      <section class="tarjeta">
+        <h2><Icon nombre="medidor" tamano={18} /> Respaldo científico</h2>
+        <div class="medidor"><div style={`width:${(e.puntaje / 40) * 100}%;background:var(--${nivel.clase})`}></div></div>
+        <p style="margin:0"><strong>{e.puntaje}/40 · {nivel.etiqueta}</strong></p>
+        <p style="color:var(--tinta-suave);font-size:.9rem;margin:8px 0 0">
+          Puntaje transparente según el tipo de estudio: metaanálisis 40, revisión
+          sistemática 35, ensayo controlado 25, ensayo clínico 20, revisión 10,
+          otros 5. Mide la solidez del diseño, no si el resultado conviene.
+          <a href="/metodologia/">Ver metodología</a>
+        </p>
+      </section>
+      <section class="tarjeta">
+        <h2><Icon nombre="enlace" tamano={18} /> Fuente original</h2>
+        <a class="fuente-enlace" href={e.url_pubmed}>Ver en PubMed <Icon nombre="externo" tamano={15} /></a>
+        {e.url_doi && <a class="fuente-enlace" href={e.url_doi}>DOI: {e.doi} <Icon nombre="externo" tamano={15} /></a>}
+        <p style="color:var(--tinta-suave);font-size:.88rem;margin:6px 0 0">PMID {e.pmid} · {e.tipos.join(', ')}</p>
+        <div class="fila-botones">
+          <button type="button" class="boton" data-copiar={citaAPA(e)}><Icon nombre="cita" tamano={15} /> Copiar cita APA</button>
+          <button type="button" class="boton" data-copiar={citaBibtex(e)}><Icon nombre="copiar" tamano={15} /> Copiar BibTeX</button>
+          <span class="copiado" data-copiado hidden><Icon nombre="check" tamano={14} /> Copiado</span>
+        </div>
+      </section>
+      <section class="tarjeta">
+        <h2><Icon nombre="info" tamano={18} /> Aviso</h2>
+        <p style="color:var(--tinta-suave);font-size:.9rem;margin:0">
+          Este resumen es educativo y se basa en el abstract publicado. No sustituye
+          la lectura del artículo completo ni el consejo de un profesional de la salud.
+        </p>
+      </section>
+    </aside>
+  </div>
+  <script>
+    document.querySelectorAll('[data-copiar]').forEach((boton) => {
+      boton.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(boton.dataset.copiar);
+          const aviso = document.querySelector('[data-copiado]');
+          if (aviso) { aviso.hidden = false; setTimeout(() => { aviso.hidden = true; }, 2000); }
+        } catch {
+          const ta = document.createElement('textarea');
+          ta.value = boton.dataset.copiar;
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          ta.remove();
+        }
+      });
+    });
+  </script>
+</Layout>

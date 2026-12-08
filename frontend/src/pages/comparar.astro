@@ -1,0 +1,17 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Icon from '../components/Icon.astro';
+import Comparador from '../components/Comparador.jsx';
+import { cargarEstudios } from '../lib/estudios.js';
+
+const { estudios } = await cargarEstudios();
+const ordenados = [...estudios].sort((a, b) => b.puntaje - a.puntaje || b.anio - a.anio);
+---
+<Layout titulo="Comparador de estudios | Evidencia de Ejercicio" descripcion="Compara hasta tres estudios de entrenamiento lado a lado: población, entrenamiento, resultados, conclusión y respaldo científico.">
+  <h1 class="seccion-titulo" style="margin-top:0"><Icon nombre="comparar" tamano={26} /> Comparador de estudios</h1>
+  <p style="color:var(--tinta-suave);max-width:65ch">
+    Pon dos o tres estudios frente a frente para ver qué población estudiaron, qué
+    entrenamiento aplicaron y qué concluyeron. La URL guarda tu comparación para compartirla.
+  </p>
+  <Comparador estudios={ordenados} client:load />
+</Layout>

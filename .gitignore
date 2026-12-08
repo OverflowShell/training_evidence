@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+node_modules/
+dist/
+.astro/
+# Ojo: worker/data/estudios.json SÍ se versiona. El workflow diario lo
+# actualiza y lo commitea junto con la copia del frontend; ignorarlo
+# haría fallar el `git add` de la actualización automática.

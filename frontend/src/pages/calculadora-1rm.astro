@@ -1,0 +1,15 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Icon from '../components/Icon.astro';
+import Calculadora1RM from '../components/Calculadora1RM.jsx';
+---
+<Layout titulo="Calculadora de 1RM | Evidencia de Ejercicio" descripcion="Estima tu repetición máxima (1RM) desde una serie submáxima con cinco fórmulas publicadas y genera tu tabla de cargas por porcentaje.">
+  <h1 class="seccion-titulo" style="margin-top:0"><Icon nombre="peso" tamano={26} /> Calculadora de 1RM</h1>
+  <p style="color:var(--tinta-suave);max-width:68ch">
+    Tu 1RM es el peso máximo que puedes levantar una sola vez. Estimarlo desde una serie
+    submáxima es más seguro que probarlo directamente y basta para planificar cargas:
+    los estudios de entrenamiento prescriben la intensidad como porcentaje del 1RM
+    (revisa la evidencia en <a href="/temas/cargas/">estudios de cargas</a>).
+  </p>
+  <Calculadora1RM client:load />
+</Layout>

@@ -1,0 +1,18 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Icon from '../components/Icon.astro';
+---
+<Layout titulo="Página no encontrada | Evidencia de Ejercicio" descripcion="La página que buscas no existe o se movió. Vuelve a los estudios recientes.">
+  <div class="tarjeta sin-resultados" style="margin-top:24px">
+    <Icon nombre="buscar" tamano={44} />
+    <h1 style="margin:12px 0 6px">Página no encontrada</h1>
+    <p style="color:var(--tinta-suave);max-width:46ch;margin:0 auto">
+      Este enlace no lleva a ningún estudio. Puede que la dirección esté mal escrita
+      o que la página se haya movido.
+    </p>
+    <div class="fila-botones" style="justify-content:center">
+      <a class="boton primario" href="/"><Icon nombre="libro" tamano={15} /> Ver estudios</a>
+      <a class="boton" href="/temas/"><Icon nombre="capas" tamano={15} /> Explorar temas</a>
+    </div>
+  </div>
+</Layout>

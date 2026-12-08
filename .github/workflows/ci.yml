@@ -1,0 +1,55 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  worker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar dependencias (resumir.py usa SQLAlchemy)
+        run: pip install -r backend/requirements.txt
+
+      - name: "Pruebas del worker con pytest"
+        working-directory: worker
+        run: |
+          pip install pytest
+          python -m pytest test_ingesta.py test_resumir.py -v
+      - name: Pruebas de la API
+        working-directory: backend
+        run: |
+          pip install -r requirements.txt pytest httpx2
+          python -m pytest test_api.py -v
+      - name: Análisis de seguridad (Bandit, sin contar las pruebas)
+        run: |
+          pip install bandit
+          bandit -r worker backend/app -x worker/test_ingesta.py,worker/test_resumir.py
+      - name: Dependencias vulnerables (pip-audit)
+        run: |
+          pip install pip-audit
+          pip-audit -r backend/requirements.txt
+      - name: Secretos en el repo (gitleaks)
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  frontend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Instalar y compilar
+        working-directory: frontend
+        run: |
+          npm install
+          npm run build

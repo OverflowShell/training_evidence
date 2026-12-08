@@ -1,0 +1,19 @@
+# Blueprint de Render: despliega la API desde backend/Dockerfile.
+# Los secretos (DATABASE_URL) se cargan en el panel de Render, no aquí.
+services:
+  - type: web
+    name: evidencia-ejercicio-api
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: ENV
+        value: produccion
+      - key: DATABASE_URL
+        sync: false  # se pega en el panel (cadena de Neon con sslmode=require)
+      - key: CORS_ORIGINS
+        sync: false  # p. ej. https://tu-proyecto.vercel.app
+      - key: RATE_LIMIT_PER_MIN
+        value: "120"

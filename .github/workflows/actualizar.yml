@@ -1,0 +1,68 @@
+# Actualización automática diaria de estudios.
+#
+# Cada día: busca estudios nuevos en PubMed, los guarda en la base de
+# datos (Neon en producción) y dispara la reconstrucción del sitio.
+#
+# Secretos que debes crear en GitHub (Settings > Secrets and variables
+# > Actions):
+#   DATABASE_URL          cadena de conexión de Neon (postgresql+psycopg://...)
+#   NCBI_EMAIL            tu correo (PubMed lo pide para identificar la app)
+#   VERCEL_DEPLOY_HOOK    URL del Deploy Hook de Vercel (opcional)
+name: Actualizar estudios
+
+on:
+  schedule:
+    - cron: "0 11 * * *"  # diario 11:00 UTC = 06:00 en Lima
+  workflow_dispatch: {}    # también se puede correr a mano
+
+permissions:
+  contents: write
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependencias
+        run: pip install -r backend/requirements.txt
+
+      - name: Buscar estudios nuevos (últimos 3 días)
+        env:
+          NCBI_EMAIL: ${{ secrets.NCBI_EMAIL }}
+        run: python worker/ingesta.py --dias 3 --max 25
+
+      - name: Guardar en la base de datos (con poda de excluidos)
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+        run: python worker/guardar_db.py --podar
+
+      - name: Generar resúmenes de los estudios nuevos
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ -n "$GEMINI_API_KEY" ]; then
+            python worker/resumir.py --modo gemini
+          else
+            python worker/resumir.py --modo extraccion
+          fi
+
+      - name: Copiar datos al frontend y guardar en el repo
+        run: |
+          cp worker/data/estudios.json frontend/src/data/estudios.json
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add worker/data/estudios.json frontend/src/data/estudios.json
+          git diff --cached --quiet || git commit -m "Estudios actualizados $(date +%F)"
+          git push
+
+      - name: Reconstruir el sitio en Vercel (si hay Deploy Hook)
+        env:
+          HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+        run: |
+          if [ -n "$HOOK" ]; then curl -X POST "$HOOK"; else echo "Sin Deploy Hook: Vercel reconstruye al detectar el push."; fi

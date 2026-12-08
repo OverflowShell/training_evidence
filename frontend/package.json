@@ -1,0 +1,1 @@
+{"dependencies":{"@astrojs/react":"^4.0.0","astro":"^5.0.0","react":"^19.0.0","react-dom":"^19.0.0"},"name":"exercise-evidence-frontend","scripts":{"build":"astro build","dev":"astro dev","preview":"astro preview"},"type":"module","version":"0.1.0"}

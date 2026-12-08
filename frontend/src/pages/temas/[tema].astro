@@ -1,0 +1,52 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Icon from '../../components/Icon.astro';
+import { cargarEstudios } from '../../lib/estudios.js';
+import { ICONO_TEMA, NOMBRE_TEMA, nivelRespaldo, tipoPrincipal } from '../../lib/formato.js';
+
+export async function getStaticPaths() {
+  const { estudios } = await cargarEstudios();
+  const temas = [...new Set(estudios.flatMap((e) => e.temas))];
+  return temas.map((tema) => ({
+    params: { tema },
+    props: { tema, estudios: estudios.filter((e) => e.temas.includes(tema)) },
+  }));
+}
+
+const { tema, estudios } = Astro.props;
+const ordenados = [...estudios].sort((a, b) => b.puntaje - a.puntaje || b.anio - a.anio);
+const nombre = NOMBRE_TEMA[tema] ?? tema;
+---
+<Layout titulo={`Estudios de ${nombre} | Evidencia de Ejercicio`} descripcion={`Estudios recientes sobre ${nombre} en entrenamiento de fuerza e hipertrofia, con resumen, respaldo científico y fuente original.`}>
+  <a class="volver" href="/temas/"><Icon nombre="flecha" tamano={15} /> Todos los temas</a>
+  <h1 class="seccion-titulo" style="margin-top:0"><Icon nombre={ICONO_TEMA[tema] ?? 'actividad'} tamano={26} /> Estudios de {nombre}</h1>
+  <p style="color:var(--tinta-suave)">{ordenados.length} estudios, ordenados por respaldo científico y luego por año.</p>
+  <div class="rejilla">
+    {ordenados.map((e) => {
+      const nivel = nivelRespaldo(e.puntaje);
+      return (
+        <article class="tarjeta estudio">
+          <div class="fila-meta">
+            <span class="chip tipo"><Icon nombre="ciencia" tamano={13} /> {tipoPrincipal(e.tipos)}</span>
+            <span class="chip"><Icon nombre="calendario" tamano={13} /> {e.anio}</span>
+            <span class={`respaldo ${nivel.clase}`} title={`${nivel.etiqueta}: ${e.puntaje}/40`}>
+              <span class="barra"><span class="relleno" style={`display:block;width:${(e.puntaje / 40) * 100}%`}></span></span>
+              {e.puntaje}/40
+            </span>
+          </div>
+          <h3><a href={`/estudios/${e.slug}/`}>{e.titulo}</a></h3>
+          <p>{(e.resumen?.conclusion ?? e.abstract).slice(0, 220)}…</p>
+          <div class="fila-meta">
+            {e.temas.map((t) => (
+              <a class="chip" href={`/temas/${t}/`}><Icon nombre={ICONO_TEMA[t] ?? 'actividad'} tamano={12} /> {NOMBRE_TEMA[t] ?? t}</a>
+            ))}
+          </div>
+          <div class="estudio-pie">
+            <span class="pmid">PMID {e.pmid} · {e.revista}</span>
+            <a class="ver-ficha" href={`/estudios/${e.slug}/`}>Ver ficha <Icon nombre="flecha" tamano={15} /></a>
+          </div>
+        </article>
+      );
+    })}
+  </div>
+</Layout>

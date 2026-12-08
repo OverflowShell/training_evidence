@@ -1,0 +1,18 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Icon from '../components/Icon.astro';
+import Calculadora from '../components/Calculadora.jsx';
+import { cargarEstudios } from '../lib/estudios.js';
+
+const { estudios } = await cargarEstudios();
+const pelland = estudios.find((e) => e.pmid === '41343037');
+---
+<Layout titulo="Calculadora de volumen semanal | Evidencia de Ejercicio" descripcion="Calcula tu volumen semanal por músculo con el método fraccional de Pelland et al. 2026: series directas e indirectas y zonas de dosis-respuesta.">
+  <h1 class="seccion-titulo" style="margin-top:0"><Icon nombre="calculadora" tamano={26} /> Calculadora de volumen semanal</h1>
+  <p style="color:var(--tinta-suave);max-width:68ch">
+    Arma tu rutina y mira cuánto volumen recibe cada músculo por semana, contando las series
+    indirectas como 0.5: el método fraccional que el metaanálisis de Pelland et al. (2026,
+    67 estudios, 2 058 participantes) encontró mejor ajustado para predecir hipertrofia y fuerza.
+  </p>
+  <Calculadora slugPelland={pelland?.slug} client:load />
+</Layout>

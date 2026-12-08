@@ -1,0 +1,43 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Icon from '../../components/Icon.astro';
+import { cargarEstudios } from '../../lib/estudios.js';
+import { ICONO_TEMA, NOMBRE_TEMA } from '../../lib/formato.js';
+
+const datos = await cargarEstudios();
+
+const DESCRIPCIONES = {
+  hipertrofia: 'Estudios sobre crecimiento muscular: volumen, cargas, proximidad al fallo y selección de ejercicios.',
+  fuerza: 'Estudios sobre ganancias de fuerza máxima y rendimiento en levantamientos.',
+  volumen: 'Cuántas series semanales por músculo: dosis-respuesta y rendimientos decrecientes.',
+  frecuencia: 'Cuántas veces por semana entrenar cada músculo o ejercicio.',
+  cargas: 'Cargas ligeras vs pesadas, %1RM y velocidad de ejecución.',
+  'proximidad-al-fallo': 'Entrenar al fallo o cerca de él: repeticiones en reserva y fatiga.',
+  descanso: 'Tiempos de descanso entre series y su efecto en rendimiento e hipertrofia.',
+  'rango-de-movimiento': 'Rango completo vs parcial y longitud muscular entrenada.',
+  ejercicios: 'Evidencia de ejercicios específicos: sentadilla, peso muerto, press banca y más.',
+};
+
+const conteo = new Map();
+for (const e of datos.estudios) {
+  for (const t of e.temas) conteo.set(t, (conteo.get(t) ?? 0) + 1);
+}
+const temas = [...conteo.entries()].sort((a, b) => b[1] - a[1]);
+---
+<Layout titulo="Temas | Evidencia de Ejercicio" descripcion="Explora los estudios de ejercicio por tema: hipertrofia, fuerza, volumen, frecuencia, cargas y más.">
+  <h1 class="seccion-titulo" style="margin-top:0"><Icon nombre="capas" tamano={26} /> Explorar por tema</h1>
+  <p style="color:var(--tinta-suave);max-width:65ch">Cada tema agrupa los estudios que lo investigan, ordenados por respaldo científico, con su resumen y la fuente original en PubMed.</p>
+  <div class="rejilla">
+    {temas.map(([tema, total]) => (
+      <article class="tarjeta tema-tarjeta">
+        <span class="tema-icono"><Icon nombre={ICONO_TEMA[tema] ?? 'actividad'} tamano={22} /></span>
+        <h3><a href={`/temas/${tema}/`}>{NOMBRE_TEMA[tema] ?? tema}</a></h3>
+        <p>{DESCRIPCIONES[tema] ?? 'Estudios relacionados con este tema de entrenamiento.'}</p>
+        <div class="estudio-pie">
+          <span class="pmid">{total} estudios</span>
+          <a class="ver-ficha" href={`/temas/${tema}/`}>Ver estudios <Icon nombre="flecha" tamano={15} /></a>
+        </div>
+      </article>
+    ))}
+  </div>
+</Layout>

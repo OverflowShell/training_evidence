@@ -1,0 +1,19 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: evidencia
+      POSTGRES_USER: evidencia
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-cambia-esta-clave}
+    ports:
+      - "5432:5432"
+    volumes:
+      - datos-pg:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U evidencia"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  datos-pg:
