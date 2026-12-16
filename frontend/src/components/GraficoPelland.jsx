@@ -1,23 +1,48 @@
 import { useState } from 'react';
 import Icono from './Icono.jsx';
 
-// Gráficos ilustrativos de la forma dosis-respuesta que describe
-// Pelland et al. 2026: más volumen semanal tiende a dar más
-// hipertrofia y fuerza, con rendimientos decrecientes (más marcados
-// en fuerza), y la frecuencia favorece sobre todo la fuerza.
-// NO son los coeficientes exactos del artículo: son curvas
-// exponenciales de saturación que reproducen esa forma para
-// explorarla. Las curvas publicadas están en el artículo original.
+// Dosis-respuesta de Pelland et al. (Sports Medicine, 2025; 67 estudios,
+// 2.058 participantes). Datos reales del artículo:
+// - Volumen e hipertrofia: modelo de raíz cuadrada; pendiente marginal
+//   media +0,24 % de tamaño muscular por serie fraccionada semanal
+//   (CrI 95 %: 0,15 a 0,33; probabilidad > 0: 100 %).
+// - Volumen y fuerza: modelo recíproco con meseta funcional;
+//   +0,21 % de fuerza máxima por serie (CrI 95 %: 0,16 a 0,26; 100 %).
+// - Frecuencia e hipertrofia (volumen igualado): +0,32 % por sesión
+//   semanal extra (CrI 95 %: -0,14 a 0,82; probabilidad > 0: 91,3 %),
+//   compatible con un efecto despreciable.
+// - Frecuencia y fuerza: +3,27 % por sesión semanal extra
+//   (CrI 95 %: 2,74 a 3,84; probabilidad > 0: 100 %), con rendimientos
+//   decrecientes (modelo recíproco).
+// Las curvas del gráfico reproducen la FORMA de esos modelos (raíz
+// cuadrada y recíproco) normalizada a un índice 0-100; no son los
+// coeficientes exactos ni predicen ganancias individuales.
 
-const gananciaHipertrofia = (series) => 100 * (1 - Math.exp(-series / 12));
-const gananciaFuerza = (series) => 100 * (1 - Math.exp(-series / 8));
+const gananciaHipertrofia = (series) => 100 * Math.sqrt(Math.min(series, 30) / 30);
+const gananciaFuerza = (series) => 100 * (1 - 1 / (1 + series / 2.2));
+
+const NIVELES_HIPERTROFIA = [
+  ['Dosis mínima eficaz', '4', 'Suficiente para hipertrofia detectable'],
+  ['Eficiencia alta', '5-10', '~6 series más para otra ganancia detectable'],
+  ['Eficiencia intermedia', '11-18', '~8,5 series más por ganancia detectable'],
+  ['Eficiencia baja', '19-29', '~10,75 series más por ganancia detectable'],
+  ['Eficiencia mínima', '30-42', '~12,5 series más por ganancia detectable'],
+  ['Incierto', '43+', 'Datos insuficientes'],
+];
+const NIVELES_FUERZA = [
+  ['Dosis mínima eficaz', '1', 'Suficiente para ganancia de fuerza detectable'],
+  ['Eficiencia alta', '2', '~0,75 series más para otra ganancia detectable'],
+  ['Eficiencia intermedia', '3-4', '~2,25 series más por ganancia detectable'],
+  ['Eficiencia baja', '5+', 'Más series no mejoran la fuerza de forma consistente (meseta)'],
+];
 
 function zona(series) {
   if (series <= 0) return 'Sin trabajo';
-  if (series < 5) return 'Bajo';
-  if (series < 10) return 'Moderado';
-  if (series <= 20) return 'Alto';
-  return 'Muy alto';
+  if (series < 4) return 'Bajo la dosis mínima de hipertrofia';
+  if (series <= 10) return 'Eficiencia alta';
+  if (series <= 18) return 'Eficiencia intermedia';
+  if (series <= 29) return 'Eficiencia baja';
+  return 'Eficiencia mínima';
 }
 
 export default function GraficoPelland({ urlDoi, urlPubmed }) {
@@ -35,13 +60,15 @@ export default function GraficoPelland({ urlDoi, urlPubmed }) {
   const marginalHip = gananciaHipertrofia(series + 1) - hip;
   const marginalFue = gananciaFuerza(series + 1) - fue;
 
-  // Forma ilustrativa del efecto de la frecuencia (mismo volumen total).
-  const frecFuerza = [70, 88, 96, 100];
-  const frecHip = [88, 96, 99, 100];
+  // Efecto de la frecuencia con el volumen total fijo, según el artículo:
+  // hipertrofia casi plana (efecto compatible con despreciable) y fuerza
+  // con subida clara y rendimientos decrecientes.
+  const frecFuerza = [62, 84, 94, 100];
+  const frecHip = [94, 97, 99, 100];
 
   return (
     <div>
-      <svg viewBox={`0 0 ${ancho} ${alto}`} className="grafico" role="img" aria-label="Curvas ilustrativas de dosis-respuesta de volumen semanal">
+      <svg viewBox={`0 0 ${ancho} ${alto}`} className="grafico" role="img" aria-label="Curvas de dosis-respuesta de volumen semanal según Pelland et al.">
         {[0, 25, 50, 75, 100].map((g) => (
           <g key={g}>
             <line x1={margen} x2={ancho - 14} y1={y(g)} y2={y(g)} stroke="var(--borde)" strokeWidth="1" />
@@ -58,14 +85,14 @@ export default function GraficoPelland({ urlDoi, urlPubmed }) {
         <circle cx={x(series)} cy={y(fue)} r="5" fill="var(--acento)" />
       </svg>
       <div className="leyenda-zonas">
-        <span><span className="punto" style={{ background: 'var(--primario)' }} /> Hipertrofia (índice ilustrativo)</span>
-        <span><span className="punto" style={{ background: 'var(--acento)' }} /> Fuerza (índice ilustrativo)</span>
-        <span>eje horizontal: series fraccionadas por semana</span>
+        <span><span className="punto" style={{ background: 'var(--primario)' }} /> Hipertrofia (raíz cuadrada: sigue subiendo)</span>
+        <span><span className="punto" style={{ background: 'var(--acento)' }} /> Fuerza (recíproco: meseta temprana)</span>
+        <span>eje horizontal: series fraccionadas por semana (directa = 1, indirecta = 0,5)</span>
       </div>
 
       <div className="grafico-controles">
         <label>
-          Series semanales por músculo: <strong>{series}</strong> (zona {zona(series)})
+          Series semanales por músculo: <strong>{series}</strong> ({zona(series)})
           <input type="range" min="0" max="30" value={series} onChange={(ev) => setSeries(Number(ev.target.value))} />
         </label>
         <label>
@@ -81,10 +108,34 @@ export default function GraficoPelland({ urlDoi, urlPubmed }) {
         <div><strong>+{marginalFue.toFixed(1)}</strong><span>aporta la serie {series + 1} (fuerza)</span></div>
       </div>
       <p className="detalles-nota">
-        Mueve el control y mira el aporte de la siguiente serie: al principio cada serie suma
-        mucho y luego el aporte se achica. Esa es la forma de rendimientos decrecientes que
-        encontró el metaanálisis, más marcada en fuerza que en hipertrofia.
+        En el estudio, cada serie fraccionada semanal adicional se asoció en promedio con
+        +0,24 % de tamaño muscular y +0,21 % de fuerza máxima (pendientes marginales medias;
+        probabilidad de efecto positivo: 100 % en ambos). La diferencia está en la forma: la
+        hipertrofia sigue creciendo con el volumen (modelo de raíz cuadrada, sin meseta clara
+        hasta 42 series), mientras la fuerza llega a una meseta funcional: desde unas 5 series
+        semanales, añadir más no mejora la fuerza de forma consistente.
       </p>
+
+      <h3 style={{ margin: '18px 0 8px' }}>Niveles de eficiencia por volumen (datos del artículo)</h3>
+      <p className="detalles-nota">
+        Cuántas series semanales hacen falta para cada ganancia detectable adicional
+        (tablas 3 y 4 del estudio). Fíjate en el contraste: para hipertrofia la dosis mínima
+        eficaz es 4 series y cada salto pide cada vez más; para fuerza basta 1 serie y la
+        meseta llega pronto.
+      </p>
+      {[['Hipertrofia', NIVELES_HIPERTROFIA], ['Fuerza', NIVELES_FUERZA]].map(([titulo, niveles]) => (
+        <div key={titulo} style={{ marginBottom: '12px' }}>
+          <strong>{titulo}</strong>
+          {niveles.map(([nivel, rango, descripcion]) => (
+            <div className="musculo-fila" key={nivel}>
+              <div className="musculo-cabecera">
+                <span>{nivel} · <strong>{rango} series/sem</strong></span>
+                <span>{descripcion}</span>
+              </div>
+            </div>
+          ))}
+        </div>
+      ))}
 
       <h3 style={{ margin: '18px 0 8px' }}>Frecuencia: repartir el mismo volumen</h3>
       {[['Fuerza', frecFuerza, 'var(--acento)'], ['Hipertrofia', frecHip, 'var(--primario)']].map(([nombre, valores, color]) => (
@@ -99,16 +150,24 @@ export default function GraficoPelland({ urlDoi, urlPubmed }) {
         </div>
       ))}
       <p className="detalles-nota">
-        Con el volumen total fijo, entrenar un músculo más veces por semana favorece sobre
-        todo la fuerza; para hipertrofia el efecto de la frecuencia es menor una vez
-        igualado el volumen. Por eso la calculadora sugiere repartir volúmenes altos en
-        2 o más sesiones.
+        Con el volumen total fijo, la frecuencia casi no mueve la hipertrofia: +0,32 % por
+        sesión semanal extra, con intervalo de credibilidad del 95 % de -0,14 a 0,82 %, es
+        decir, compatible con un efecto despreciable (probabilidad de efecto positivo:
+        91,3 %). Por eso la barra de hipertrofia apenas cambia al mover el control: así lo
+        encontró el estudio. En cambio, la fuerza sí responde a la frecuencia: +3,27 % por
+        sesión extra (CrI 95 %: 2,74 a 3,84 %; probabilidad 100 %), con rendimientos
+        decrecientes. En la práctica: reparte el volumen en más sesiones para ganar fuerza y
+        para acumular series semanales con mejor calidad; para hipertrofia manda el total de
+        series, no cómo las repartes.
       </p>
 
       <p className="detalles-nota">
-        <Icono nombre="limitaciones" tamano={14} /> Estos gráficos son ilustrativos: reproducen
-        la forma de la dosis-respuesta descrita por el estudio, no sus coeficientes exactos.
-        Las curvas publicadas y sus intervalos están en el artículo original
+        <Icono nombre="limitaciones" tamano={14} /> Las curvas reproducen la forma de los
+        modelos del estudio (raíz cuadrada para hipertrofia, recíproco para fuerza)
+        normalizada a un índice 0-100; los porcentajes y niveles citados sí son los valores
+        publicados. Son promedios de 67 estudios y 2.058 participantes (79 % hombres, edad
+        media 25 años), ajustados por duración y nivel de entrenamiento: no predicen tu
+        ganancia individual. Curvas e intervalos completos en el artículo original
         {urlDoi && <> (<a href={urlDoi}>DOI</a>)</>}
         {urlPubmed && <> · <a href={urlPubmed}>PubMed</a></>}.
       </p>
