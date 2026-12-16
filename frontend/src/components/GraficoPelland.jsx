@@ -18,7 +18,8 @@ import Icono from './Icono.jsx';
 // cuadrada y recíproco) normalizada a un índice 0-100; no son los
 // coeficientes exactos ni predicen ganancias individuales.
 
-const gananciaHipertrofia = (series) => 100 * Math.sqrt(Math.min(series, 30) / 30);
+const MAX_SERIES = 42;
+const gananciaHipertrofia = (series) => 100 * Math.sqrt(Math.min(series, MAX_SERIES) / MAX_SERIES);
 const gananciaFuerza = (series) => 100 * (1 - 1 / (1 + series / 2.2));
 
 const NIVELES_HIPERTROFIA = [
@@ -50,9 +51,9 @@ export default function GraficoPelland({ urlDoi, urlPubmed }) {
   const [sesiones, setSesiones] = useState(2);
 
   const ancho = 560; const alto = 260; const margen = 40;
-  const x = (s) => margen + (s / 30) * (ancho - margen - 14);
+  const x = (s) => margen + (s / MAX_SERIES) * (ancho - margen - 14);
   const y = (g) => alto - 30 - (g / 100) * (alto - 58);
-  const camino = (fn) => Array.from({ length: 31 }, (_, s) => s)
+  const camino = (fn) => Array.from({ length: MAX_SERIES + 1 }, (_, s) => s)
     .map((s, i) => `${i === 0 ? 'M' : 'L'}${x(s).toFixed(1)},${y(fn(s)).toFixed(1)}`).join(' ');
 
   const hip = gananciaHipertrofia(series);
@@ -75,7 +76,7 @@ export default function GraficoPelland({ urlDoi, urlPubmed }) {
             <text x={margen - 6} y={y(g) + 4} textAnchor="end" fontSize="11" fill="var(--tinta-suave)">{g}</text>
           </g>
         ))}
-        {[0, 5, 10, 15, 20, 25, 30].map((s) => (
+        {[0, 7, 14, 21, 28, 35, 42].map((s) => (
           <text key={s} x={x(s)} y={alto - 10} textAnchor="middle" fontSize="11" fill="var(--tinta-suave)">{s}</text>
         ))}
         <path d={camino(gananciaHipertrofia)} fill="none" stroke="var(--primario)" strokeWidth="2.5" />
@@ -93,7 +94,7 @@ export default function GraficoPelland({ urlDoi, urlPubmed }) {
       <div className="grafico-controles">
         <label>
           Series semanales por músculo: <strong>{series}</strong> ({zona(series)})
-          <input type="range" min="0" max="30" value={series} onChange={(ev) => setSeries(Number(ev.target.value))} />
+          <input type="range" min="0" max={MAX_SERIES} value={series} onChange={(ev) => setSeries(Number(ev.target.value))} />
         </label>
         <label>
           Sesiones por semana: <strong>{sesiones}</strong>
