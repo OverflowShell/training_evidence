@@ -1,66 +1,7 @@
 {
-  "generado_en": "2026-12-15T08:38:50.073465+00:00",
+  "generado_en": "2026-12-16T04:07:49.117513+00:00",
+  "total": 121,
   "estudios": [
-    {
-      "pmid": "42223147",
-      "doi": "10.1519/JPT.0000000000000500",
-      "slug": "effects-of-an-intervention-for-improving-toe-pressure-strength-on-the",
-      "titulo": "Effects of an Intervention for Improving Toe Pressure Strength on the Physical Function of Older Adults Requiring Long-Term Care: A Double-Blind Randomized Controlled Trial.",
-      "autores": [
-        "Kamasaki Taishiro",
-        "Otao Hiroshi",
-        "Hachiya Mizuki",
-        "Maruta Michio",
-        "Shimokihara Suguru",
-        "Maeda Noriaki",
-        "Komiya Makoto",
-        "Ochishi Kohei",
-        "Kumamaru Hironobu",
-        "Tabira Takayuki"
-      ],
-      "revista": "Journal of geriatric physical therapy (2001)",
-      "anio": null,
-      "tipos": [
-        "Journal Article",
-        "Randomized Controlled Trial"
-      ],
-      "abstract": "BACKGROUND AND PURPOSE: Toe pressure strength measured in the standing position has been shown to contribute more to health promotion and disease prevention in older adults than conventional toe grip strength. Toe pressure strength in the standing position was associated with standing ability and walking speed. However, it remains unclear whether interventions designed to improve toe pressure strength in the standing position (ie, assessed while standing) increase muscle strength and improve physical function. This study aimed to examine the effects of interventions on toe pressure strength in the standing position among community-dwelling older adults participating in a day program.\nMETHODS: This double-blind randomized controlled trial was conducted among community-dwelling older adults participating in a day program. The 40 participants selected for analysis were randomly divided into a control group (n = 20) and an intervention group (n = 20). The control group received standard rehabilitation, whereas the intervention group received standard rehabilitation plus toe pressure strength training (5 seconds × 10 repetitions for 3 sets over 12 weeks). Two-way repeated-measures analysis of variance was conducted to compare changes in variables after the intervention between groups.\nRESULTS AND DISCUSSION: 18 participants in each group completed the intervention and were included in the final analysis (control: 82 ± 6 years, 67% female; intervention: 85 ± 5 years, 61% female). A significant interaction was observed between toe pressure strength in the standing position and maximum walking speed. The post hoc tests showed no significant differences in any of the variables at baseline between the groups. Conversely, significant differences only in toe pressure strength in the standing position and maximum walking speed was observed between the groups after 12 weeks.\nCONCLUSIONS: Toe pressure strength training improved toe pressure strength in the standing position and maximum walking speed. This has been the first study to clarify the effects of toe pressure strength training, with our results highlighting its importance in the community-dwelling older adults.",
-      "temas": [
-        "fuerza"
-      ],
-      "mesh": [
-        "Humans",
-        "Female",
-        "Double-Blind Method",
-        "Male",
-        "Toes",
-        "Muscle Strength",
-        "Aged",
-        "Aged, 80 and over",
-        "Long-Term Care",
-        "Standing Position",
-        "Resistance Training",
-        "Independent Living"
-      ],
-      "puntaje": 25,
-      "retractado": false,
-      "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42223147/",
-      "url_doi": "https://doi.org/10.1519/JPT.0000000000000500",
-      "resumen": {
-        "objetivo": "No reportado en el resumen",
-        "entrenamiento": "This double-blind randomized controlled trial was conducted among community-dwelling older adults participating in a day program. The 40 participants selected for analysis were randomly divided into a control group (n = 20) and an intervention group (n = 20). The control group received standard rehabilitation, whereas the intervention group received standard rehabilitation plus toe pressure strength training (5 seconds × 10 repetitions for 3 sets over 12 weeks). Two-way repeated-measures analysis of variance was conducted to compare changes in variables after the intervention between groups.",
-        "poblacion": "No reportado en el resumen",
-        "resultados": "No reportado en el resumen",
-        "conclusion": "Toe pressure strength training improved toe pressure strength in the standing position and maximum walking speed. This has been the first study to clarify the effects of toe pressure strength training, with our results highlighting its importance in the community-dwelling older adults.",
-        "aplicacion_practica": "No reportado en el resumen",
-        "limitaciones": "No reportado en el resumen",
-        "datos_clave": {
-          "participantes": "40",
-          "duracion_semanas": "12"
-        }
-      },
-      "resumen_estado": "automatico"
-    },
     {
       "pmid": "42833877",
       "doi": "10.1111/dom.71340",
@@ -82,8 +23,8 @@
       ],
       "abstract": "OBJECTIVE: To compare associations between different exercise training modalities-aerobic training (AT), resistance training (RT), combined training (CT) and high-intensity interval training (HIIT)-and changes in insulin-resistance biomarkers in adults with overweight/obesity and to evaluate the dose-response relationship for optimal exercise dose.\nMETHODS: We systematically searched PubMed, Embase, Cochrane Central Register of Controlled Trials and Web of Science from inception to May 2026. Two reviewers independently selected randomised controlled trials (RCTs) comparing exercise interventions in overweight/obese adults. Risk of bias was assessed using the Cochrane Risk of Bias tool version 2.0 (RoB 2.0) and confidence in the network meta-analysis evidence was evaluated using the CINeMA framework. Data were synthesised using frequentist network meta-analysis, with consistency assessed via the node-splitting method and dose-response meta-regression using restricted cubic spline models was performed to examine the relationship between exercise volume and biomarker changes.\nRESULTS: A total of 86 RCTs involving 4358 adults (68% women) were included. The RoB 2.0 assessment revealed that the most common concerns were blinding of participants and personnel (performance bias) and missing outcome data. CINeMA ratings indicated that the certainty of evidence across comparisons ranged from low to moderate. Node-splitting analyses showed no significant inconsistency (all p > 0.05), supporting the consistency assumption of the network. Compared with usual care, all exercise modalities significantly reduced fasting insulin (FINS) and Homeostasis Model Assessment of Insulin Resistance (HOMA-IR), with HIIT demonstrating the greatest effects (FINS: MD = -2.24 μU/mL; HOMA-IR: MD = -0.67). HIIT, AT and RT also significantly lowered Fasting Blood Glucose (FBG). Notably, exercise plus caloric restriction showed no significant additional benefit over exercise alone for insulin-resistance markers, but this low-confidence indirect evidence (CINeMA) warrants caution. Dose-response analyses revealed nonlinear associations. The optimal exercise dose associated with the greatest improvement in fasting insulin was approximately 1265 MET-min/week, while for HOMA-IR, it was approximately 1091 MET-min/week. These findings translate to a practical recommendation of approximately 1000-1200 MET-minutes per week. No significant dose-response relationship was observed for FBG. In the probability ranking, HIIT ranked first for reducing FINS (SUCRA: 85.1%), FBG (SUCRA: 97.8%) and HOMA-IR (SUCRA: 80.0%).\nCONCLUSIONS: This systematic review and network meta-analysis indicate that HIIT, AT, RT and CT are all associated with improvements in insulin-resistance markers among adults with overweight/obesity, with an optimal weekly dose of approximately 1000-1200 MET-minutes. HIIT demonstrated the highest probability of being among the more effective modalities evaluated, while CT and RT represent reasonable alternatives. Given the low-to-moderate certainty of evidence (CINeMA), these findings should be interpreted cautiously and warrant confirmation in future head-to-head trials, particularly those comparing different exercise modalities or combined interventions and those assessing long-term adherence.",
       "temas": [
-        "cargas",
-        "volumen"
+        "volumen",
+        "cargas"
       ],
       "mesh": [
         "Humans",
@@ -103,19 +44,7 @@
       "retractado": false,
       "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42833877/",
       "url_doi": "https://doi.org/10.1111/dom.71340",
-      "resumen": {
-        "objetivo": "To compare associations between different exercise training modalities-aerobic training (AT), resistance training (RT), combined training (CT) and high-intensity interval training (HIIT)-and changes in insulin-resistance biomarkers in adults with overweight/obesity and to evaluate the dose-response relationship for optimal exercise dose.",
-        "entrenamiento": "We systematically searched PubMed, Embase, Cochrane Central Register of Controlled Trials and Web of Science from inception to May 2026. Two reviewers independently selected randomised controlled trials (RCTs) comparing exercise interventions in overweight/obese adults. Risk of bias was assessed using the Cochrane Risk of Bias tool version 2.0 (RoB 2.0) and confidence in the network meta-analysis evidence was evaluated using the CINeMA framework. Data were synthesised using frequentist network meta-analysis, with consistency assessed via the node-splitting method and dose-response meta-regression using restricted cubic spline models was performed to examine the relationship between exercise volume and biomarker changes.",
-        "poblacion": "No reportado en el resumen",
-        "resultados": "A total of 86 RCTs involving 4358 adults (68% women) were included. The RoB 2.0 assessment revealed that the most common concerns were blinding of participants and personnel (performance bias) and missing outcome data. CINeMA ratings indicated that the certainty of evidence across comparisons ranged from low to moderate. Node-splitting analyses showed no significant inconsistency (all p > 0.05), supporting the consistency assumption of the network. Compared with usual care, all exercise modalities significantly reduced fasting insulin (FINS) and Homeostasis Model Assessment of Insulin Resistance (HOMA-IR), with HIIT demonstrating the greatest effects (FINS: MD = -2.24 μU/mL; HOMA-IR: MD = -0.67). HIIT, AT and RT also significantly lowered Fasting Blood Glucose (FBG). Notably, exercise plus caloric restriction showed no significant additional benefit over exercise alone for insulin-resistance markers, but this low-confidence indirect evidence (CINeMA) warrants caution. Dose-response analyses revealed nonlinear associations. The optimal exercise dose associated with the greatest improvement in fasting insulin was approximately 1265 MET-min/week, while for HOMA-IR, it was approximately 1091 MET-min/week. These findings translate to a practical recommendation of approximately 1000-1200 MET-minutes per week. No significant dose-response relationship was observed for FBG. In the probability ranking, HIIT ranked first for reducing FINS (SUCRA: 85.1%), FBG (SUCRA: 97.8%) and HOMA-IR (SUCRA: 80.0%).",
-        "conclusion": "This systematic review and network meta-analysis indicate that HIIT, AT, RT and CT are all associated with improvements in insulin-resistance markers among adults with overweight/obesity, with an optimal weekly dose of approximately 1000-1200 MET-minutes. HIIT demonstrated the highest probability of being among the more effective modalities evaluated, while CT and RT represent reasonable alternatives. Given the low-to-moderate certainty of evidence (CINeMA), these findings should be interpreted cautiously and warrant confirmation in future head-to-head trials, particularly those comparing different exercise modalities or combined interventions and those assessing long-term adherence.",
-        "aplicacion_practica": "No reportado en el resumen",
-        "limitaciones": "No reportado en el resumen",
-        "datos_clave": {
-          "participantes": "4358"
-        }
-      },
-      "resumen_estado": "pendiente_revision"
+      "landmark": false
     },
     {
       "pmid": "42214450",
@@ -155,19 +84,7 @@
       "retractado": false,
       "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42214450/",
       "url_doi": "https://doi.org/10.1097/PHM.0000000000003048",
-      "resumen": {
-        "objetivo": "To evaluate the effects of different exercise interventions, including blood flow restriction training (BFRT), whole-body vibration training (WBVT), and isokinetic training (IT), on knee function recovery post-ACL reconstruction using network meta-analysis.",
-        "entrenamiento": "No reportado en el resumen",
-        "poblacion": "No reportado en el resumen",
-        "resultados": "A total of 29 studies with 9 interventions were included. Functional resistance training (FRT) and water-based training (WBT) showed the best improvements in Lysholm scores. WBVT and BFRT excelled in quadriceps strength, while WBVT and IT were superior in LSI.",
-        "conclusion": "WBVT and IT improve quadriceps strength and LSI, while FRT and WBT are effective in early rehabilitation. BFRT enhances strength but has a limited effect on LSI.",
-        "aplicacion_practica": "No reportado en el resumen",
-        "limitaciones": "No reportado en el resumen",
-        "datos_clave": {
-          "estudios_incluidos": "29"
-        }
-      },
-      "resumen_estado": "automatico"
+      "landmark": false
     },
     {
       "pmid": "43039152",
@@ -209,19 +126,7 @@
       "retractado": false,
       "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/43039152/",
       "url_doi": "https://doi.org/10.1016/j.jad.2026.122753",
-      "resumen": {
-        "objetivo": "Although exercise may improve depressive and anxiety symptoms in individuals with overweight or obesity, the comparative effects of exercise modalities and the dose-response relationships of total exercise dose remain unclear.",
-        "entrenamiento": "We systematically searched PubMed, Web of Science, Embase, and the Cochrane Library from inception to July 2026. Eligible studies were randomized controlled trials examining the effects of exercise interventions on depression and anxiety symptoms in individuals with overweight or obesity. Two independent reviewers assessed study quality, and random-effects pairwise, network, and dose-response meta-analyses were performed to evaluate the comparative effects of different exercise modalities and doses on depression and anxiety outcomes.",
-        "poblacion": "No reportado en el resumen",
-        "resultados": "A total of 21 randomized controlled trials were included. Network meta-analysis showed that resistance training (RT; SMD = -1.456, 95% CrI: -2.187 to -0.725), multicomponent exercise (ME; SMD = -0.942, 95% CrI: -1.644 to -0.240), and aerobic exercise (AE; SMD = -0.695, 95% CrI: -1.173 to -0.217) significantly reduced depressive symptoms versus control. Mind-body exercise (MBE; SMD = -0.742, 95% CrI: -1.277 to -0.206) and AE (SMD = -0.504, 95% CrI: -0.891 to -0.117) significantly reduced anxiety symptoms. Exploratory dose-response analyses suggested potential nonlinear associations, with significant improvements at 410-1187 MET-min/week for depression and 224-875 MET-min/week for anxiety. Meta-regression found no significant dose terms or moderators.",
-        "conclusion": "Exploratory dose-response analyses suggest potentially nonlinear associations between exercise dose and improvements in depressive and anxiety symptoms among overweight or obese individuals, warranting cautious interpretation.",
-        "aplicacion_practica": "No reportado en el resumen",
-        "limitaciones": "No reportado en el resumen",
-        "datos_clave": {
-          "estudios_incluidos": "21"
-        }
-      },
-      "resumen_estado": "automatico"
+      "landmark": false
     },
     {
       "pmid": "42965663",
@@ -242,8 +147,8 @@
       ],
       "abstract": "Strength training often prioritizes exact repetition, potentially constraining movement exploration and adaptability. Optimal Movement Variability Hypothesis posits that structured variability builds robust coordination and improves responsiveness to perturbations, yet whether trainees can accurately execute squats under such variability remains unclear. Grounded in motor-learning and complex-systems accounts, we tested whether young adults can track variable targets with and without structure, while squatting. Participants controlled a virtual avatar with deep/shallow squats and lateral leans to follow onscreen targets. Sixty-seven individuals were randomized to three conditions: non-variable (repeated positions; n = 18), structured variability (pink noise positions; n = 24), and non-structured variability (white-noise positions; n = 25). Performance was assessed across five sets of 30 targets. Accuracy was quantified as target-avatar spatial error; temporal organization was indexed with detrended fluctuation analysis (DFA). The structured and non-variable groups exhibited lower spatial error than the non-structured group, particularly in later sets. DFA was highest in the structured group, intermediate in the non-structured group, and lowest in the non-variable group, indicating more persistent temporal organization under structured variability. Findings indicate that structured-variability squats match traditional accuracy while promoting more organized temporal structure, supporting integration into training and the feasibility of gamified resistance protocols to enhance robustness and skill.",
       "temas": [
-        "ejercicios",
-        "fuerza"
+        "fuerza",
+        "ejercicios"
       ],
       "mesh": [
         "Humans",
@@ -262,17 +167,7 @@
       "retractado": false,
       "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42965663/",
       "url_doi": "https://doi.org/10.1080/02640414.2026.2757276",
-      "resumen": {
-        "objetivo": "No reportado en el resumen",
-        "entrenamiento": "No reportado en el resumen",
-        "poblacion": "No reportado en el resumen",
-        "resultados": "No reportado en el resumen",
-        "conclusion": "No reportado en el resumen",
-        "aplicacion_practica": "No reportado en el resumen",
-        "limitaciones": "No reportado en el resumen",
-        "datos_clave": {}
-      },
-      "resumen_estado": "automatico"
+      "landmark": false
     },
     {
       "pmid": "42927465",
@@ -294,9 +189,9 @@
       ],
       "abstract": "This study determined the physiological correlates of lower-extremity performance capacity in trained male soccer players by integrating assessments of muscle twitch mechanics, neural activation, and architecture. Forty-four trained male soccer players underwent vastus lateralis (VL) assessments using tensiomyography (TMG), surface electromyography (normalised to maximal voluntary contraction; %MVC), and ultrasonography (muscle thickness, pennation angle, and estimated fascicle length). Lower-extremity performance capacity was operationalised as countermovement jump (CMJ) height and half-squat one-repetition maximum (1RM). Stepwise multiple linear regression analyses were performed to identify the variables most strongly associated with performance. The models explained 34% of the variance in CMJ height and 42% of the variance in 1RM strength (p < 0.001). Jump performance was independently associated with greater neural activation (%MVC) and twitch displacement (Dm), and with shorter sustained time (Ts). Maximal strength was associated with longer contraction time (Tc), greater Dm, and higher %MVC. Muscle thickness was not retained in the final multivariate models despite its bivariate correlation with strength; estimated fascicle length was unrelated to jump performance and did not improve model fit. In trained male soccer players, lower-extremity performance capacity was more closely related to evoked twitch electro-mechanical characteristics and activation intensity than to resting muscle architecture.Trial registration: ClinicalTrials.gov NCT06982937 (registered 5 May 2025).",
       "temas": [
+        "fuerza",
         "cargas",
-        "ejercicios",
-        "fuerza"
+        "ejercicios"
       ],
       "mesh": [
         "Humans",
@@ -316,17 +211,7 @@
       "retractado": false,
       "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42927465/",
       "url_doi": "https://doi.org/10.1080/02640414.2026.2750650",
-      "resumen": {
-        "objetivo": "No reportado en el resumen",
-        "entrenamiento": "No reportado en el resumen",
-        "poblacion": "No reportado en el resumen",
-        "resultados": "No reportado en el resumen",
-        "conclusion": "No reportado en el resumen",
-        "aplicacion_practica": "No reportado en el resumen",
-        "limitaciones": "No reportado en el resumen",
-        "datos_clave": {}
-      },
-      "resumen_estado": "automatico"
+      "landmark": false
     },
     {
       "pmid": "42977036",
@@ -346,8 +231,8 @@
       ],
       "abstract": "Age-associated loss of muscle mass and function, termed sarcopenia, increases morbidity and mortality risks concomitant with decreased physical activity. Chronic exercise training is the most effective countermeasure against sarcopenia, but physical limitations create a barrier to participation in the elderly. Investigation into alternative pharmaceutical and nutraceutical treatments to prevent sarcopenia and maintain muscle plasticity late-in-life are therefore warranted. Polyamine metabolism regulates many facets of skeletal muscle biology with the potential for targeted treatments in conditions of compromised muscle health and plasticity. Particularly, spermidine is shown to benefit muscle health in mammalian models of ageing and exercise training. Endogenous production of spermidine is partially regulated by the enzyme spermine oxidase (SMOX). SMOX catabolism cleaves spermine into spermidine to maintain a healthy polyamine pool. Anabolic signaling regulates SMOX expression suggesting a supporting role of polyamines during muscle hypertrophy. SMOX overexpression in skeletal muscle retains muscle fiber size in atrophy-inducing animal models (e.g. immobilization, fasting, denervation) potentially driven by reciprocal downregulation of p21, a marker of cellular senescence. In satellite cells, spermidine improves satellite cell function by restoring autophagy and mitophagy, potentially related to anti-ageing Yamanaka factors. Abundance of SMOX is highest in fast-twitch muscle fiber types but can respond in a fiber-type and exercise dependent manner. In humans, higher basal SMOX expression after strength training correlates to higher strength gains, but investigations of SMOX's actions in humans are lacking. Further defining the role of SMOX in animal and human models will facilitate future skeletal muscle-specific therapeutics to promote youthfulness during ageing.",
       "temas": [
-        "fuerza",
         "hipertrofia",
+        "fuerza",
         "rango-de-movimiento"
       ],
       "mesh": [
@@ -365,17 +250,7 @@
       "retractado": false,
       "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42977036/",
       "url_doi": "https://doi.org/10.1016/j.arr.2026.103437",
-      "resumen": {
-        "objetivo": "No reportado en el resumen",
-        "entrenamiento": "No reportado en el resumen",
-        "poblacion": "No reportado en el resumen",
-        "resultados": "No reportado en el resumen",
-        "conclusion": "No reportado en el resumen",
-        "aplicacion_practica": "No reportado en el resumen",
-        "limitaciones": "No reportado en el resumen",
-        "datos_clave": {}
-      },
-      "resumen_estado": "automatico"
+      "landmark": false
     },
     {
       "pmid": "42832309",
@@ -397,9 +272,9 @@
       ],
       "abstract": "Creatine supplementation is one of the most widely studied nutritional strategies for enhancing resistance-training adaptations and skeletal muscle development. This narrative review evaluates the evidence linking creatine supplementation with skeletal muscle hypertrophy, integrating mechanistic insights, nutritional considerations, and practical applications. Current evidence indicates that creatine primarily supports hypertrophic adaptation by increasing phosphocreatine availability and enhancing the capacity to perform high-intensity training, thereby increasing the mechanical stimulus for muscle growth. Creatine-associated increases in lean mass should, however, be interpreted cautiously because changes may reflect a combination of intracellular water expansion, glycogen-associated water storage, and genuine increases in contractile tissue. Proposed molecular mechanisms, including anabolic signaling, myogenic regulation, myostatin modulation, and satellite-cell-related responses, remain biologically plausible but vary considerably in evidential strength and require further validation in contemporary human trials. Individual responses may be influenced by age, sex, baseline creatine status, dietary patterns, and training characteristics. From a nutritional perspective, creatine-fortified foods represent a promising application area, although formulation stability, processing challenges, and consumer acceptance require further investigation. Future research should prioritize standardized hypertrophy assessments and longer-duration interventions to clarify the direct and indirect contributions of creatine to skeletal muscle adaptation.",
       "temas": [
-        "cargas",
+        "hipertrofia",
         "fuerza",
-        "hipertrofia"
+        "cargas"
       ],
       "mesh": [
         "Creatine",
@@ -416,17 +291,7 @@
       "retractado": false,
       "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42832309/",
       "url_doi": "https://doi.org/10.1080/10408398.2026.2742761",
-      "resumen": {
-        "objetivo": "No reportado en el resumen",
-        "entrenamiento": "No reportado en el resumen",
-        "poblacion": "No reportado en el resumen",
-        "resultados": "No reportado en el resumen",
-        "conclusion": "No reportado en el resumen",
-        "aplicacion_practica": "No reportado en el resumen",
-        "limitaciones": "No reportado en el resumen",
-        "datos_clave": {}
-      },
-      "resumen_estado": "automatico"
+      "landmark": false
     },
     {
       "pmid": "42906120",
@@ -447,27 +312,15 @@
       ],
       "abstract": "Yan, X, Zuo, Z, Nitsche, MA, Zhang, X, and Qi, F. Multiple sessions of transcranial direct current stimulation combined with squat training improve lower-limb maximum strength in healthy adult men. J Strength Cond Res 41(1): e1-e9, 2027-This study aimed to investigate the effects of transcranial direct current stimulation (tDCS) combined with Squat training (ST) on lower-limb maximum strength in healthy adult men. Sixty men (age: 21.6 ± 2.1 years, height: 177.5 ± 5.3 cm, body mass: 73.1 ± 7.4 kg) were randomly assigned to 4 groups (tDCS + ST group, sham tDCS + ST group, tDCS + rest group, sham tDCS + rest group). The 6-week intervention program was implemented with biweekly sessions, totaling 12 treatment sessions, each separated by a minimum 48-hour interval. After the tDCS intervention, the ST groups performed squat exercises while the tDCS + rest and sham tDCS + rest groups sat quietly for 30 minutes. Lower-limb maximal muscle strength was measured at 4 distinct time points: preintervention (T0), 24 hours post-third week intervention (T1), 24 hours post-sixth week final session (T2), and 1 week post-entire intervention completion (T3). Key evaluation metrics were measured, including 1 repetition maximum (1RM) squat, knee extensor and flexor peak torque, and rectus femoris cross-sectional area (CSA). Significant improvements in 1RM, knee extensor strength, and nondominant rectus femoris CSA were observed in both tDCS + ST and sham tDCS + ST groups compared with the sham tDCS-only group ( p < 0.05). No differences in knee strength, 1RM, or rectus femoris CSA were observed between the tDCS + rest and sham tDCS + rest groups. The results indicate that anodal tDCS combined with ST does not yield additional training benefits on lower-limb maximal strength in healthy adults when compared with ST alone.",
       "temas": [
-        "ejercicios",
-        "fuerza"
+        "fuerza",
+        "ejercicios"
       ],
       "mesh": [],
       "puntaje": 5,
       "retractado": false,
       "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42906120/",
       "url_doi": "https://doi.org/10.1519/JSC.0000000000005626",
-      "resumen": {
-        "objetivo": "No reportado en el resumen",
-        "entrenamiento": "No reportado en el resumen",
-        "poblacion": "No reportado en el resumen",
-        "resultados": "No reportado en el resumen",
-        "conclusion": "No reportado en el resumen",
-        "aplicacion_practica": "No reportado en el resumen",
-        "limitaciones": "No reportado en el resumen",
-        "datos_clave": {
-          "duracion_semanas": "6"
-        }
-      },
-      "resumen_estado": "automatico"
+      "landmark": false
     },
     {
       "pmid": "42507495",
@@ -487,26 +340,16 @@
       ],
       "abstract": "Stevens, LJ, Carey, DL, Gastin, PB, and James, LP. Validity and reliability of a 3-point load-velocity profile for predicting hex bar deadlift 1 repetition maximum. J Strength Cond Res 41(1): 6-12, 2027-This study assessed the between-session reliability of load-velocity-derived parameters in the hex bar deadlift using a 3-point method and velocity-based load prescription and determined the validity of a predictive 1RM model based on these parameters relative to actual 1RM testing. Nineteen resistance-trained subjects completed 2 testing sessions consisting of a traditional 1RM test and a submaximal 3-load load-velocity assessment using the hex bar deadlift. Between-session reliability of measures derived from the load-velocity profile and 1RM testing were evaluated using coefficient of variation (CV) and intraclass correlation coefficient (ICC). A linear mixed-effects model was used to predict 1RM from theoretical maximal load (L 0 ) and theoretical maximum velocity (V 0 ) derived from individual load-velocity profiles. Bland-Altman plots with 95% limits of agreement were used to assess the level of agreement between methods. Between sessions, L 0 showed excellent reliability (CV = 5.2%, ICC = 0.97), while V 0 was generally less reliable (CV = 6.0%, ICC = 0.70). The predictive model explained nearly all variance in actual 1RM (marginal R2 = 0.975), with both L 0 and V 0 contributing significantly ( p < 0.05). Predicted 1RM values were highly similar to actual 1RM values on average; however, the limits of agreement (±15.7 kg) suggest that the 2 methods are not directly interchangeable. Overall, the methodology used in this study provides a feasible alternative for assessing maximal strength, offering a less fatiguing and efficient option for athlete monitoring. However, due to individual variability, predicted 1RM values should not be used interchangeably with direct 1RM testing.",
       "temas": [
+        "fuerza",
         "cargas",
-        "ejercicios",
-        "fuerza"
+        "ejercicios"
       ],
       "mesh": [],
       "puntaje": 5,
       "retractado": false,
       "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42507495/",
       "url_doi": "https://doi.org/10.1519/JSC.0000000000005628",
-      "resumen": {
-        "objetivo": "No reportado en el resumen",
-        "entrenamiento": "No reportado en el resumen",
-        "poblacion": "No reportado en el resumen",
-        "resultados": "No reportado en el resumen",
-        "conclusion": "No reportado en el resumen",
-        "aplicacion_practica": "No reportado en el resumen",
-        "limitaciones": "No reportado en el resumen",
-        "datos_clave": {}
-      },
-      "resumen_estado": "automatico"
+      "landmark": false
     },
     {
       "pmid": "42679855",
@@ -529,26 +372,16 @@
       ],
       "abstract": "Trama, S, Macchi, R, Pâris, B, Bertin, D, Regnaud, J, Nicol, C, and Hays, A. Biomechanical and neuromuscular comparison of horizontal and vertical squat jumps. J Strength Cond Res 41(1): 27-35, 2027-Compared with the vertical squat jump (VSJ), the horizontal squat jump (HSJ) offers a safer alternative, as the jumper performs it while lying down, which also eliminates landing impact. The aim of this study was to investigate the mechanical outputs from each test, with the potential to guide future applications in training and rehabilitation programs. Sixteen male athletes performed VSJ at body mass (BM) and HSJ on a frictionless sled at 0, 20, 40, 60, 80, and 100% BM. Force plates and linear encoders were used to measure peak force /BM , mean force /BM , mean net force, net impulse, rate of force development (RFD /BM ), time to peak force, velocity at takeoff (Vto), mean linear velocity (V mean ), peak power /BM , and push-off distance (Hpo). Hip, knee, and ankle angular velocities were recorded in parallel with the surface electromyographic (EMG) activity of 7 lower-limb muscles. All HSJ conditions showed lower Vto, V mean , and peak power /BM than VSJ ( p < 0.001), mainly due to a shorter Hpo ( p < 0.001). In terms of force production, HSJ had higher values for mean net force, RFD /BM , F max/BM (40-100% BM), and F mean/BM (80-100% BM) than VSJ ( p < 0.05). Regardless of the load, the slope of EMG activity of all lower-limb extensors increased more sharply in the HSJ than in the VSJ, particularly for the gluteus maximus (GMax). In rehabilitation or training contexts, the HSJ should be prioritized to enhance explosive strength and motor unit recruitment, whereas the VSJ may be more suitable for improving force production at higher velocities than in the HSJ. In addition, the HSJ appears to be a promising exercise for activating the GMax.",
       "temas": [
+        "fuerza",
         "cargas",
-        "ejercicios",
-        "fuerza"
+        "ejercicios"
       ],
       "mesh": [],
       "puntaje": 5,
       "retractado": false,
       "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42679855/",
       "url_doi": "https://doi.org/10.1519/JSC.0000000000005658",
-      "resumen": {
-        "objetivo": "No reportado en el resumen",
-        "entrenamiento": "No reportado en el resumen",
-        "poblacion": "No reportado en el resumen",
-        "resultados": "No reportado en el resumen",
-        "conclusion": "No reportado en el resumen",
-        "aplicacion_practica": "No reportado en el resumen",
-        "limitaciones": "No reportado en el resumen",
-        "datos_clave": {}
-      },
-      "resumen_estado": "automatico"
+      "landmark": false
     },
     {
       "pmid": "42842475",
@@ -571,29 +404,17 @@
       ],
       "abstract": "Young, AD, Asthana, A, Stephan, JJ, Lee, SY, Newton, NJ, Newland, A, and Perkins, R. Effects of rating of perceived exertion-based deadlift training on muscle performance: A practical approach to program design. J Strength Cond Res 41(1): 13-20, 2027-The purpose of this study was to compare rate of perceived exertion (RPE)-based and fixed %-based deadlift training on muscle strength, fatigue, and body composition. We hypothesized that RPE-based training would yield superior adaptations. Subjects were randomly assigned to RPE- or %-based training (RPE: n = 12, 23.6 ± 1.6, %: n = 12, 25.2 ± 2.1 years, d = 0.327, p > 0.05). Training programs used identical set and repetition schemes but differed in load prescription. Maximum deadlift (DL 1RM) primary outcome and hand grip strength and body composition (dual x-ray absorptiometry) secondary outcomes were assessed before and after training. Fatigue estimates were collected throughout the study using a 100-mm visual analog scale. Nine subjects completed the intervention in each group. Data were analyzed using 2-way mixed-model ANOVAs and independent t -tests, with statistical significance set at p < 0.05 and effect sizes reported. Average DL training volume was similar between groups (RPE: 1,212 ± 159 kg/session, %: 1,338 ± 123 kg/session, d = 0.297, p > 0.05), whereas the % group completed more total training volume (RPE: 2,059 ± 325 kg/session, %: 4,496 ± 582 kg/session, d = 1.715, p < 0.05). Average relative training load was similar between groups (RPE: 82 ± 2% 1 repetition maximum (1RM), %: 80 ± 2% 1RM, d = 0.176, p > 0.05). Deadlift 1RM increased in both groups (RPE: +12.3 ± 2.8 kg, %: +10.8 ± 2.0 kg; η2 = 0.012, p < 0.05). Right hand grip strength increased in the RPE group only (+3.6 ± 1.5 kg, η2 = 0.026, p < 0.05). Average pretraining session fatigue scores were lower only in the RPE group (RPE: 27.8 ± 1.4, mm: 32.7 ± 1.6 mm, p < 0.05). Body composition remained unchanged in both groups. Taken together, findings indicate RPE-based training elicits comparable strength adaptations to %-based loading while being associated with lower perceived fatigue.",
       "temas": [
-        "cargas",
-        "ejercicios",
         "fuerza",
-        "volumen"
+        "volumen",
+        "cargas",
+        "ejercicios"
       ],
       "mesh": [],
       "puntaje": 5,
       "retractado": false,
       "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42842475/",
       "url_doi": "https://doi.org/10.1519/JSC.0000000000005690",
-      "resumen": {
-        "objetivo": "No reportado en el resumen",
-        "entrenamiento": "No reportado en el resumen",
-        "poblacion": "No reportado en el resumen",
-        "resultados": "No reportado en el resumen",
-        "conclusion": "No reportado en el resumen",
-        "aplicacion_practica": "No reportado en el resumen",
-        "limitaciones": "No reportado en el resumen",
-        "datos_clave": {
-          "intensidad_1rm": "2% 1RM"
-        }
-      },
-      "resumen_estado": "automatico"
+      "landmark": false
     },
     {
       "pmid": "42899830",
@@ -612,28 +433,16 @@
       ],
       "abstract": "Engberg Treu Lassen, L, Kersting, UG, and Pessoto Hirata, R. Comparison of functional and traditional strength and power training on U19 soccer players during off-season in Norway: A randomized controlled trial. J Strength Cond Res 41(1): e25-e36, 2027-Functional training emphasizes multiplanar, soccer-specific movement patterns requiring body control, whereas traditional resistance training focuses on maximal force production through stable, bilateral lifts. Although both approaches are common in soccer physical preparation, their relative effects on soccer-specific performance remain uncertain. This study compared the effects of functional vs. traditional strength training on performance outcomes during the offseason in U19 male players. Thirty-three Norwegian players were randomly allocated to a functional training group (FTG, n = 11), a traditional training group (TTG, n = 11), or a control group (CG, n = 11) using stratified, concealed allocation. During the first 4 weeks, all groups completed 2 weekly soccer sessions; FTG and TTG additionally completed 2 supervised 70-minute strength sessions per week. In the final 4 weeks, FTG and TTG continued the twice-weekly strength training, whereas CG ceased organized training. Functional training group performed unilateral, multiplanar free-weight exercises, while TTG performed bilateral, uniplanar machine-based exercises. The primary outcome was technical soccer performance, with mobility, dynamic balance, sprint speed, change of direction, and vertical jump as secondary outcomes. Both FTG and TTG improved Loughborough Soccer Shooting Test (LSST) performance compared with CG (FTG: -0.43 seconds, p = 0.003, d = 1.62; TTG: -0.50 seconds, p < 0.001, d = 1.88). Traditional training group also increased body mass compared with the CG (2.20 kg, p = 0.002, d = 1.65). Functional and traditional strength training produced comparable improvements in LSST time. These findings highlight training dose response and support individualized off-season programs integrating physical preparation with sport-specific demands.",
       "temas": [
-        "frecuencia",
         "fuerza",
-        "volumen"
+        "volumen",
+        "frecuencia"
       ],
       "mesh": [],
       "puntaje": 5,
       "retractado": false,
       "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42899830/",
       "url_doi": "https://doi.org/10.1519/JSC.0000000000005676",
-      "resumen": {
-        "objetivo": "No reportado en el resumen",
-        "entrenamiento": "No reportado en el resumen",
-        "poblacion": "No reportado en el resumen",
-        "resultados": "No reportado en el resumen",
-        "conclusion": "No reportado en el resumen",
-        "aplicacion_practica": "No reportado en el resumen",
-        "limitaciones": "No reportado en el resumen",
-        "datos_clave": {
-          "duracion_semanas": "4"
-        }
-      },
-      "resumen_estado": "automatico"
+      "landmark": false
     },
     {
       "pmid": "43038854",
@@ -651,8 +460,8 @@
       ],
       "abstract": "PURPOSE: This study aimed to explore the associations between acute changes in iliotibial band (ITB) shear wave velocity (SWV) and changes in the SWV of anatomically related muscles, as well as the association between muscle activity during a seated single-leg press exercise and post-exercise ITB SWV.\nMETHODS: Twenty healthy adults performed five sets of 20 single-leg press repetitions at 50 % of their estimated maximal lower-limb extension strength. SWV was measured before and after the experimental protocol in the ITB, tensor fasciae latae (TFL), gluteus maximus (Gmax), gluteus medius (Gmed), and vastus lateralis (VL). Muscle activity during the fifth set was assessed using surface electromyography and normalized to maximal voluntary contraction. Associations were examined using Spearman's rank correlation coefficients with bias-corrected and accelerated 95 % confidence intervals.\nRESULTS: VL SWV significantly decreased following the experimental protocol (Holm-adjusted p < 0.005), whereas no significant pre-post changes were observed in the ITB, TFL, Gmax, or Gmed. No significant correlations were found between the percentage change in ITB SWV and the percentage changes in adjacent-muscle SWV (all Holm-adjusted p ≥ 0.768). Post-exercise ITB SWV was not significantly correlated with muscle activity of any examined muscle (all Holm-adjusted p ≥ 0.596).\nCONCLUSION: Under the experimental conditions, changes in ITB SWV were not significantly associated with concurrent changes in adjacent-muscle SWV, and post-exercise ITB SWV was not significantly associated with muscle activity during the exercise.",
       "temas": [
-        "ejercicios",
-        "fuerza"
+        "fuerza",
+        "ejercicios"
       ],
       "mesh": [
         "Humans",
@@ -671,17 +480,74 @@
       "retractado": false,
       "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/43038854/",
       "url_doi": "https://doi.org/10.1016/j.jbiomech.2026.113682",
-      "resumen": {
-        "objetivo": "This study aimed to explore the associations between acute changes in iliotibial band (ITB) shear wave velocity (SWV) and changes in the SWV of anatomically related muscles, as well as the association between muscle activity during a seated single-leg press exercise and post-exercise ITB SWV.",
-        "entrenamiento": "Twenty healthy adults performed five sets of 20 single-leg press repetitions at 50 % of their estimated maximal lower-limb extension strength. SWV was measured before and after the experimental protocol in the ITB, tensor fasciae latae (TFL), gluteus maximus (Gmax), gluteus medius (Gmed), and vastus lateralis (VL). Muscle activity during the fifth set was assessed using surface electromyography and normalized to maximal voluntary contraction. Associations were examined using Spearman's rank correlation coefficients with bias-corrected and accelerated 95 % confidence intervals.",
-        "poblacion": "No reportado en el resumen",
-        "resultados": "VL SWV significantly decreased following the experimental protocol (Holm-adjusted p < 0.005), whereas no significant pre-post changes were observed in the ITB, TFL, Gmax, or Gmed. No significant correlations were found between the percentage change in ITB SWV and the percentage changes in adjacent-muscle SWV (all Holm-adjusted p ≥ 0.768). Post-exercise ITB SWV was not significantly correlated with muscle activity of any examined muscle (all Holm-adjusted p ≥ 0.596).",
-        "conclusion": "Under the experimental conditions, changes in ITB SWV were not significantly associated with concurrent changes in adjacent-muscle SWV, and post-exercise ITB SWV was not significantly associated with muscle activity during the exercise.",
-        "aplicacion_practica": "No reportado en el resumen",
-        "limitaciones": "No reportado en el resumen",
-        "datos_clave": {}
-      },
-      "resumen_estado": "automatico"
+      "landmark": false
+    },
+    {
+      "pmid": "42956728",
+      "doi": "10.1123/ijspp.2026-0228",
+      "slug": "effects-of-ballistic-and-traditional-half-squat-training-with-light-lo-2027",
+      "titulo": "Effects of Ballistic and Traditional Half-Squat Training With Light Loads on Strength, Jump, and Sprint Performance in Young Rugby Players: A Randomized Controlled Trial.",
+      "autores": [
+        "Santiago Zabaloy",
+        "Piotr Zmijewski",
+        "Tomás T Freitas",
+        "Santiago García Botta",
+        "Juan Francisco Maggiolo",
+        "Juan Aparicio",
+        "Franco Vega",
+        "Thomas Comyns",
+        "Paulo H S M Azevedo",
+        "Lucas A Pereira",
+        "Irineu Loturco"
+      ],
+      "revista": "International journal of sports physiology and performance",
+      "anio": 2027,
+      "tipos": [
+        "Journal Article"
+      ],
+      "abstract": "PURPOSE: This study examined the effects of two 6-week in-season training interventions using light loads (30%-40% 1-repetition maximum) and contrasting strategies: (1) ballistic jump squat (JS) and (2) traditional half squat on strength, jump, and sprint performance in youth rugby players.\nMETHODS: Twenty-five highly trained players completed the randomized controlled trial, training 3 times per week alongside regular rugby practice and competition. Performance assessments included half-squat 1-repetition maximum, mean propulsive velocity, squat jump, countermovement jump, and 30-m sprint speed at 3 time points.\nRESULTS: Both groups improved maximal strength and jump performance, with greater gains observed in the JS group (≈7% vs 4% for strength, ≈16% vs 8% for jump performance). The JS group also showed specific improvements in relative strength and heavy-load mean propulsive velocity, whereas the half-squat group improved mean propulsive velocity at lighter loads. A significant group × time interaction was found for countermovement jump, favoring the JS condition. Despite these neuromuscular improvements, sprint performance decreased in both groups, with no between-group differences.\nCONCLUSIONS: These findings suggest that light-load ballistic training may provide a more effective stimulus for improving strength and power qualities during the in-season period, likely due to its velocity-oriented and fully accelerative nature. However, strength-power gains alone appear insufficient to prevent decreases in sprint performance under congested fixture schedules. From a practical standpoint, incorporating light-load ballistic exercises may enhance neuromuscular performance while minimizing fatigue, but additional sprint-specific training is required to maintain or improve sprint speed in youth rugby players.",
+      "temas": [
+        "fuerza",
+        "cargas",
+        "ejercicios"
+      ],
+      "mesh": [],
+      "puntaje": 5,
+      "retractado": false,
+      "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42956728/",
+      "url_doi": "https://doi.org/10.1123/ijspp.2026-0228",
+      "landmark": false
+    },
+    {
+      "pmid": "42838125",
+      "doi": "10.1123/ijspp.2025-0684",
+      "slug": "acute-effects-of-interset-proprioceptive-neuromuscular-facilitation-st-2027",
+      "titulo": "Acute Effects of Interset Proprioceptive Neuromuscular Facilitation Stretching on Repetition Performance and Blood Lactate Responses in Resistance-Trained Young Men.",
+      "autores": [
+        "Alihan Şahbaz",
+        "Zarife Pancar",
+        "Muhammet Taha Ilhan",
+        "Burak Karaca",
+        "Zuher Hadded",
+        "Kadir Diler",
+        "Alexios Batrakoulis"
+      ],
+      "revista": "International journal of sports physiology and performance",
+      "anio": 2027,
+      "tipos": [
+        "Journal Article"
+      ],
+      "abstract": "PURPOSE: This study aimed to investigate the acute effects of different interset proprioceptive neuromuscular facilitation (PNF) stretching protocols on repetition performance, total load, blood lactate concentration, and rating of perceived exertion during a resistance training session.\nMETHODS: Twelve resistance-trained men (age: 20.83 [1.03] y; height: 1.79 [0.04] m; body mass: 73.50 [5.60] kg; body mass index: 22.99 [1.67] kg/m2) participated in a randomized crossover design. Participants completed 4 interset rest protocols: Combined PNF (COM), Hold-Relax (HR), Contract-Relax (CR), and Passive Rest (PASREST). Butterfly and lat pulldown exercises were performed, with all sets completed to muscular failure. Repetition performance, total load, blood lactate concentration, and rating of perceived exertion were assessed for each protocol.\nRESULTS: The CR protocol resulted in higher repetition performance and total load compared with PASREST and HR across both exercises (P < .05), while COM produced superior repetition performance and total load compared with PASREST in the butterfly exercise (P < .05). Blood lactate concentration was lower in COM compared with PASREST and HR at selected time points (P < .05), with both COM and CR demonstrating relatively lower lactate concentrations than PASREST at the postexercise time point (T3). Rating of perceived exertion values were higher in COM and HR, whereas CR demonstrated lower perceived exertion alongside maintained performance.\nCONCLUSIONS: Among the interset PNF stretching protocols, the CR method provides the most balanced performance-fatigue profile, combining high repetition performance with lower perceived exertion. In contrast, the COM may offer a metabolically favorable response, as indicated by lower lactate concentrations at selected time points, although this is accompanied by higher perceptual load. These findings should be considered exploratory and hypothesis-generating, given the small sample size and the absence of prospective registration.\nPRACTICAL APPLICATIONS: Interset PNF strategies may be used to optimize performance and metabolic responses in resistance-trained individuals, particularly in multiset, upper-body resistance training performed to muscular failure. Coaches may select specific protocols based on training goals, using CR to sustain performance with lower perceptual strain, or COM when targeting metabolic responses despite higher perceptual load.",
+      "temas": [
+        "cargas",
+        "proximidad-al-fallo"
+      ],
+      "mesh": [],
+      "puntaje": 5,
+      "retractado": false,
+      "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42838125/",
+      "url_doi": "https://doi.org/10.1123/ijspp.2025-0684",
+      "landmark": false
     },
     {
       "pmid": "42765482",
@@ -703,8 +569,8 @@
       ],
       "abstract": "OBJECTIVE: This study aimed to determine (1) the effects of resistance training combined with creatine supplementation on muscle strength (upper- and lower-body strength) and body composition (lean mass, fat mass, body-fat percentage, and body mass), and (2) whether these effects were moderated by participant characteristics (age, gender, and training experience) and intervention protocols (intervention duration, weekly frequency, dosing strategy, daily dose, and supplementation protocol).\nMETHODS: We conducted a systematic search of PubMed, Web of Science, Cochrane Library, Embase, and EBSCO from database inception through April 21 2025, and performed backward citation tracking to identify additional relevant trials. Hedge's g (g) served as the summary effect size for each outcome. Meta-analysis was performed using a three-level random-effects model in the metafor package (R). Potential moderators were explored via subgroup analyses and meta-regression.\nRESULTS: Sixty-three studies (n = 1489) were included. Compared with resistance training alone (RT), resistance training plus creatine (RT + CR) produced significant increases in upper-body strength (g = 0.54, p < 0.001), lower-body strength (g = 0.55, p < 0.001), lean mass (g = 0.30, p < 0.001), and body mass (g = 0.12, p = 0.04), and a significant reduction in body-fat percentage (g = -0.14, p = 0.02). No significant difference emerged for fat mass (g = -0.10, p = 0.14). Exploratory subgroup analyses suggested that age may be associated with strength gains, with statistically significant between-subgroup differences observed for both upper- and lower-body strength. These findings should be interpreted cautiously because multiple moderator analyses were conducted and the age subgroups were unevenly represented. Exploratory meta-regression also suggested an inverse association between age and strength effects, with larger effects observed in studies involving younger participants. Neither subgroup nor meta-regression analyses identified consistent moderators for body composition outcomes.\nCONCLUSION: Compared with resistance training alone, resistance training combined with creatine supplementation significantly enhanced muscle strength and lean body mass, without a significant effect on fat mass. The modest increase in total body weight was primarily attributable to gains in lean body mass, contributing to a slight reduction in body fat percentage. Among participant characteristics, age appeared to be associated with the magnitude of strength effects, although this exploratory finding should be interpreted cautiously given the uneven representation of age subgroups. Intervention-protocol variables did not significantly influence the outcomes. These conclusions should also be interpreted within the context of heterogeneous and incompletely reported nutritional intake and training backgrounds across the included trials.",
       "temas": [
-        "frecuencia",
-        "fuerza"
+        "fuerza",
+        "frecuencia"
       ],
       "mesh": [
         "Humans",
@@ -718,17 +584,7 @@
       "retractado": false,
       "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42765482/",
       "url_doi": "https://doi.org/10.1080/15502783.2026.2718316",
-      "resumen": {
-        "objetivo": "This study aimed to determine (1) the effects of resistance training combined with creatine supplementation on muscle strength (upper- and lower-body strength) and body composition (lean mass, fat mass, body-fat percentage, and body mass), and (2) whether these effects were moderated by participant characteristics (age, gender, and training experience) and intervention protocols (intervention duration, weekly frequency, dosing strategy, daily dose, and supplementation protocol).",
-        "entrenamiento": "We conducted a systematic search of PubMed, Web of Science, Cochrane Library, Embase, and EBSCO from database inception through April 21 2025, and performed backward citation tracking to identify additional relevant trials. Hedge's g (g) served as the summary effect size for each outcome. Meta-analysis was performed using a three-level random-effects model in the metafor package (R). Potential moderators were explored via subgroup analyses and meta-regression.",
-        "poblacion": "No reportado en el resumen",
-        "resultados": "Sixty-three studies (n = 1489) were included. Compared with resistance training alone (RT), resistance training plus creatine (RT + CR) produced significant increases in upper-body strength (g = 0.54, p < 0.001), lower-body strength (g = 0.55, p < 0.001), lean mass (g = 0.30, p < 0.001), and body mass (g = 0.12, p = 0.04), and a significant reduction in body-fat percentage (g = -0.14, p = 0.02). No significant difference emerged for fat mass (g = -0.10, p = 0.14). Exploratory subgroup analyses suggested that age may be associated with strength gains, with statistically significant between-subgroup differences observed for both upper- and lower-body strength. These findings should be interpreted cautiously because multiple moderator analyses were conducted and the age subgroups were unevenly represented. Exploratory meta-regression also suggested an inverse association between age and strength effects, with larger effects observed in studies involving younger participants. Neither subgroup nor meta-regression analyses identified consistent moderators for body composition outcomes.",
-        "conclusion": "Compared with resistance training alone, resistance training combined with creatine supplementation significantly enhanced muscle strength and lean body mass, without a significant effect on fat mass. The modest increase in total body weight was primarily attributable to gains in lean body mass, contributing to a slight reduction in body fat percentage. Among participant characteristics, age appeared to be associated with the magnitude of strength effects, although this exploratory finding should be interpreted cautiously given the uneven representation of age subgroups. Intervention-protocol variables did not significantly influence the outcomes. These conclusions should also be interpreted within the context of heterogeneous and incompletely reported nutritional intake and training backgrounds across the included trials.",
-        "aplicacion_practica": "No reportado en el resumen",
-        "limitaciones": "No reportado en el resumen",
-        "datos_clave": {}
-      },
-      "resumen_estado": "pendiente_revision"
+      "landmark": false
     },
     {
       "pmid": "42954267",
@@ -765,19 +621,7 @@
       "retractado": false,
       "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42954267/",
       "url_doi": "https://doi.org/10.1080/15502783.2026.2752317",
-      "resumen": {
-        "objetivo": "Dietary protein supplements are commonly consumed to support increases in lean body mass among healthy adults engaged in resistance training (RT). Although whey protein has been extensively investigated, plant-based protein supplements have emerged as a viable alternative for individuals who avoid animal-derived products.",
-        "entrenamiento": "The present study aims to evaluate, through a systematic review and meta-analysis, the effects of plant-based versus whey protein supplementation on body composition in untrained adults (18-59 years) undergoing RT, using Dual-Energy X-Ray Absorptiometry (DEXA). The systematic review was conducted according to the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) 2020 checklist and was registered in PROSPERO (CRD420251145410). Searches were conducted in PubMed, Web of Science, and ScienceDirect, identifying 5 studies that met the inclusion criteria for qualitative synthesis and meta-analysis.",
-        "poblacion": "No reportado en el resumen",
-        "resultados": "When combined with RT, both plant-based and whey protein supplementation were associated with improvements in lean body mass (LBM) and body fat mass (BFM), with no significant between-group differences observed.",
-        "conclusion": "Thus, soy- and pea-based protein supplements may support favorable body composition changes in adults initiating RT and could be considered practical nutritional options for individuals seeking alternatives to whey protein. Regarding chia-based protein, the available evidence is currently limited to a single study that did not demonstrate significant changes in lean body mass; therefore, firm conclusions regarding its efficacy cannot be drawn at this time.",
-        "aplicacion_practica": "No reportado en el resumen",
-        "limitaciones": "No reportado en el resumen",
-        "datos_clave": {
-          "estudios_incluidos": "5"
-        }
-      },
-      "resumen_estado": "pendiente_revision"
+      "landmark": false
     },
     {
       "pmid": "41343037",
@@ -800,10 +644,10 @@
       ],
       "abstract": "BACKGROUND: Weekly set volume and frequency are used to manipulate resistance training dosage. Previous research has identified higher weekly set volume as enhancing muscle hypertrophy and strength gains, but the nature of the dose-response relationship still needs to be investigated. Mixed evidence exists regarding the effects of higher weekly frequency.\nOBJECTIVE: We aimed to explore the dose-response relationships between key resistance training dosage variables (weekly set volume and frequency) and strength and hypertrophy.\nMETHODS: Before meta-analyzing the volume and frequency research, all contributing resistance training sets were classified as direct or indirect, depending on their specificity to the hypertrophy/strength measurement. Then, weekly set volume/frequency for indirect sets was quantified as 1 for 'total,' 0.5 for 'fractional,' and 0 for 'direct.' A series of multi-level meta-regressions were performed for muscle hypertrophy and strength, utilizing 67 total studies of 2058 participants (79.1% male, 20.9% female; average age 25.16 ± 5.22 years). All models were adjusted for the duration of the intervention and training status.\nRESULTS: The relative evidence for the 'fractional' quantification method was strongest; therefore, this quantification method was used for the primary meta-regression models. The posterior probability of the marginal slope exceeding zero for the effect of volume on both hypertrophy and strength was 100%, indicating that gains in muscle size and strength increase as volume increases. However, both best-fit models suggest diminishing returns, with the diminishing returns for strength being considerably more pronounced. The posterior probability of the marginal slope exceeding zero for frequency's effect on hypertrophy was less than 100%, indicating compatibility with negligible effects. In contrast, the posterior probability for strength was 100%, suggesting strength gains increase with increasing frequency, albeit with diminishing returns.\nCONCLUSIONS: Distinguishing between direct and indirect sets appears essential for predicting adaptations to a given resistance training protocol, such as using the 'fractional' quantification method. This method's dose-response models revealed that volume and frequency have unique dose-response relationships with each hypertrophy and strength gains. The dose-response relationship between volume and hypertrophy appears to differ from that with strength, with the latter exhibiting more pronounced diminishing returns. The dose-response relationship between frequency and hypertrophy appears to differ from that with strength, as only the latter exhibits consistently identifiable effects.",
       "temas": [
-        "frecuencia",
-        "fuerza",
         "hipertrofia",
-        "volumen"
+        "fuerza",
+        "volumen",
+        "frecuencia"
       ],
       "mesh": [
         "Resistance Training",
@@ -820,20 +664,7 @@
       "retractado": false,
       "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/41343037/",
       "url_doi": "https://doi.org/10.1007/s40279-025-02344-w",
-      "resumen": {
-        "objetivo": "Weekly set volume and frequency are used to manipulate resistance training dosage. Previous research has identified higher weekly set volume as enhancing muscle hypertrophy and strength gains, but the nature of the dose-response relationship still needs to be investigated. Mixed evidence exists regarding the effects of higher weekly frequency. We aimed to explore the dose-response relationships between key resistance training dosage variables (weekly set volume and frequency) and strength and hypertrophy.",
-        "entrenamiento": "Before meta-analyzing the volume and frequency research, all contributing resistance training sets were classified as direct or indirect, depending on their specificity to the hypertrophy/strength measurement. Then, weekly set volume/frequency for indirect sets was quantified as 1 for 'total,' 0.5 for 'fractional,' and 0 for 'direct.' A series of multi-level meta-regressions were performed for muscle hypertrophy and strength, utilizing 67 total studies of 2058 participants (79.1% male, 20.9% female; average age 25.16 ± 5.22 years). All models were adjusted for the duration of the intervention and training status.",
-        "poblacion": "No reportado en el resumen",
-        "resultados": "The relative evidence for the 'fractional' quantification method was strongest; therefore, this quantification method was used for the primary meta-regression models. The posterior probability of the marginal slope exceeding zero for the effect of volume on both hypertrophy and strength was 100%, indicating that gains in muscle size and strength increase as volume increases. However, both best-fit models suggest diminishing returns, with the diminishing returns for strength being considerably more pronounced. The posterior probability of the marginal slope exceeding zero for frequency's effect on hypertrophy was less than 100%, indicating compatibility with negligible effects. In contrast, the posterior probability for strength was 100%, suggesting strength gains increase with increasing frequency, albeit with diminishing returns.",
-        "conclusion": "Distinguishing between direct and indirect sets appears essential for predicting adaptations to a given resistance training protocol, such as using the 'fractional' quantification method. This method's dose-response models revealed that volume and frequency have unique dose-response relationships with each hypertrophy and strength gains. The dose-response relationship between volume and hypertrophy appears to differ from that with strength, with the latter exhibiting more pronounced diminishing returns. The dose-response relationship between frequency and hypertrophy appears to differ from that with strength, as only the latter exhibits consistently identifiable effects.",
-        "aplicacion_practica": "No reportado en el resumen",
-        "limitaciones": "No reportado en el resumen",
-        "datos_clave": {
-          "participantes": "2058",
-          "estudios_incluidos": "67"
-        }
-      },
-      "resumen_estado": "pendiente_revision"
+      "landmark": true
     },
     {
       "pmid": "43092945",
@@ -893,7 +724,8 @@
           "estudios_incluidos": "13"
         }
       },
-      "resumen_estado": "pendiente_revision"
+      "resumen_estado": "pendiente_revision",
+      "landmark": false
     },
     {
       "pmid": "42141930",
@@ -915,8 +747,8 @@
       ],
       "abstract": "BACKGROUND: Menopause is accompanied by accelerated losses in muscle mass and strength and declining bone density. Whether creatine monohydrate benefits postmenopausal women are uncertain.\nMETHODS: We systematically reviewed randomized, placebo-controlled trials examining creatine supplementation, with or without resistance training (RT), in postmenopausal women. MEDLINE, Embase, Scopus, Web of Science, SPORTDiscus, and Cochrane CENTRAL were searched from 2000 to August 2025, supplemented by trial registries and reference-list screening. Eligible studies included postmenopausal women aged ≥40-45 years, intervention durations ≥6 weeks for primary analyses, and outcomes including DXA-derived lean mass, one-repetition maximum (1RM) strength, bone mineral density, physical function, and safety. Dual screening, duplicate extraction, and Cochrane RoB 2 assessment were performed. Random-effects meta-analysis used the Paule-Mandel estimator for τ² with Hartung-Knapp-Sidik-Jonkman adjustment. Heterogeneity (τ², I²), 95% prediction intervals, subgroup analyses by RT status, exploratory dose/duration meta-regression, small-study effects, and GRADE certainty were assessed.\nRESULTS: Seven RCTs (n = 608 randomized; duration 12-104 weeks, median 38 weeks) enrolled postmenopausal women (mean age ≈ 62 y). Lean mass (k = 5; n = 338) favored creatine: mean difference (MD) + 0.37 kg (95% CI + 0.05 to + 0.69; I² = 25%; τ² = 0.01; 95% PI -0.10 to + 0.84). Leg-press 1RM (k = 3; n = 111) improved with creatine: MD + 7.5 kg (95% CI + 2.2 to + 12.8; I² = 0%). Benefits were evident when creatine ≥ 5 g·day⁻¹ was combined with RT; trials using ≤ 3 g·day⁻¹ without RT showed no measurable effect. Bone density was unchanged overall. Adverse events were mild and similar to placebo; renal indices were unchanged. Risk of bias was mostly \"some concerns;\" one large, preregistered, double-blind RCT was at low risk.\nCONCLUSIONS: In postmenopausal women, creatine, particularly ≥ 5 g·day⁻¹ with RT, yields small but meaningful gains in lean mass and strength without evidence of harm. Effects on bone density remain unclear.Registration: This review was not prospectively registered. De-identified data and supplementary materials were deposited on OSF after completion of the analysis (DOI: 10.17605/OSF.IO/BVTRZ).",
       "temas": [
-        "fuerza",
-        "hipertrofia"
+        "hipertrofia",
+        "fuerza"
       ],
       "mesh": [
         "Female",
@@ -936,19 +768,7 @@
       "retractado": false,
       "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42141930/",
       "url_doi": "https://doi.org/10.1080/15502783.2026.2668435",
-      "resumen": {
-        "objetivo": "Menopause is accompanied by accelerated losses in muscle mass and strength and declining bone density. Whether creatine monohydrate benefits postmenopausal women are uncertain.",
-        "entrenamiento": "We systematically reviewed randomized, placebo-controlled trials examining creatine supplementation, with or without resistance training (RT), in postmenopausal women. MEDLINE, Embase, Scopus, Web of Science, SPORTDiscus, and Cochrane CENTRAL were searched from 2000 to August 2025, supplemented by trial registries and reference-list screening. Eligible studies included postmenopausal women aged ≥40-45 years, intervention durations ≥6 weeks for primary analyses, and outcomes including DXA-derived lean mass, one-repetition maximum (1RM) strength, bone mineral density, physical function, and safety. Dual screening, duplicate extraction, and Cochrane RoB 2 assessment were performed. Random-effects meta-analysis used the Paule-Mandel estimator for τ² with Hartung-Knapp-Sidik-Jonkman adjustment. Heterogeneity (τ², I²), 95% prediction intervals, subgroup analyses by RT status, exploratory dose/duration meta-regression, small-study effects, and GRADE certainty were assessed.",
-        "poblacion": "No reportado en el resumen",
-        "resultados": "Seven RCTs (n = 608 randomized; duration 12-104 weeks, median 38 weeks) enrolled postmenopausal women (mean age ≈ 62 y). Lean mass (k = 5; n = 338) favored creatine: mean difference (MD) + 0.37 kg (95% CI + 0.05 to + 0.69; I² = 25%; τ² = 0.01; 95% PI -0.10 to + 0.84). Leg-press 1RM (k = 3; n = 111) improved with creatine: MD + 7.5 kg (95% CI + 2.2 to + 12.8; I² = 0%). Benefits were evident when creatine ≥ 5 g·day⁻¹ was combined with RT; trials using ≤ 3 g·day⁻¹ without RT showed no measurable effect. Bone density was unchanged overall. Adverse events were mild and similar to placebo; renal indices were unchanged. Risk of bias was mostly \"some concerns;\" one large, preregistered, double-blind RCT was at low risk.",
-        "conclusion": "In postmenopausal women, creatine, particularly ≥ 5 g·day⁻¹ with RT, yields small but meaningful gains in lean mass and strength without evidence of harm. Effects on bone density remain unclear.Registration: This review was not prospectively registered. De-identified data and supplementary materials were deposited on OSF after completion of the analysis (DOI: 10.17605/OSF.IO/BVTRZ).",
-        "aplicacion_practica": "No reportado en el resumen",
-        "limitaciones": "No reportado en el resumen",
-        "datos_clave": {
-          "duracion_semanas": "6"
-        }
-      },
-      "resumen_estado": "pendiente_revision"
+      "landmark": false
     },
     {
       "pmid": "43058226",
@@ -1002,7 +822,8 @@
           "estudios_incluidos": "166"
         }
       },
-      "resumen_estado": "pendiente_revision"
+      "resumen_estado": "pendiente_revision",
+      "landmark": false
     },
     {
       "pmid": "42862730",
@@ -1040,17 +861,7 @@
       "retractado": false,
       "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42862730/",
       "url_doi": "https://doi.org/10.1080/15502783.2026.2740224",
-      "resumen": {
-        "objetivo": "The combination of protein intake and resistance training (RT) plays a pivotal role in stimulating muscle protein synthesis (MPS), yet the impact of different protein sources remains an area of active investigation. Therefore, a systematic review incorporating standard and dose‒response network meta-analyses was performed.",
-        "entrenamiento": "Systematic literature search was conducted in PubMed, EBSCOhost (including MEDLINE, SPORTDiscus, CINAHL), and Scopus. Eligible studies included healthy adults (≥18 years) who were undergoing acute resistance exercise followed by a single protein bolus (any type or dose, except blends or enriched with anabolic agents). Muscle biopsies were required before and after RT/protein intake without additional food in between. Trials measuring hourly MPS rates via tracer techniques were included (n = 51).",
-        "poblacion": "No reportado en el resumen",
-        "resultados": "In the standard network meta-analysis (NMA), native whey (P-score = 0.81, MD = 0.05% [0.00; 0.10]), pea protein (0.77, MD = 0.05% [-0.02; 0.11]), whole egg protein (0.72, MD = 0.04% [-0.01; 0.09]), mycoprotein (0.66, MD = 0.03% [-0.02; 0.08]), and whey protein (0.58, MD = 0.02% [0.01; 0.04]) ranked highest for estimated efficacy in stimulating post-RT hourly MPS (in descending order) (only whey protein showed a statistically significant effect) with low to moderate certainty of evidence. Dose‒response NMA revealed that certain animal- (native whey and whole egg protein) and plant- (pea and mycoprotein) based protein sources to show the highest predicted MPS responses with doses of 18-25 g.",
-        "conclusion": "Animal- (native whey, whey, whole egg) and plant-based (pea, mycoprotein) proteins ranked similarly for estimated acute MPS stimulation when combined with RT; however, only whey protein showed a statistically significant effect, and protein sources represented by few studies should be interpreted with caution.",
-        "aplicacion_practica": "No reportado en el resumen",
-        "limitaciones": "No reportado en el resumen",
-        "datos_clave": {}
-      },
-      "resumen_estado": "pendiente_revision"
+      "landmark": false
     },
     {
       "pmid": "43128721",
@@ -1092,7 +903,8 @@
           "duracion_semanas": "4"
         }
       },
-      "resumen_estado": "pendiente_revision"
+      "resumen_estado": "pendiente_revision",
+      "landmark": false
     },
     {
       "pmid": "43079598",
@@ -1133,7 +945,8 @@
           "participantes": "1,655"
         }
       },
-      "resumen_estado": "pendiente_revision"
+      "resumen_estado": "pendiente_revision",
+      "landmark": false
     },
     {
       "pmid": "43134946",
@@ -1175,7 +988,8 @@
           "estudios_incluidos": "32"
         }
       },
-      "resumen_estado": "pendiente_revision"
+      "resumen_estado": "pendiente_revision",
+      "landmark": false
     },
     {
       "pmid": "43155272",
@@ -1216,7 +1030,8 @@
         "limitaciones": "No reportado en el resumen",
         "datos_clave": {}
       },
-      "resumen_estado": "pendiente_revision"
+      "resumen_estado": "pendiente_revision",
+      "landmark": false
     },
     {
       "pmid": "43171007",
@@ -1255,7 +1070,8 @@
           "participantes": "437"
         }
       },
-      "resumen_estado": "pendiente_revision"
+      "resumen_estado": "pendiente_revision",
+      "landmark": false
     },
     {
       "pmid": "43114550",
@@ -1299,7 +1115,8 @@
           "estudios_incluidos": "27"
         }
       },
-      "resumen_estado": "pendiente_revision"
+      "resumen_estado": "pendiente_revision",
+      "landmark": false
     },
     {
       "pmid": "43016410",
@@ -1342,7 +1159,8 @@
           "estudios_incluidos": "24"
         }
       },
-      "resumen_estado": "pendiente_revision"
+      "resumen_estado": "pendiente_revision",
+      "landmark": false
     },
     {
       "pmid": "43128551",
@@ -1381,7 +1199,8 @@
           "estudios_incluidos": "16"
         }
       },
-      "resumen_estado": "pendiente_revision"
+      "resumen_estado": "pendiente_revision",
+      "landmark": false
     },
     {
       "pmid": "43016583",
@@ -1422,7 +1241,8 @@
           "participantes": "1587"
         }
       },
-      "resumen_estado": "pendiente_revision"
+      "resumen_estado": "pendiente_revision",
+      "landmark": false
     },
     {
       "pmid": "43092893",
@@ -1478,7 +1298,8 @@
           "estudios_incluidos": "395"
         }
       },
-      "resumen_estado": "pendiente_revision"
+      "resumen_estado": "pendiente_revision",
+      "landmark": false
     },
     {
       "pmid": "43095819",
@@ -1535,7 +1356,8 @@
           "intensidad_1rm": "80% 1RM"
         }
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43129750",
@@ -1592,7 +1414,8 @@
           "intensidad_1rm": "85% 1RM"
         }
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43129759",
@@ -1644,7 +1467,8 @@
           "duracion_semanas": "8"
         }
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "42112616",
@@ -1672,9 +1496,9 @@
       ],
       "abstract": "BACKGROUND: PAPE is a physiological phenomenon that temporarily enhances muscular strength and responsiveness following high-intensity muscle activity. This study aimed to investigate the acute effects of a PAPE protocol combined with taurine supplementation on anaerobic performance, blood lactate levels, and neuromuscular fatigue in highly trained male wrestlers.\nMETHODS: Twenty elite male wrestlers participated in a double-blind, crossover design comprising three separate sessions: (i) control with no supplementation or PAPE protocol (CON), (ii) PAPE protocol with placebo (PAPE*PLA), and (iii) PAPE protocol with taurine supplementation (PAPE*TAU). In the PAPE*PLA and PAPE*TAU conditions, participants completed 3 sets of 8 repetitions of squat and hip thrust exercises at 85% of their one-repetition maximum. Either a taurine supplement or a sucrose placebo was administered 60 minutes before the protocol. Five minutes after the PAPE protocol, the Wingate anaerobic power (WanT) test was conducted, while CMJ tests were performed before (CMJ-pre), immediately after (CMJ-post), and five minutes following (CMJ-post-5) the WanT.\nRESULTS: The PAPE*TAU condition resulted in significantly higher peak power output (16.76% increase; p = 0.048) and power relative to body mass (22.24% increase; p = 0.028) compared to PAPE*PLA and CON. Additionally, post-test blood lactate levels were significantly lower in the PAPE*TAU condition (p < 0.05), and CMJ performance was significantly better post-exercise (p < 0.05), indicating reduced neuromuscular fatigue.\nCONCLUSION: In conclusion, the combination of the PAPE protocol with taurine supplementation enhances anaerobic performance, supports neuromuscular function, and promotes metabolic recovery following high-intensity exercise. These findings suggest a synergistic effect that may benefit athletes engaged in explosive and anaerobic sports such as wrestling.",
       "temas": [
+        "fuerza",
         "cargas",
-        "ejercicios",
-        "fuerza"
+        "ejercicios"
       ],
       "mesh": [
         "Humans",
@@ -1694,17 +1518,7 @@
       "retractado": false,
       "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42112616/",
       "url_doi": "https://doi.org/10.1080/15502783.2026.2673071",
-      "resumen": {
-        "objetivo": "PAPE is a physiological phenomenon that temporarily enhances muscular strength and responsiveness following high-intensity muscle activity. This study aimed to investigate the acute effects of a PAPE protocol combined with taurine supplementation on anaerobic performance, blood lactate levels, and neuromuscular fatigue in highly trained male wrestlers.",
-        "entrenamiento": "Twenty elite male wrestlers participated in a double-blind, crossover design comprising three separate sessions: (i) control with no supplementation or PAPE protocol (CON), (ii) PAPE protocol with placebo (PAPE*PLA), and (iii) PAPE protocol with taurine supplementation (PAPE*TAU). In the PAPE*PLA and PAPE*TAU conditions, participants completed 3 sets of 8 repetitions of squat and hip thrust exercises at 85% of their one-repetition maximum. Either a taurine supplement or a sucrose placebo was administered 60 minutes before the protocol. Five minutes after the PAPE protocol, the Wingate anaerobic power (WanT) test was conducted, while CMJ tests were performed before (CMJ-pre), immediately after (CMJ-post), and five minutes following (CMJ-post-5) the WanT.",
-        "poblacion": "No reportado en el resumen",
-        "resultados": "The PAPE*TAU condition resulted in significantly higher peak power output (16.76% increase; p = 0.048) and power relative to body mass (22.24% increase; p = 0.028) compared to PAPE*PLA and CON. Additionally, post-test blood lactate levels were significantly lower in the PAPE*TAU condition (p < 0.05), and CMJ performance was significantly better post-exercise (p < 0.05), indicating reduced neuromuscular fatigue.",
-        "conclusion": "In conclusion, the combination of the PAPE protocol with taurine supplementation enhances anaerobic performance, supports neuromuscular function, and promotes metabolic recovery following high-intensity exercise. These findings suggest a synergistic effect that may benefit athletes engaged in explosive and anaerobic sports such as wrestling.",
-        "aplicacion_practica": "No reportado en el resumen",
-        "limitaciones": "No reportado en el resumen",
-        "datos_clave": {}
-      },
-      "resumen_estado": "automatico"
+      "landmark": false
     },
     {
       "pmid": "43014013",
@@ -1762,7 +1576,8 @@
           "duracion_semanas": "12"
         }
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43129752",
@@ -1817,7 +1632,8 @@
           "intensidad_1rm": "90% 1RM"
         }
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43129773",
@@ -1871,7 +1687,8 @@
           "estudios_incluidos": "72"
         }
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "42735207",
@@ -1893,8 +1710,8 @@
       ],
       "abstract": "BACKGROUND: Evidence is limited regarding whether assigned protein targets modify responses to resistance training (RT) alone or to the same RT program plus cycling (concurrent training [CT]) in middle-aged and older women. This randomized 2 × 3 factorial trial examined bioelectrical impedance analysis (BIA)-derived skeletal muscle mass (SMM; primary outcome), other body composition outcomes, muscular and functional performance, and cycle-derived estimated VO₂max.\nMETHODS: In this randomized 2 × 3 factorial trial, 108 women aged 40-77 years were assigned to 12 weeks of supervised RT or CT (identical RT followed by cycling) and protein targets of 0.8, 1.6, or 2.2 g·kg-1·d-1. Baseline-adjusted ANCOVA tested training × protein interactions and marginal training and protein effects. Complete-case analyses included 83 participants.\nRESULTS: For SMM, no training-condition × protein-target interaction (p = 0.856), marginal protein-target effect (p = 0.726), or marginal training-condition effect (p = 0.273) was detected. CT had a lower baseline-adjusted week-12 BFP than RT (adjusted difference, -2.04 percentage points; 95% CI, -2.94 to -1.14; p < 0.001). RT had a higher baseline-adjusted week-12 leg-press estimated 1-RM than CT (CT - RT: -6.68 kg; 95% CI, -8.32 to -5.04; p < 0.001), whereas CT had a higher baseline-adjusted week-12 cycle-derived estimated VO₂max (adjusted difference, 4.53 mL·kg-1·min-1; 95% CI, 3.80 to 5.25; p < 0.001). No detectable marginal protein-target effects or training-condition × protein-target interactions were observed for the key secondary outcomes.\nCONCLUSIONS: No detectable differences in SMM or key secondary outcomes were attributable to assigned protein target. Compared with RT, CT favored estimated aerobic fitness and BFP, whereas RT favored leg-press strength. Because CT included additional cycling and greater exercise exposure, these differences cannot be attributed solely to training modality. Null protein findings do not establish equivalence among doses.",
       "temas": [
-        "fuerza",
-        "hipertrofia"
+        "hipertrofia",
+        "fuerza"
       ],
       "mesh": [
         "Humans",
@@ -1914,20 +1731,7 @@
       "retractado": false,
       "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42735207/",
       "url_doi": "https://doi.org/10.1080/15502783.2026.2720742",
-      "resumen": {
-        "objetivo": "Evidence is limited regarding whether assigned protein targets modify responses to resistance training (RT) alone or to the same RT program plus cycling (concurrent training [CT]) in middle-aged and older women. This randomized 2 × 3 factorial trial examined bioelectrical impedance analysis (BIA)-derived skeletal muscle mass (SMM; primary outcome), other body composition outcomes, muscular and functional performance, and cycle-derived estimated VO₂max.",
-        "entrenamiento": "In this randomized 2 × 3 factorial trial, 108 women aged 40-77 years were assigned to 12 weeks of supervised RT or CT (identical RT followed by cycling) and protein targets of 0.8, 1.6, or 2.2 g·kg-1·d-1. Baseline-adjusted ANCOVA tested training × protein interactions and marginal training and protein effects. Complete-case analyses included 83 participants.",
-        "poblacion": "No reportado en el resumen",
-        "resultados": "For SMM, no training-condition × protein-target interaction (p = 0.856), marginal protein-target effect (p = 0.726), or marginal training-condition effect (p = 0.273) was detected. CT had a lower baseline-adjusted week-12 BFP than RT (adjusted difference, -2.04 percentage points; 95% CI, -2.94 to -1.14; p < 0.001). RT had a higher baseline-adjusted week-12 leg-press estimated 1-RM than CT (CT - RT: -6.68 kg; 95% CI, -8.32 to -5.04; p < 0.001), whereas CT had a higher baseline-adjusted week-12 cycle-derived estimated VO₂max (adjusted difference, 4.53 mL·kg-1·min-1; 95% CI, 3.80 to 5.25; p < 0.001). No detectable marginal protein-target effects or training-condition × protein-target interactions were observed for the key secondary outcomes.",
-        "conclusion": "No detectable differences in SMM or key secondary outcomes were attributable to assigned protein target. Compared with RT, CT favored estimated aerobic fitness and BFP, whereas RT favored leg-press strength. Because CT included additional cycling and greater exercise exposure, these differences cannot be attributed solely to training modality. Null protein findings do not establish equivalence among doses.",
-        "aplicacion_practica": "No reportado en el resumen",
-        "limitaciones": "No reportado en el resumen",
-        "datos_clave": {
-          "participantes": "108",
-          "duracion_semanas": "12"
-        }
-      },
-      "resumen_estado": "automatico"
+      "landmark": false
     },
     {
       "pmid": "43165046",
@@ -1983,7 +1787,8 @@
           "duracion_semanas": "16"
         }
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43017997",
@@ -2036,7 +1841,8 @@
           "duracion_semanas": "8"
         }
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43129335",
@@ -2090,7 +1896,8 @@
         "limitaciones": "No reportado en el resumen",
         "datos_clave": {}
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43147779",
@@ -2111,8 +1918,8 @@
       ],
       "abstract": "PURPOSE: To compare post-supplementation performance and muscle soreness in collegiate male basketball players receiving pyrroloquinoline quinone (PQQ) or placebo during the off-season.\nMETHODS: Sixteen players (age 18.5 ± 1.2 years) entered a randomized, double-blind trial of PQQ disodium salt (20 mg/day; n = 8) or placebo (PLA; n = 8) for 28 days. Back squat one-repetition maximum (1RM) was assessed before and after supplementation; other performance outcomes were assessed only afterward. Participants completed a 120-min Wingate, jump, sprint, agility, and strength testing battery. Lower-limb soreness was assessed with a 100-mm visual analog scale (VAS) at 24 h and 48 h. Between-group comparisons used Welch t-tests, with Holm correction applied to the two soreness time points.\nRESULTS: Wingate peak power was higher in PQQ than PLA (1025 ± 92 vs. 928 ± 88 W; mean difference 97 W, 95% CI 0.4 to 193.6 W; p = 0.049; d = 1.08). Exploratory relative peak power also favored PQQ (p = 0.025). Other performance comparisons were not statistically significant. At 48 h, soreness was lower in PQQ (difference -15.9 mm, pointwise 95% CI -29.0 to -2.8 mm; Holm-adjusted p = 0.043). The 24-h comparison was not statistically significant (difference -15.7 mm, pointwise 95% CI -31.6 to 0.2 mm; Holm-adjusted p = 0.053). No adverse events were reported.\nCONCLUSION: Higher post-supplementation peak power and lower 48-h soreness were observed in the PQQ group. The small sample, incomplete baseline assessment, multiple comparisons, and approximate analyzes limit interpretation. These exploratory findings require confirmation and do not establish improvement from baseline or faster physiological recovery.",
       "temas": [
-        "ejercicios",
-        "fuerza"
+        "fuerza",
+        "ejercicios"
       ],
       "mesh": [
         "Humans",
@@ -2132,17 +1939,7 @@
       "retractado": false,
       "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/43147779/",
       "url_doi": "https://doi.org/10.1080/15502783.2026.2760648",
-      "resumen": {
-        "objetivo": "To compare post-supplementation performance and muscle soreness in collegiate male basketball players receiving pyrroloquinoline quinone (PQQ) or placebo during the off-season.",
-        "entrenamiento": "Sixteen players (age 18.5 ± 1.2 years) entered a randomized, double-blind trial of PQQ disodium salt (20 mg/day; n = 8) or placebo (PLA; n = 8) for 28 days. Back squat one-repetition maximum (1RM) was assessed before and after supplementation; other performance outcomes were assessed only afterward. Participants completed a 120-min Wingate, jump, sprint, agility, and strength testing battery. Lower-limb soreness was assessed with a 100-mm visual analog scale (VAS) at 24 h and 48 h. Between-group comparisons used Welch t-tests, with Holm correction applied to the two soreness time points.",
-        "poblacion": "No reportado en el resumen",
-        "resultados": "Wingate peak power was higher in PQQ than PLA (1025 ± 92 vs. 928 ± 88 W; mean difference 97 W, 95% CI 0.4 to 193.6 W; p = 0.049; d = 1.08). Exploratory relative peak power also favored PQQ (p = 0.025). Other performance comparisons were not statistically significant. At 48 h, soreness was lower in PQQ (difference -15.9 mm, pointwise 95% CI -29.0 to -2.8 mm; Holm-adjusted p = 0.043). The 24-h comparison was not statistically significant (difference -15.7 mm, pointwise 95% CI -31.6 to 0.2 mm; Holm-adjusted p = 0.053). No adverse events were reported.",
-        "conclusion": "Higher post-supplementation peak power and lower 48-h soreness were observed in the PQQ group. The small sample, incomplete baseline assessment, multiple comparisons, and approximate analyzes limit interpretation. These exploratory findings require confirmation and do not establish improvement from baseline or faster physiological recovery.",
-        "aplicacion_practica": "No reportado en el resumen",
-        "limitaciones": "No reportado en el resumen",
-        "datos_clave": {}
-      },
-      "resumen_estado": "automatico"
+      "landmark": false
     },
     {
       "pmid": "43139977",
@@ -2193,7 +1990,8 @@
         "limitaciones": "No reportado en el resumen",
         "datos_clave": {}
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "42867412",
@@ -2239,17 +2037,7 @@
       "retractado": false,
       "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42867412/",
       "url_doi": "https://doi.org/10.1080/15502783.2026.2740266",
-      "resumen": {
-        "objetivo": "No reportado en el resumen",
-        "entrenamiento": "No reportado en el resumen",
-        "poblacion": "No reportado en el resumen",
-        "resultados": "No reportado en el resumen",
-        "conclusion": "No reportado en el resumen",
-        "aplicacion_practica": "No reportado en el resumen",
-        "limitaciones": "No reportado en el resumen",
-        "datos_clave": {}
-      },
-      "resumen_estado": "automatico"
+      "landmark": false
     },
     {
       "pmid": "43052581",
@@ -2290,7 +2078,8 @@
           "estudios_incluidos": "342"
         }
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43116611",
@@ -2331,7 +2120,8 @@
         "limitaciones": "No reportado en el resumen",
         "datos_clave": {}
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43091535",
@@ -2382,7 +2172,8 @@
         "limitaciones": "No reportado en el resumen",
         "datos_clave": {}
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43091526",
@@ -2434,7 +2225,8 @@
         "limitaciones": "No reportado en el resumen",
         "datos_clave": {}
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43050990",
@@ -2478,7 +2270,8 @@
           "participantes": "2026"
         }
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43090668",
@@ -2517,7 +2310,8 @@
         "limitaciones": "No reportado en el resumen",
         "datos_clave": {}
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43165032",
@@ -2569,7 +2363,8 @@
         "limitaciones": "No reportado en el resumen",
         "datos_clave": {}
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43010723",
@@ -2611,7 +2406,8 @@
           "participantes": "4930"
         }
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43083339",
@@ -2648,7 +2444,8 @@
         "limitaciones": "No reportado en el resumen",
         "datos_clave": {}
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43139663",
@@ -2694,7 +2491,8 @@
           "estudios_incluidos": "66"
         }
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43083352",
@@ -2733,7 +2531,8 @@
         "limitaciones": "No reportado en el resumen",
         "datos_clave": {}
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43091765",
@@ -2786,7 +2585,8 @@
           "estudios_incluidos": "458"
         }
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43007655",
@@ -2807,9 +2607,9 @@
       ],
       "abstract": "BACKGROUND: Body recomposition is the concurrent increase in fat-free mass (FFM) or skeletal muscle mass and decrease in fat mass (FM) within the same intervention period. Although hypertrophy is commonly pursued in energy surplus and FM loss in energy deficit, controlled trials indicate that recomposition can occur when progressive resistance training (PRT), adequate protein intake, and an appropriate energy prescription are combined.\nMETHODS: We conducted a structured narrative review of randomised trials, meta-analyses, and selected mechanistic studies in adults, with emphasis on FFM, FM, strength, and performance outcomes. Device heterogeneity was considered when interpreting evidence, with greatest weight placed on four-compartment and dual-energy X-ray absorptiometry (DXA) outcomes.\nRESULTS: PRT combined with higher protein intake, typically ~1.6-2.4 g/kg/day and higher relative intakes during energy restriction or leanness, is the most consistent strategy for recomposition. Effects are largest in untrained individuals and those with higher adiposity, smaller in trained or lean athletes, and still feasible in older adults when anabolic resistance is addressed with supervised PRT and sufficient protein. Moderate deficits, carbohydrate allocation around key sessions, sleep, and recovery support FFM retention or accretion while facilitating FM loss. Practical applications: Programmes should pair progressive overload with protein-centred diets, modest energy deficits, and periodic monitoring of body composition and performance.\nCONCLUSIONS: Body recomposition is feasible but context-dependent; expected changes are generally modest in trained or lean populations and require individualised adjustment.",
       "temas": [
-        "cargas",
+        "hipertrofia",
         "fuerza",
-        "hipertrofia"
+        "cargas"
       ],
       "mesh": [
         "Humans",
@@ -2829,17 +2629,7 @@
       "retractado": false,
       "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/43007655/",
       "url_doi": "https://doi.org/10.1080/15502783.2026.2743880",
-      "resumen": {
-        "objetivo": "Body recomposition is the concurrent increase in fat-free mass (FFM) or skeletal muscle mass and decrease in fat mass (FM) within the same intervention period. Although hypertrophy is commonly pursued in energy surplus and FM loss in energy deficit, controlled trials indicate that recomposition can occur when progressive resistance training (PRT), adequate protein intake, and an appropriate energy prescription are combined.",
-        "entrenamiento": "We conducted a structured narrative review of randomised trials, meta-analyses, and selected mechanistic studies in adults, with emphasis on FFM, FM, strength, and performance outcomes. Device heterogeneity was considered when interpreting evidence, with greatest weight placed on four-compartment and dual-energy X-ray absorptiometry (DXA) outcomes.",
-        "poblacion": "No reportado en el resumen",
-        "resultados": "PRT combined with higher protein intake, typically ~1.6-2.4 g/kg/day and higher relative intakes during energy restriction or leanness, is the most consistent strategy for recomposition. Effects are largest in untrained individuals and those with higher adiposity, smaller in trained or lean athletes, and still feasible in older adults when anabolic resistance is addressed with supervised PRT and sufficient protein. Moderate deficits, carbohydrate allocation around key sessions, sleep, and recovery support FFM retention or accretion while facilitating FM loss. Practical applications: Programmes should pair progressive overload with protein-centred diets, modest energy deficits, and periodic monitoring of body composition and performance.",
-        "conclusion": "Body recomposition is feasible but context-dependent; expected changes are generally modest in trained or lean populations and require individualised adjustment.",
-        "aplicacion_practica": "No reportado en el resumen",
-        "limitaciones": "No reportado en el resumen",
-        "datos_clave": {}
-      },
-      "resumen_estado": "automatico"
+      "landmark": false
     },
     {
       "pmid": "43117932",
@@ -2875,7 +2665,8 @@
         "limitaciones": "No reportado en el resumen",
         "datos_clave": {}
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43083388",
@@ -2915,7 +2706,8 @@
         "limitaciones": "No reportado en el resumen",
         "datos_clave": {}
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43118908",
@@ -2958,7 +2750,8 @@
           "intensidad_1rm": "80% 1RM"
         }
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43129303",
@@ -3011,7 +2804,8 @@
           "duracion_semanas": "8"
         }
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43159707",
@@ -3054,7 +2848,8 @@
           "participantes": "30"
         }
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43010936",
@@ -3111,7 +2906,8 @@
         "limitaciones": "No reportado en el resumen",
         "datos_clave": {}
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43083368",
@@ -3154,7 +2950,8 @@
         "limitaciones": "No reportado en el resumen",
         "datos_clave": {}
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43144860",
@@ -3199,7 +2996,8 @@
         "limitaciones": "No reportado en el resumen",
         "datos_clave": {}
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43084587",
@@ -3255,7 +3053,8 @@
         "limitaciones": "No reportado en el resumen",
         "datos_clave": {}
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43138251",
@@ -3294,7 +3093,8 @@
           "participantes": "1,340"
         }
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43110707",
@@ -3337,7 +3137,8 @@
         "limitaciones": "No reportado en el resumen",
         "datos_clave": {}
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43021892",
@@ -3381,7 +3182,8 @@
           "intensidad_1rm": "85% 1RM"
         }
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43081360",
@@ -3438,7 +3240,8 @@
         "limitaciones": "No reportado en el resumen",
         "datos_clave": {}
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43090849",
@@ -3480,7 +3283,8 @@
           "duracion_semanas": "16"
         }
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43090441",
@@ -3518,7 +3322,8 @@
         "limitaciones": "No reportado en el resumen",
         "datos_clave": {}
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43103947",
@@ -3553,7 +3358,8 @@
         "limitaciones": "No reportado en el resumen",
         "datos_clave": {}
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43138195",
@@ -3593,7 +3399,8 @@
         "limitaciones": "No reportado en el resumen",
         "datos_clave": {}
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "42981301",
@@ -3635,19 +3442,7 @@
       "retractado": false,
       "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42981301/",
       "url_doi": "https://doi.org/10.1080/15502783.2026.2744348",
-      "resumen": {
-        "objetivo": "High-protein diets have consistently been associated with favorable changes in body composition in both sedentary and exercise-trained populations. Despite abundant evidence supporting protein intakes above the recommended dietary allowance (RDA) for active individuals, the effects of deliberate protein overfeeding, particularly in those already consuming adequate protein, remain incompletely characterized. The primary purpose of this study was to examine the effects of a 4-week protein overfeeding protocol on body composition in exercise-trained men and women. The secondary purpose was to determine whether body composition adaptations differed by FTO rs9939609 genotype.",
-        "entrenamiento": "Fifty-six exercise-trained men and women (age: 22.40 ± 5.78 years; body mass: 75.47 ± 14.98 kg; BMI: 24.52 ± 3.50 kg/m2; resistance training: 5.12 ± 3.35 h/week) were enrolled in a 4-week dietary intervention. Participants were instructed to increase their daily protein intake by approximately 20% above baseline while maintaining habitual training. Body composition was assessed pre- and post-intervention using a multi-frequency bioelectrical impedance device (InBody® 270). Dietary intake was self-monitored via MyFitnessPal®. Thirty-five participants completed both pre- and post-testing assessments and constituted the primary analysis. Linear regression models adjusted for baseline values indicated that FTO genotype was not a significant predictor of body composition changes (p > 0.05).",
-        "poblacion": "No reportado en el resumen",
-        "resultados": "Protein intake trended toward a significant increase over the 4-week period (pre: 146 ± 66 g/day vs. post: 164 ± 79 g/day; p = 0.053), representing an approximate 12% increase. Total energy intake, carbohydrate, and fat intake did not significantly change. Lean body mass increased significantly (pre: 59.95 ± 14.14 kg vs. post: 60.62 ± 14.42 kg; p = 0.005; Cohen's d = 0.31) and total body water increased significantly (pre: 43.85 ± 10.35 L vs. post: 44.34 ± 10.55 L; p = 0.005). Fat mass (p = 0.424), body fat percentage (p = 0.149), and total body mass (p = 0.09) did not significantly change.",
-        "conclusion": "A 4-week modest protein overfeeding protocol in exercise-trained men and women was associated with a significant increase in lean body mass and total body water without concomitant increases in fat mass. These adaptations were not modified by FTO rs9939609 genotype. These findings support the contention that higher protein intakes do not promote fat accretion and may facilitate improvements in body composition in trained individuals.",
-        "aplicacion_practica": "No reportado en el resumen",
-        "limitaciones": "No reportado en el resumen",
-        "datos_clave": {
-          "duracion_semanas": "4"
-        }
-      },
-      "resumen_estado": "automatico"
+      "landmark": false
     },
     {
       "pmid": "43095294",
@@ -3693,7 +3488,8 @@
           "duracion_semanas": "6"
         }
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "42860013",
@@ -3713,8 +3509,8 @@
       ],
       "abstract": "BACKGROUND: Regional lean mass, bone mineral content (BMC), and strength are related in young men, but it is less clear how much these relationships simply reflect shared body and skeletal size in resistance-trained individuals. We therefore examined broad regional associations between lean mass and bone measures, together with selected bone and function relationships, with particular attention to body size.\nMETHODS: This cross-sectional secondary analysis used baseline data from 44 resistance-trained males from a previous four group trial. Whole body dual energy X ray absorptiometry (DXA) provided broad upper body and lower body lean mass measures, BMC, projected bone area, and areal bone mineral density (BMD). We examined associations using Pearson correlations and linear regression with HC3 robust standard errors. Models adjusted for age and height were considered alongside body mass, projected area, and allometric models. Benjamini Hochberg correction across all 18 adjusted cross-sectional tests was prioritized.\nRESULTS: Regional lean mass was positively associated with several BMC outcomes in models adjusted for age and height, including arm BMC (standardized β = 0.605), rib BMC (β = 0.608), leg BMC (β = 0.429), and pelvis BMC (β = 0.550). Several estimates became smaller or less precise when body mass, projected bone area, or allometric scaling was considered. Pelvis BMC was conditionally associated with estimated leg press 1-RM after adjustment for age, height, and lower body lean mass (β = 0.501; 18 test BH q = 0.001). This association, however, cannot distinguish the influence of skeletal size, body proportions, training history, or other unmeasured factors.\nCONCLUSIONS: In resistance-trained males, regional DXA lean mass and bone measures appear to form a phenotype that is strongly influenced by body size. Associations from models adjusted for age and height should therefore be interpreted alongside the size conditioned analyzes. The association between pelvis BMC and estimated leg press 1-RM is best viewed as an exploratory conditional finding within this broader phenotype, rather than evidence of a distinct skeletal contribution to strength.",
       "temas": [
-        "ejercicios",
-        "fuerza"
+        "fuerza",
+        "ejercicios"
       ],
       "mesh": [
         "Humans",
@@ -3734,17 +3530,7 @@
       "retractado": false,
       "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42860013/",
       "url_doi": "https://doi.org/10.1080/15502783.2026.2746457",
-      "resumen": {
-        "objetivo": "Regional lean mass, bone mineral content (BMC), and strength are related in young men, but it is less clear how much these relationships simply reflect shared body and skeletal size in resistance-trained individuals. We therefore examined broad regional associations between lean mass and bone measures, together with selected bone and function relationships, with particular attention to body size.",
-        "entrenamiento": "This cross-sectional secondary analysis used baseline data from 44 resistance-trained males from a previous four group trial. Whole body dual energy X ray absorptiometry (DXA) provided broad upper body and lower body lean mass measures, BMC, projected bone area, and areal bone mineral density (BMD). We examined associations using Pearson correlations and linear regression with HC3 robust standard errors. Models adjusted for age and height were considered alongside body mass, projected area, and allometric models. Benjamini Hochberg correction across all 18 adjusted cross-sectional tests was prioritized.",
-        "poblacion": "No reportado en el resumen",
-        "resultados": "Regional lean mass was positively associated with several BMC outcomes in models adjusted for age and height, including arm BMC (standardized β = 0.605), rib BMC (β = 0.608), leg BMC (β = 0.429), and pelvis BMC (β = 0.550). Several estimates became smaller or less precise when body mass, projected bone area, or allometric scaling was considered. Pelvis BMC was conditionally associated with estimated leg press 1-RM after adjustment for age, height, and lower body lean mass (β = 0.501; 18 test BH q = 0.001). This association, however, cannot distinguish the influence of skeletal size, body proportions, training history, or other unmeasured factors.",
-        "conclusion": "In resistance-trained males, regional DXA lean mass and bone measures appear to form a phenotype that is strongly influenced by body size. Associations from models adjusted for age and height should therefore be interpreted alongside the size conditioned analyzes. The association between pelvis BMC and estimated leg press 1-RM is best viewed as an exploratory conditional finding within this broader phenotype, rather than evidence of a distinct skeletal contribution to strength.",
-        "aplicacion_practica": "No reportado en el resumen",
-        "limitaciones": "No reportado en el resumen",
-        "datos_clave": {}
-      },
-      "resumen_estado": "automatico"
+      "landmark": false
     },
     {
       "pmid": "43171667",
@@ -3787,7 +3573,8 @@
         "limitaciones": "No reportado en el resumen",
         "datos_clave": {}
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43081445",
@@ -3830,7 +3617,8 @@
         "limitaciones": "No reportado en el resumen",
         "datos_clave": {}
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43129476",
@@ -3866,7 +3654,8 @@
         "limitaciones": "No reportado en el resumen",
         "datos_clave": {}
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43083384",
@@ -3907,7 +3696,8 @@
         "limitaciones": "No reportado en el resumen",
         "datos_clave": {}
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43025406",
@@ -3947,7 +3737,8 @@
         "limitaciones": "No reportado en el resumen",
         "datos_clave": {}
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43120668",
@@ -4002,17 +3793,7 @@
       "retractado": false,
       "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/43120668/",
       "url_doi": "https://doi.org/10.1080/19490976.2026.2770264",
-      "resumen": {
-        "objetivo": "No reportado en el resumen",
-        "entrenamiento": "No reportado en el resumen",
-        "poblacion": "No reportado en el resumen",
-        "resultados": "No reportado en el resumen",
-        "conclusion": "No reportado en el resumen",
-        "aplicacion_practica": "No reportado en el resumen",
-        "limitaciones": "No reportado en el resumen",
-        "datos_clave": {}
-      },
-      "resumen_estado": "automatico"
+      "landmark": false
     },
     {
       "pmid": "43090690",
@@ -4052,7 +3833,8 @@
         "limitaciones": "No reportado en el resumen",
         "datos_clave": {}
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43083390",
@@ -4089,7 +3871,8 @@
         "limitaciones": "No reportado en el resumen",
         "datos_clave": {}
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43078077",
@@ -4132,7 +3915,8 @@
           "duracion_semanas": "6"
         }
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43140130",
@@ -4177,7 +3961,8 @@
           "duracion_semanas": "54"
         }
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43083348",
@@ -4215,7 +4000,8 @@
           "duracion_semanas": "8"
         }
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43101921",
@@ -4260,7 +4046,8 @@
           "duracion_semanas": "6"
         }
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43112096",
@@ -4311,7 +4098,8 @@
           "participantes": "163"
         }
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43129458",
@@ -4353,7 +4141,8 @@
           "duracion_semanas": "8"
         }
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43118079",
@@ -4395,7 +4184,8 @@
           "duracion_semanas": "8"
         }
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43133540",
@@ -4436,7 +4226,8 @@
         "limitaciones": "No reportado en el resumen",
         "datos_clave": {}
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43107219",
@@ -4485,7 +4276,8 @@
         "limitaciones": "No reportado en el resumen",
         "datos_clave": {}
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43090645",
@@ -4525,7 +4317,8 @@
         "limitaciones": "No reportado en el resumen",
         "datos_clave": {}
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43047527",
@@ -4565,7 +4358,8 @@
           "duracion_semanas": "8"
         }
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43187210",
@@ -4603,20 +4397,7 @@
       "retractado": false,
       "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/43187210/",
       "url_doi": "https://doi.org/10.1136/bmjopen-2026-126574",
-      "resumen": {
-        "objetivo": "No reportado en el resumen",
-        "entrenamiento": "No reportado en el resumen",
-        "poblacion": "No reportado en el resumen",
-        "resultados": "No reportado en el resumen",
-        "conclusion": "No reportado en el resumen",
-        "aplicacion_practica": "No reportado en el resumen",
-        "limitaciones": "No reportado en el resumen",
-        "datos_clave": {
-          "participantes": "60",
-          "duracion_semanas": "10"
-        }
-      },
-      "resumen_estado": "automatico"
+      "landmark": false
     },
     {
       "pmid": "43082480",
@@ -4664,7 +4445,8 @@
           "intensidad_1rm": "60% 1RM"
         }
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43183101",
@@ -4685,28 +4467,16 @@
       ],
       "abstract": "Curcumin's anti-inflammatory properties suggest that it may enhance adaptations to resistance training (RT), but its integrated effects on hypertrophy, strength, and the underlying systemic environment are not fully understood. This study investigated the effects of curcumin supplementation on muscle mass, strength, and the inflammatory and hormonal responses to a 12 week RT program in trained individuals. In this randomized, double-blind, placebo-controlled trial, eighteen healthy, resistance-trained participants were assigned to a curcumin group (CUR; n = 9; 500 mg of Curcuma longa extract + 5 mg of piperine) or a placebo group (PLA; n = 9). Both groups underwent a supervised 12 week RT program. Outcomes included muscle thickness, maximal strength (1RM), and a panel of inflammatory and hormonal biomarkers. The CUR group demonstrated significantly greater increases in skeletal muscle mass (P = 0.005), biceps thickness (P = 0.002), and vastus lateralis thickness (P = 0.010) compared to PLA. Strength gains were also superior in the CUR group for bench press 1RM (P = 0.003) and barbell curl 1RM (P < 0.001). Systemically, curcumin induced a significant decrease in cortisol (P = 0.039), a reduction in pro-inflammatory IL-6 (P = 0.013), and an increase in anti-inflammatory IL-10 (P < 0.001) compared to placebo. Compared with placebo, CUR supplementation with RT was associated with greater gains in skeletal muscle mass, skeletal muscle thickness, and strength gains. The CUR group also showed lower circulating cortisol and IL-6 and higher IL-10. This study was prospectively registered at the International Clinical Trials Registry Platform (ICTRP) with ID RBR-3775776.",
       "temas": [
-        "ejercicios",
+        "hipertrofia",
         "fuerza",
-        "hipertrofia"
+        "ejercicios"
       ],
       "mesh": [],
       "puntaje": 5,
       "retractado": false,
       "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/43183101/",
       "url_doi": "https://doi.org/10.1039/d6fo04114k",
-      "resumen": {
-        "objetivo": "No reportado en el resumen",
-        "entrenamiento": "No reportado en el resumen",
-        "poblacion": "No reportado en el resumen",
-        "resultados": "No reportado en el resumen",
-        "conclusion": "No reportado en el resumen",
-        "aplicacion_practica": "No reportado en el resumen",
-        "limitaciones": "No reportado en el resumen",
-        "datos_clave": {
-          "duracion_semanas": "12"
-        }
-      },
-      "resumen_estado": "automatico"
+      "landmark": false
     },
     {
       "pmid": "43137463",
@@ -4745,7 +4515,8 @@
           "duracion_semanas": "12"
         }
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43159536",
@@ -4796,7 +4567,8 @@
           "intensidad_1rm": "85% 1RM"
         }
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43155345",
@@ -4845,7 +4617,8 @@
         "limitaciones": "No reportado en el resumen",
         "datos_clave": {}
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
     },
     {
       "pmid": "43159356",
@@ -4902,7 +4675,626 @@
           "participantes": "64,923"
         }
       },
-      "resumen_estado": "automatico"
+      "resumen_estado": "automatico",
+      "landmark": false
+    },
+    {
+      "pmid": "43192052",
+      "doi": "10.1139/apnm-2026-0324",
+      "slug": "exercise-snack-like-distribution-of-resistance-exercise-training-is-si-2026",
+      "titulo": "Exercise \"Snack\"-like Distribution of Resistance Exercise Training is Similarly Effective for Muscle Adaptation as Straight-sets over 8-Weeks of Training.",
+      "autores": [
+        "Ella Vrbanac",
+        "Jonah D Dekker",
+        "Daniel Basile",
+        "Kevin Boldt"
+      ],
+      "revista": "Applied physiology, nutrition, and metabolism = Physiologie appliquee, nutrition et metabolisme",
+      "anio": 2026,
+      "tipos": [
+        "Journal Article"
+      ],
+      "abstract": "Resistance training is an effective strategy for improving muscle mass and performance. However, participation remains low, with perceived lack of time frequently cited as a primary barrier. Exercise \"snacks\", or short bouts of activity performed throughout the day, may offer a time-efficient alternative, though their effectiveness for resistance training is unclear. Therefore, the purpose of this study was to compare the effects of distributed resistance training (exercise \"snacks\") and traditional straight-set training on muscle thickness and muscle performance. Twelve recreationally active females completed an 8-week unilateral resistance training intervention 3x/week, comprised of three sets of 8-12 repetitions of biceps curls. On each day, with one limb, they performed straight sets with 2 minutes rest between sets, and with the other limb they performed distributed sets with >1.5 hours rest between sets. Muscle thickness was measured using ultrasound, while muscle strength, power, and endurance were measured using a dynamometer, before and after the 8-weeks of training. Significant main effects for time were observed for muscle thickness (p ≤ 0.032), peak power (p = 0.009), and muscular endurance (p = 0.006), but were not observed for strength (p=0.093). However, there were no group*time interactions, or significant main effects observed between conditions (p ≥ 0.118). Distribution of resistance training throughout the day like \"snacks\" produces adaptations comparable to those of traditional straight-set training and may serve as a practical, time-efficient strategy to integrate exercise into daily routines.",
+      "temas": [
+        "hipertrofia",
+        "fuerza",
+        "ejercicios"
+      ],
+      "mesh": [],
+      "puntaje": 5,
+      "retractado": false,
+      "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/43192052/",
+      "url_doi": "https://doi.org/10.1139/apnm-2026-0324",
+      "landmark": false
+    },
+    {
+      "pmid": "43188244",
+      "doi": "10.1186/s13102-026-02343-y",
+      "slug": "do-lower-repetition-targets-lead-to-greater-training-adaptations-a-ran-2026",
+      "titulo": "Do lower repetition targets lead to greater training adaptations? A randomized trial of two whole-program resistance training regimens using a monozygotic twin design.",
+      "autores": [
+        "Simon Gavanda",
+        "Steffen Held",
+        "Eduard Isenmann",
+        "Stuart M Phillips",
+        "Stephan Geisler"
+      ],
+      "revista": "BMC sports science, medicine & rehabilitation",
+      "anio": 2026,
+      "tipos": [
+        "Journal Article"
+      ],
+      "abstract": "PURPOSE: The optimal repetition target for resistance training remains debated. This study compared two whole-program resistance training (RT) regimens using 10- versus 20-repetition targets within a monozygotic twin-pair design.\nMETHODS: Seven monozygotic twin pairs (n = 14) completed 13 weeks of RT. Within each pair, twins were randomized to a whole-program RT regimen targeting 10 (Set10) or 20 repetitions (Set20) per set. Dietary intake was standardized to maintain an energy surplus. Pre- to post-intervention changes were analyzed using a Bayesian framework.\nRESULTS: Both conditions showed pre- to post increases in most outcomes. Observed mean changes in fat-free mass (FFM: Set10 + 1.76 ± 2.57 kg; Set20 -0.21 ± 1.40 kg) and muscle mass (MM: Set10 + 1.94 ± 2.33 kg; Set20 0.00 ± 1.39 kg) diverged between conditions, with Set10 showing positive point estimates while Set20 remained near baseline. Changes in muscle thickness were modest in both groups, with between-condition credible intervals including zero. Between-group estimates generally favored Set10, whereas Set20 showed a larger observed fat mass increase. However, all between-group credible intervals crossed zero. Bayes factors (BF10) indicated at most weak evidence for between-group differences. Posterior mean standardized mean differences (SMDs) were small on the change-score standard deviation scale, with estimates of 0.30 for FFM and 0.27 for MM. Absolute strength contrasts were 3.44 kg for back squat and 1.50 kg for bench press; both 95% intervals included zero.\nCONCLUSION: Between-condition estimates were imprecise and established neither superiority nor equivalence. The present findings do not provide sufficient evidence to recommend one of the two whole-program repetition targets over the other under the training and nutritional conditions studied.\nCLINICAL TRIAL NUMBER: German Clinical Trials Register (DRKS), DRKS00041397, registered 26 August 2026. Retrospectively registered.",
+      "temas": [
+        "hipertrofia",
+        "fuerza",
+        "ejercicios"
+      ],
+      "mesh": [],
+      "puntaje": 5,
+      "retractado": false,
+      "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/43188244/",
+      "url_doi": "https://doi.org/10.1186/s13102-026-02343-y",
+      "landmark": false
+    },
+    {
+      "pmid": "43190607",
+      "doi": "10.23736/S0022-4707.26.18225-5",
+      "slug": "the-effects-of-six-weeks-of-thigh-loading-or-strength-training-on-spri-2026",
+      "titulo": "The effects of six weeks of thigh loading or strength training on sprint performance, power, strength and body composition.",
+      "autores": [
+        "Gabriel F A Bertochi",
+        "Márcio F Tasinafo Júnior",
+        "Gabriel V Martins",
+        "Enrico F Puggina"
+      ],
+      "revista": "The Journal of sports medicine and physical fitness",
+      "anio": 2026,
+      "tipos": [
+        "Journal Article"
+      ],
+      "abstract": "BACKGROUND: Sprint performance, optimal body composition, neuromuscular power, and strength are critical for track and field performance. However, the comparative adaptations to thigh-loaded sprint training and structured strength training remain unexamined. This study investigated the effects of a six-week intervention incorporating either thigh-loaded sprint training or structured strength training on sprint performance, strength, power, and body composition.\nMETHODS: Seventeen male track and field athletes were assigned to a thigh-loaded sprint training group (TL; 5% of body mass attached to the thighs during all sprints), a combined strength and sprint training group (ST), or a control group (CON). Pre- and post-training assessments included 20-m sprint times, segmental body composition, countermovement jump (CMJ), squat jump (SJ), drop jump (DJ), eccentric utilization ratio, six-repetition maximum (6-RM) for back squat (BS) and stiff-legged deadlift (SLD), and isokinetic knee extension and flexion strength. Training load was monitored continuously, and data were analyzed via repeated-measures ANOVA (P<0.05).\nRESULTS: Significant pre- to post-test improvements were observed for 20-m sprint times (-1.16±1.84%), total arm mass (2.18±4.92%), arm lean mass (2.66±4.84%), CMJ (7.46±8.20%), SJ (6.27±9.54%), DJ (7.24±7.29%), 6-RM BS (9.18±17.47%), and 6-RM SLD (4.84±6.65%).\nCONCLUSIONS: Both thigh-loaded sprint training and structured strength training combined with high-volume sprinting may effectively improve sprint performance, body composition, strength, and power in amateur track and field athletes, offering viable alternatives to traditional training routines.",
+      "temas": [
+        "fuerza",
+        "cargas",
+        "ejercicios"
+      ],
+      "mesh": [],
+      "puntaje": 5,
+      "retractado": false,
+      "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/43190607/",
+      "url_doi": "https://doi.org/10.23736/S0022-4707.26.18225-5",
+      "landmark": false
+    },
+    {
+      "pmid": "38970765",
+      "doi": "10.1007/s40279-024-02069-2",
+      "slug": "exploring-the-dose-response-relationship-between-estimated-resistance-2024",
+      "titulo": "Exploring the Dose-Response Relationship Between Estimated Resistance Training Proximity to Failure, Strength Gain, and Muscle Hypertrophy: A Series of Meta-Regressions.",
+      "autores": [
+        "Zac P Robinson",
+        "Joshua C Pelland",
+        "Jacob F Remmert",
+        "Martin C Refalo",
+        "Ivan Jukic",
+        "James Steele",
+        "Michael C Zourdos"
+      ],
+      "revista": "Sports medicine (Auckland, N.Z.)",
+      "anio": 2024,
+      "tipos": [
+        "Journal Article",
+        "Meta-Analysis"
+      ],
+      "abstract": "BACKGROUND: The proximity to failure in which sets are terminated has gained attention in the scientific literature as a potentially key resistance training variable. Multiple meta-analyses have directly (i.e., failure versus not to failure) or indirectly (e.g., velocity loss, alternative set structures) evaluated the effect of proximity to failure on strength and muscle hypertrophy outcomes categorically; however, the dose-response effects of proximity to failure have not been analyzed collectively in a continuous manner.\nOBJECTIVE: To meta-analyze the aforementioned areas of relevant research, proximity to failure was quantified as the number of repetitions in reserve (RIR). Importantly, the RIR associated with each effect in the analysis was estimated on the basis of the available descriptions of the training interventions in each study. Data were extracted and a series of exploratory multilevel meta-regressions were performed for outcomes related to both strength and muscle hypertrophy. A range of sensitivity analyses were also performed. All models were adjusted for the effects of load, method of volume equating, duration of intervention, and training status.\nRESULTS: The best fit models for both strength and muscle hypertrophy outcomes demonstrated modest quality of overall fit. In all of the best-fit models for strength, the confidence intervals of the marginal slopes for estimated RIR contained a null point estimate, indicating a negligible relationship with strength gains. However, in all of the best-fit models for muscle hypertrophy, the marginal slopes for estimated RIR were negative and their confidence intervals did not contain a null point estimate, indicating that changes in muscle size increased as sets were terminated closer to failure.\nCONCLUSIONS: The dose-response relationship between proximity to failure and strength gain appears to differ from the relationship with muscle hypertrophy, with only the latter being meaningfully influenced by RIR. Strength gains were similar across a wide range of RIR, while muscle hypertrophy improves as sets are terminated closer to failure. Considering the RIR estimation procedures used, however, the exact relationship between RIR and muscle hypertrophy and strength remains unclear. Researchers and practitioners should be aware that optimal proximity to failure may differ between strength and muscle hypertrophy outcomes, but caution is warranted when interpreting the present analysis due to its exploratory nature. Future studies deliberately designed to explore the continuous nature of the dose-response effects of proximity to failure in large samples should be considered.",
+      "temas": [
+        "hipertrofia",
+        "fuerza",
+        "volumen",
+        "cargas",
+        "proximidad-al-fallo"
+      ],
+      "mesh": [
+        "Humans",
+        "Hypertrophy",
+        "Muscle Strength",
+        "Muscle, Skeletal",
+        "Regression Analysis",
+        "Resistance Training",
+        "Skeletal Muscle Enlargement"
+      ],
+      "puntaje": 40,
+      "retractado": false,
+      "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/38970765/",
+      "url_doi": "https://doi.org/10.1007/s40279-024-02069-2",
+      "landmark": true
+    },
+    {
+      "pmid": "39205815",
+      "doi": "10.3389/fspor.2024.1429789",
+      "slug": "give-it-a-rest-a-systematic-review-with-bayesian-meta-analysis-on-the-2024",
+      "titulo": "Give it a rest: a systematic review with Bayesian meta-analysis on the effect of inter-set rest interval duration on muscle hypertrophy.",
+      "autores": [
+        "Alec Singer",
+        "Milo Wolf",
+        "Leonardo Generoso",
+        "Elizabeth Arias",
+        "Kenneth Delcastillo",
+        "Edwin Echevarria",
+        "Amaris Martinez",
+        "Patroklos Androulakis Korakakis",
+        "Martin C Refalo",
+        "Paul A Swinton",
+        "Brad J Schoenfeld"
+      ],
+      "revista": "Frontiers in sports and active living",
+      "anio": 2024,
+      "tipos": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "abstract": "We systematically searched the literature for studies with a randomized design that compared different inter-set rest interval durations for estimates of pre-/post-study changes in lean/muscle mass in healthy adults while controlling all other training variables. Bayesian meta-analyses on non-controlled effect sizes using hierarchical models of all 19 measurements (thigh: 10; arm: 6; whole body: 3) from 9 studies meeting inclusion criteria analyses showed substantial overlap of standardized mean differences across the different inter-set rest periods [binary: short: 0.48 (95%CrI: 0.19-0.81), longer: 0.56 (95%CrI: 0.24-0.86); Four categories: short: 0.47 (95%CrI: 0.19-0.80), intermediate: 0.65 (95%CrI: 0.18-1.1), long: 0.55 (95%CrI: 0.15-0.90), very long: 0.50 (95%CrI: 0.14-0.89)], with substantial heterogeneity in results. Univariate and multivariate pairwise meta-analyses of controlled binary (short vs. longer) effect sizes showed similar results for the arm and thigh with central estimates tending to favor longer rest periods [arm: 0.13 (95%CrI: -0.27 to 0.51); thigh: 0.17 (95%CrI: -0.13 to 0.43)]. In contrast, central estimates closer to zero but marginally favoring shorter rest periods were estimated for the whole body [whole body: -0.08 (95%CrI: -0.45 to 0.29)]. Subanalysis of set end-point data indicated that training to failure or stopping short of failure did not meaningfully influence the interaction between rest interval duration and muscle hypertrophy. In conclusion, results suggest a small hypertrophic benefit to employing inter-set rest interval durations >60 s, perhaps mediated by reductions in volume load. However, our analysis did not detect appreciable differences in hypertrophy when resting >90 s between sets, consistent with evidence that detrimental effects on volume load tend to plateau beyond this time-frame. Systematic Review Registration: OSF, https://doi.org/10.17605/OSF.IO/YWEVC.",
+      "temas": [
+        "hipertrofia",
+        "cargas",
+        "proximidad-al-fallo",
+        "descanso"
+      ],
+      "mesh": [],
+      "puntaje": 35,
+      "retractado": false,
+      "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/39205815/",
+      "url_doi": "https://doi.org/10.3389/fspor.2024.1429789",
+      "landmark": true
+    },
+    {
+      "pmid": "36334240",
+      "doi": "10.1007/s40279-022-01784-y",
+      "slug": "influence-of-resistance-training-proximity-to-failure-on-skeletal-musc-2023",
+      "titulo": "Influence of Resistance Training Proximity-to-Failure on Skeletal Muscle Hypertrophy: A Systematic Review with Meta-analysis.",
+      "autores": [
+        "Martin C Refalo",
+        "Eric R Helms",
+        "Eric T Trexler",
+        "D Lee Hamilton",
+        "Jackson J Fyfe"
+      ],
+      "revista": "Sports medicine (Auckland, N.Z.)",
+      "anio": 2023,
+      "tipos": [
+        "Meta-Analysis",
+        "Systematic Review",
+        "Journal Article"
+      ],
+      "abstract": "BACKGROUND AND OBJECTIVE: This systematic review with meta-analysis investigated the influence of resistance training proximity-to-failure on muscle hypertrophy.\nMETHODS: Literature searches in the PubMed, SCOPUS and SPORTDiscus databases identified a total of 15 studies that measured muscle hypertrophy (in healthy adults of any age and resistance training experience) and compared resistance training performed to: (A) momentary muscular failure versus non-failure; (B) set failure (defined as anything other than momentary muscular failure) versus non-failure; or (C) different velocity loss thresholds.\nRESULTS: There was a trivial advantage for resistance training performed to set failure versus non-failure for muscle hypertrophy in studies applying any definition of set failure [effect size=0.19 (95% confidence interval 0.00, 0.37), p=0.045], with no moderating effect of volume load (p=0.884) or relative load (p=0.525). Given the variability in set failure definitions applied across studies, sub-group analyses were conducted and found no advantage for either resistance training performed to momentary muscular failure versus non-failure for muscle hypertrophy [effect size=0.12 (95% confidence interval -0.13, 0.37), p=0.343], or for resistance training performed to high (>25%) versus moderate (20-25%) velocity loss thresholds [effect size=0.08 (95% confidence interval -0.16, 0.32), p=0.529].\nCONCLUSION: Overall, our main findings suggest that (i) there is no evidence to support that resistance training performed to momentary muscular failure is superior to non-failure resistance training for muscle hypertrophy and (ii) higher velocity loss thresholds, and theoretically closer proximities-to-failure do not always elicit greater muscle hypertrophy. As such, these results provide evidence for a potential non-linear relationship between proximity-to-failure and muscle hypertrophy.",
+      "temas": [
+        "hipertrofia",
+        "cargas",
+        "proximidad-al-fallo"
+      ],
+      "mesh": [
+        "Humans",
+        "Muscle, Skeletal",
+        "Resistance Training",
+        "Muscle Strength",
+        "Hypertrophy"
+      ],
+      "puntaje": 40,
+      "retractado": false,
+      "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/36334240/",
+      "url_doi": "https://doi.org/10.1007/s40279-022-01784-y",
+      "landmark": true
+    },
+    {
+      "pmid": "36662126",
+      "doi": "10.1519/JSC.0000000000004415",
+      "slug": "which-roms-lead-to-rome-a-systematic-review-of-the-effects-of-range-of-2023",
+      "titulo": "Which ROMs Lead to Rome? A Systematic Review of the Effects of Range of Motion on Muscle Hypertrophy.",
+      "autores": [
+        "Witalo Kassiano",
+        "Bruna Costa",
+        "João Pedro Nunes",
+        "Alex S Ribeiro",
+        "Brad J Schoenfeld",
+        "Edilson S Cyrino"
+      ],
+      "revista": "Journal of strength and conditioning research",
+      "anio": 2023,
+      "tipos": [
+        "Systematic Review",
+        "Journal Article"
+      ],
+      "abstract": "Kassiano, W, Costa, B, Nunes, JP, Ribeiro, AS, Schoenfeld, BJ, and Cyrino, ES. Which ROMs lead to Rome? a systematic review of the effects of range of motion on muscle hypertrophy. J Strength Cond Res 37(5): 1135-1144, 2022-Resistance exercise range of motion (ROM) influences muscular adaptations. However, there are no consistent practical guidelines about the optimal ROM for maximizing muscle hypertrophy. The objective of this article was to systematically review the literature for studies that compared the effects of full ROM (fROM) and partial ROM (pROM) on muscle hypertrophy. PubMed/MEDLINE, Scopus, and Web of Science databases were searched to identify articles from the earliest record up to and including April 2022. We calculated the effect size (ES) scores of the variables of interest. Eleven studies were included in the review. Full ROM and pROM performed in the initial part of the ROM elicited greater muscle hypertrophy of the rectus femoris, vastus lateralis, biceps brachii, and brachialis distal sites (between-groups ES: 0.20-0.90) than pROM performed in the final part of the ROM. fROM elicited greater muscle growth on the gluteus maximus and adductors than pROM in the final part of the ROM (between-groups ES: 0.24-0.25). Initial pROM produced more favorable proximal rectus femoris hypertrophy than fROM (between-groups ES: 0.35-0.38). pROM in the middle part of the ROM elicited greater triceps brachii hypertrophy than fROM (between-group ES: 1.21). In conclusion, evidence suggests that when training at a longer muscle length-through either pROM or fROM-some muscles, such as quadriceps femoris, biceps brachii, and triceps brachii, tend to experience optimal growth. Thus, the use pROM in the initial part of the excursion in combination with fROM training should be considered when prescribing hypertrophy-oriented resistance training programs.",
+      "temas": [
+        "hipertrofia",
+        "fuerza",
+        "rango-de-movimiento"
+      ],
+      "mesh": [
+        "Humans",
+        "Muscle Strength",
+        "Rome",
+        "Muscle, Skeletal",
+        "Quadriceps Muscle",
+        "Range of Motion, Articular",
+        "Resistance Training",
+        "Hypertrophy"
+      ],
+      "puntaje": 35,
+      "retractado": false,
+      "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/36662126/",
+      "url_doi": "https://doi.org/10.1519/JSC.0000000000004415",
+      "landmark": true
+    },
+    {
+      "pmid": "37414459",
+      "doi": "10.1136/bjsports-2023-106807",
+      "slug": "resistance-training-prescription-for-muscle-strength-and-hypertrophy-i-2023",
+      "titulo": "Resistance training prescription for muscle strength and hypertrophy in healthy adults: a systematic review and Bayesian network meta-analysis.",
+      "autores": [
+        "Brad S Currier",
+        "Jonathan C Mcleod",
+        "Laura Banfield",
+        "Joseph Beyene",
+        "Nicky J Welton",
+        "Alysha C D'Souza",
+        "Joshua A J Keogh",
+        "Lydia Lin",
+        "Giulia Coletta",
+        "Antony Yang",
+        "Lauren Colenso-Semple",
+        "Kyle J Lau",
+        "Alexandria Verboom",
+        "Stuart M Phillips"
+      ],
+      "revista": "British journal of sports medicine",
+      "anio": 2023,
+      "tipos": [
+        "Systematic Review",
+        "Journal Article",
+        "Network Meta-Analysis"
+      ],
+      "abstract": "OBJECTIVE: To determine how distinct combinations of resistance training prescription (RTx) variables (load, sets and frequency) affect muscle strength and hypertrophy.\nDATA SOURCES: MEDLINE, Embase, Emcare, SPORTDiscus, CINAHL, and Web of Science were searched until February 2022.\nELIGIBILITY CRITERIA: Randomised trials that included healthy adults, compared at least 2 predefined conditions (non-exercise control (CTRL) and 12 RTx, differentiated by load, sets and/or weekly frequency), and reported muscle strength and/or hypertrophy were included.\nANALYSES: Systematic review and Bayesian network meta-analysis methodology was used to compare RTxs and CTRL. Surface under the cumulative ranking curve values were used to rank conditions. Confidence was assessed with threshold analysis.\nRESULTS: The strength network included 178 studies (n=5097; women=45%). The hypertrophy network included 119 studies (n=3364; women=47%). All RTxs were superior to CTRL for muscle strength and hypertrophy. Higher-load (>80% of single repetition maximum) prescriptions maximised strength gains, and all prescriptions comparably promoted muscle hypertrophy. While the calculated effects of many prescriptions were similar, higher-load, multiset, thrice-weekly training (standardised mean difference (95% credible interval); 1.60 (1.38 to 1.82) vs CTRL) was the highest-ranked RTx for strength, and higher-load, multiset, twice-weekly training (0.66 (0.47 to 0.85) vs CTRL) was the highest-ranked RTx for hypertrophy. Threshold analysis demonstrated these results were extremely robust.\nCONCLUSION: All RTx promoted strength and hypertrophy compared with no exercise. The highest-ranked prescriptions for strength involved higher loads, whereas the highest-ranked prescriptions for hypertrophy included multiple sets.\nPROSPERO REGISTRATION NUMBER: CRD42021259663 and CRD42021258902.",
+      "temas": [
+        "hipertrofia",
+        "fuerza",
+        "frecuencia",
+        "cargas"
+      ],
+      "mesh": [
+        "Humans",
+        "Adult",
+        "Female",
+        "Resistance Training",
+        "Bayes Theorem",
+        "Muscle, Skeletal",
+        "Muscle Strength",
+        "Hypertrophy",
+        "Prescriptions"
+      ],
+      "puntaje": 35,
+      "retractado": false,
+      "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/37414459/",
+      "url_doi": "https://doi.org/10.1136/bjsports-2023-106807",
+      "landmark": true
+    },
+    {
+      "pmid": "35291645",
+      "doi": "10.2478/hukin-2022-0017",
+      "slug": "a-systematic-review-of-the-effects-of-different-resistance-training-vo-2022",
+      "titulo": "A Systematic Review of The Effects of Different Resistance Training Volumes on Muscle Hypertrophy.",
+      "autores": [
+        "Eneko Baz-Valle",
+        "Carlos Balsalobre-Fernández",
+        "Carlos Alix-Fages",
+        "Jordan Santos-Concejero"
+      ],
+      "revista": "Journal of human kinetics",
+      "anio": 2022,
+      "tipos": [
+        "Journal Article"
+      ],
+      "abstract": "The main goal of this study was to compare responses to moderate and high training volumes aimed at inducing muscle hypertrophy. A literature search on 3 databases (Pubmed, Scopus and Chocrane Library) was conducted in January 2021. After analyzing 2083 resultant articles, studies were included if they met the following inclusion criteria: a) studies were randomized controlled trials (with the number of sets explicitly reported), b) interventions lasted at least six weeks, c) participants had a minimum of one year of resistance training experience, d) participants' age ranged from 18 to 35 years, e) studies reported direct measurements of muscle thickness and/or the cross-sectional area, and f) studies were published in peer-review journals. Seven studies met the inclusion criteria and were included in the qualitative analysis, whereas just six were included in the quantitative analysis. All participants were divided into three groups: \"low\" (<12 weekly sets), \"moderate\" (12-20 weekly sets) and \"high\" volume (>20 weekly sets). According to the results of this meta-analysis, there were no differences between moderate and high training volume responses for the quadriceps (p = 0.19) and the biceps brachii (p = 0.59). However, it appears that a high training volume is better to induce muscle mass gains in the triceps brachii (p = 0.01). According to the results of this review, a range of 12-20 weekly sets per muscle group may be an optimum standard recommendation for increasing muscle hypertrophy in young, trained men.",
+      "temas": [
+        "hipertrofia",
+        "volumen"
+      ],
+      "mesh": [],
+      "puntaje": 5,
+      "retractado": false,
+      "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/35291645/",
+      "url_doi": "https://doi.org/10.2478/hukin-2022-0017",
+      "landmark": true
+    },
+    {
+      "pmid": "30558493",
+      "doi": "10.1080/02640414.2018.1555906",
+      "slug": "how-many-times-per-week-should-a-muscle-be-trained-to-maximize-muscle-2019",
+      "titulo": "How many times per week should a muscle be trained to maximize muscle hypertrophy? A systematic review and meta-analysis of studies examining the effects of resistance training frequency.",
+      "autores": [
+        "Brad Jon Schoenfeld",
+        "Jozo Grgic",
+        "James Krieger"
+      ],
+      "revista": "Journal of sports sciences",
+      "anio": 2019,
+      "tipos": [
+        "Journal Article",
+        "Meta-Analysis",
+        "Systematic Review"
+      ],
+      "abstract": "Training frequency is considered an important variable in the hypertrophic response to regimented resistance exercise. The purpose of this paper was to conduct a systematic review and meta-analysis of experimental studies designed to investigate the effects of weekly training frequency on hypertrophic adaptations. Following a systematic search of PubMed/MEDLINE, Scoups, and SPORTDiscus databases, a total of 25 studies were deemed to meet inclusion criteria. Results showed no significant difference between higher and lower frequency on a volume-equated basis. Moreover, no significant differences were seen between frequencies of training across all categories when taking into account direct measures of growth, in those considered resistance-trained, and when segmenting into training for the upper body and lower body. Meta-regression analysis of non-volume-equated studies showed a significant effect favoring higher frequencies, although the overall difference in magnitude of effect between frequencies of 1 and 3+ days per week was modest. In conclusion, there is strong evidence that resistance training frequency does not significantly or meaningfully impact muscle hypertrophy when volume is equated. Thus, for a given training volume, individuals can choose a weekly frequency per muscle groups based on personal preference.",
+      "temas": [
+        "hipertrofia",
+        "volumen",
+        "frecuencia"
+      ],
+      "mesh": [
+        "Adaptation, Physiological",
+        "Humans",
+        "Lower Extremity",
+        "Muscle Strength",
+        "Muscle, Skeletal",
+        "Resistance Training",
+        "Time Factors",
+        "Upper Extremity"
+      ],
+      "puntaje": 40,
+      "retractado": false,
+      "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/30558493/",
+      "url_doi": "https://doi.org/10.1080/02640414.2018.1555906",
+      "landmark": true
+    },
+    {
+      "pmid": "28698222",
+      "doi": "10.1136/bjsports-2017-097608",
+      "slug": "a-systematic-review-meta-analysis-and-meta-regression-of-the-effect-of-2018",
+      "titulo": "A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults.",
+      "autores": [
+        "Robert W Morton",
+        "Kevin T Murphy",
+        "Sean R McKellar",
+        "Brad J Schoenfeld",
+        "Menno Henselmans",
+        "Eric Helms",
+        "Alan A Aragon",
+        "Michaela C Devries",
+        "Laura Banfield",
+        "James W Krieger",
+        "Stuart M Phillips"
+      ],
+      "revista": "British journal of sports medicine",
+      "anio": 2018,
+      "tipos": [
+        "Journal Article",
+        "Meta-Analysis",
+        "Systematic Review"
+      ],
+      "abstract": "OBJECTIVE: We performed a systematic review, meta-analysis and meta-regression to determine if dietary protein supplementation augments resistance exercise training (RET)-induced gains in muscle mass and strength.\nDATA SOURCES: A systematic search of Medline, Embase, CINAHL and SportDiscus.\nELIGIBILITY CRITERIA: Only randomised controlled trials with RET ≥6 weeks in duration and dietary protein supplementation.\nDESIGN: Random-effects meta-analyses and meta-regressions with four a priori determined covariates. Two-phase break point analysis was used to determine the relationship between total protein intake and changes in fat-free mass (FFM).\nRESULTS: Data from 49 studies with 1863 participants showed that dietary protein supplementation significantly (all p<0.05) increased changes (means (95% CI)) in: strength-one-repetition-maximum (2.49 kg (0.64, 4.33)), FFM (0.30 kg (0.09, 0.52)) and muscle size-muscle fibre cross-sectional area (CSA; 310 µm2 (51, 570)) and mid-femur CSA (7.2 mm2 (0.20, 14.30)) during periods of prolonged RET. The impact of protein supplementation on gains in FFM was reduced with increasing age (-0.01 kg (-0.02,-0.00), p=0.002) and was more effective in resistance-trained individuals (0.75 kg (0.09, 1.40), p=0.03). Protein supplementation beyond total protein intakes of 1.62 g/kg/day resulted in no further RET-induced gains in FFM.\nSUMMARY/CONCLUSION: Dietary protein supplementation significantly enhanced changes in muscle strength and size during prolonged RET in healthy adults. Increasing age reduces and training experience increases the efficacy of protein supplementation during RET. With protein supplementation, protein intakes at amounts greater than ~1.6 g/kg/day do not further contribute RET-induced gains in FFM.",
+      "temas": [
+        "hipertrofia",
+        "fuerza"
+      ],
+      "mesh": [
+        "Adult",
+        "Dietary Proteins",
+        "Dietary Supplements",
+        "Humans",
+        "Muscle Strength",
+        "Muscle, Skeletal",
+        "Randomized Controlled Trials as Topic",
+        "Regression Analysis",
+        "Resistance Training"
+      ],
+      "puntaje": 40,
+      "retractado": false,
+      "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/28698222/",
+      "url_doi": "https://doi.org/10.1136/bjsports-2017-097608",
+      "landmark": true
+    },
+    {
+      "pmid": "28933024",
+      "doi": "10.1007/s40279-017-0788-x",
+      "slug": "effects-of-rest-interval-duration-in-resistance-training-on-measures-o-2018",
+      "titulo": "Effects of Rest Interval Duration in Resistance Training on Measures of Muscular Strength: A Systematic Review.",
+      "autores": [
+        "Jozo Grgic",
+        "Brad J Schoenfeld",
+        "Mislav Skrepnik",
+        "Timothy B Davies",
+        "Pavle Mikulic"
+      ],
+      "revista": "Sports medicine (Auckland, N.Z.)",
+      "anio": 2018,
+      "tipos": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "abstract": "BACKGROUND: Rest interval (RI) duration is an important resistance-training variable underlying gain in muscular strength. Recommendations for optimal RI duration for gains in muscular strength are largely inferred from studies examining the acute resistance training effects, and the generalizability of such findings to chronic adaptations is uncertain.\nOBJECTIVE: The goals of this systematic literature review are: (i) to aggregate findings and interpret the studies that assessed chronic muscular strength adaptations to resistance training interventions involving different RI durations, and (ii) to provide evidence-based recommendations for exercise practitioners and athletes.\nMETHODS: The review was performed according to the PRISMA guidelines with a literature search encompassing five databases. Methodological quality of the studies was evaluated using a modified version of the Downs and Black checklist.\nRESULTS: Twenty-three studies comprising a total of 491 participants (413 males and 78 females) were found to meet the inclusion criteria. All studies were classified as being of good to moderate methodological quality; none of the studies were of poor methodological quality.\nCONCLUSION: The current literature shows that robust gains in muscular strength can be achieved even with short RIs (< 60 s). However, it seems that longer duration RIs (> 2 min) are required to maximize strength gains in resistance-trained individuals. With regard to untrained individuals, it seems that short to moderate RIs (60-120 s) are sufficient for maximizing muscular strength gains.",
+      "temas": [
+        "fuerza",
+        "descanso"
+      ],
+      "mesh": [
+        "Adaptation, Physiological",
+        "Athletic Performance",
+        "Exercise",
+        "Female",
+        "Humans",
+        "Male",
+        "Muscle Strength",
+        "Physical Endurance",
+        "Resistance Training",
+        "Rest"
+      ],
+      "puntaje": 35,
+      "retractado": false,
+      "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/28933024/",
+      "url_doi": "https://doi.org/10.1007/s40279-017-0788-x",
+      "landmark": true
+    },
+    {
+      "pmid": "27433992",
+      "doi": "10.1080/02640414.2016.1210197",
+      "slug": "dose-response-relationship-between-weekly-resistance-training-volume-a-2017",
+      "titulo": "Dose-response relationship between weekly resistance training volume and increases in muscle mass: A systematic review and meta-analysis.",
+      "autores": [
+        "Brad J Schoenfeld",
+        "Dan Ogborn",
+        "James W Krieger"
+      ],
+      "revista": "Journal of sports sciences",
+      "anio": 2017,
+      "tipos": [
+        "Journal Article",
+        "Meta-Analysis",
+        "Systematic Review"
+      ],
+      "abstract": "The purpose of this paper was to systematically review the current literature and elucidate the effects of total weekly resistance training (RT) volume on changes in measures of muscle mass via meta-regression. The final analysis comprised 34 treatment groups from 15 studies. Outcomes for weekly sets as a continuous variable showed a significant effect of volume on changes in muscle size (P = 0.002). Each additional set was associated with an increase in effect size (ES) of 0.023 corresponding to an increase in the percentage gain by 0.37%. Outcomes for weekly sets categorised as lower or higher within each study showed a significant effect of volume on changes in muscle size (P = 0.03); the ES difference between higher and lower volumes was 0.241, which equated to a percentage gain difference of 3.9%. Outcomes for weekly sets as a three-level categorical variable (<5, 5-9 and 10+ per muscle) showed a trend for an effect of weekly sets (P = 0.074). The findings indicate a graded dose-response relationship whereby increases in RT volume produce greater gains in muscle hypertrophy.",
+      "temas": [
+        "hipertrofia",
+        "volumen"
+      ],
+      "mesh": [
+        "Humans",
+        "Muscle Strength",
+        "Muscle, Skeletal",
+        "Resistance Training",
+        "Time Factors"
+      ],
+      "puntaje": 40,
+      "retractado": false,
+      "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/27433992/",
+      "url_doi": "https://doi.org/10.1080/02640414.2016.1210197",
+      "landmark": true
+    },
+    {
+      "pmid": "28834797",
+      "doi": "10.1519/JSC.0000000000002200",
+      "slug": "strength-and-hypertrophy-adaptations-between-low-vs-high-load-resistan-2017",
+      "titulo": "Strength and Hypertrophy Adaptations Between Low- vs. High-Load Resistance Training: A Systematic Review and Meta-analysis.",
+      "autores": [
+        "Brad J Schoenfeld",
+        "Jozo Grgic",
+        "Dan Ogborn",
+        "James W Krieger"
+      ],
+      "revista": "Journal of strength and conditioning research",
+      "anio": 2017,
+      "tipos": [
+        "Journal Article",
+        "Meta-Analysis",
+        "Systematic Review"
+      ],
+      "abstract": "Schoenfeld, BJ, Grgic, J, Ogborn, D, and Krieger, JW. Strength and hypertrophy adaptations between low- vs. high-load resistance training: a systematic review and meta-analysis. J Strength Cond Res 31(12): 3508-3523, 2017-The purpose of this article was to conduct a systematic review of the current body of literature and a meta-analysis to compare changes in strength and hypertrophy between low- vs. high-load resistance training protocols. Searches of PubMed/MEDLINE, Cochrane Library, and Scopus were conducted for studies that met the following criteria: (a) an experimental trial involving both low-load training [≤60% 1 repetition maximum (1RM)] and high-load training (>60% 1RM); (b) with all sets in the training protocols being performed to momentary muscular failure; (c) at least one method of estimating changes in muscle mass or dynamic, isometric, or isokinetic strength was used; (d) the training protocol lasted for a minimum of 6 weeks; (e) the study involved participants with no known medical conditions or injuries impairing training capacity. A total of 21 studies were ultimately included for analysis. Gains in 1RM strength were significantly greater in favor of high- vs. low-load training, whereas no significant differences were found for isometric strength between conditions. Changes in measures of muscle hypertrophy were similar between conditions. The findings indicate that maximal strength benefits are obtained from the use of heavy loads while muscle hypertrophy can be equally achieved across a spectrum of loading ranges.",
+      "temas": [
+        "hipertrofia",
+        "fuerza",
+        "cargas",
+        "proximidad-al-fallo"
+      ],
+      "mesh": [
+        "Adaptation, Physiological",
+        "Humans",
+        "Hypertrophy",
+        "Muscle Strength",
+        "Muscle, Skeletal",
+        "Resistance Training"
+      ],
+      "puntaje": 40,
+      "retractado": false,
+      "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/28834797/",
+      "url_doi": "https://doi.org/10.1519/JSC.0000000000002200",
+      "landmark": true
+    },
+    {
+      "pmid": "28755103",
+      "doi": "10.1007/s40279-017-0762-7",
+      "slug": "the-effect-of-weekly-set-volume-on-strength-gain-a-meta-analysis-2017",
+      "titulo": "The Effect of Weekly Set Volume on Strength Gain: A Meta-Analysis.",
+      "autores": [
+        "Grant W Ralston",
+        "Lon Kilgore",
+        "Frank B Wyatt",
+        "Julien S Baker"
+      ],
+      "revista": "Sports medicine (Auckland, N.Z.)",
+      "anio": 2017,
+      "tipos": [
+        "Journal Article",
+        "Meta-Analysis",
+        "Review"
+      ],
+      "abstract": "BACKGROUND: Strength training set organisation and its relationship to the development of muscular strength have yet to be clearly defined. Current meta-analytical research suggests that different population groups have distinctive muscular adaptations, primarily due to the prescription of the strength training set dose.\nOBJECTIVES: We conducted a meta-analysis with restrictive inclusion criteria and examined the potential effects of low (LWS), medium (MWS) or high weekly set (HWS) strength training on muscular strength per exercise. Secondly, we examined strength gain variations when performing multi-joint or isolation exercises, and probed for a potential relationship between weekly set number and stage of subjects' training (trained versus untrained).\nMETHODS: Computerised searches were performed on PubMed, MEDLINE, SWETSWISE, EMBASE and SPORTDiscus™ using the terms 'strength training', 'resistance training', 'single sets', 'multiple sets' and 'volume'. As of September 2016, 6962 potentially relevant studies were identified. After review, nine studies were deemed eligible per pre-set inclusion criteria. Primary data were pooled using a random-effect model. Outcomes for strength gain, strength gain with multi-joint and isolation exercise were analysed for main effects. Sensitivity analyses were calculated for several subgroups by separating the data set and by calculation of separate analyses for each subgroup. Heterogeneity between studies was assessed using the Cochran Q and I 2 statistics.\nRESULTS: Pre- versus post-training strength analysis comprised 61 treatment groups from nine studies. For combined multi-joint and isolation exercises, pre- versus post- training strength gains were greater with HWS compared with LWS [mean effect size (ES) 0.18; 95% CI 0.06-0.30; p = 0.003]. The mean ES for LWS was 0.82 (95% CI 0.47-1.17). The mean ES for HWS was 1.01 (95% CI 0.70-1.32). Separate analysis of the effects of pre- versus post-training strength for LWS or MWS observed marginally greater strength gains with MWS compared with LWS (ES 0.15; 95% CI 0.01-0.30; p = 0.04). The mean ES for LWS was 0.83 (95% CI 0.53-1.13). The mean ES for MWS was 0.98 (95% CI 0.62-1.34). For multi-joint exercises, greater strength gains were observed with HWS compared with LWS (ES 0.18; 95% CI 0.01-0.34; p = 0.04). The mean ES for LWS was 0.81 (95% CI 0.65-0.97). The mean ES for HWS was 1.00 (95% CI 0.77-1.23). For isolation exercises, greater strength gains were observed with HWS compared with LWS (ES 0.23; 95% CI 0.06-0.40; p = 0.008). The mean ES for LWS was 0.95 (95% CI 0.30-1.60). The mean ES for HWS was 1.10 (95% CI 0.26-1.94). For multi-joint and isolation exercise-specific one repetition maximum (1 RM), marginally greater strength gains were observed with HWS compared with LWS (ES 0.14; 95% CI -0.01 to 0.29; p = 0.06). The mean ES for LWS was 0.80 (95% CI 0.47-1.13). The mean ES for HWS was 0.97 (95% CI 0.68-1.26).\nCONCLUSION: This meta-analysis presents additional evidence regarding a graded dose-response relationship between weekly sets performed and strength gain. The use of MWS and HWS was more effective than LWS, with LWS producing the smallest pre- to post-training strength difference. For novice and intermediate male trainees, the findings suggest that LWSs do not lead to strength gains compared with MWS or HWS training. For those trainees in the middle ground, not a novice and not advanced, the existing data provide a relationship between weekly sets and strength gain as set configurations produced different pre- to post-training strength increases. For well trained individuals, the use of either MWS or HWS may be an appropriate dose to produce strength gains.",
+      "temas": [
+        "fuerza",
+        "volumen"
+      ],
+      "mesh": [
+        "Adolescent",
+        "Adult",
+        "Exercise",
+        "Hamstring Muscles",
+        "Humans",
+        "Male",
+        "Middle Aged",
+        "Muscle Strength",
+        "Muscle, Skeletal",
+        "Resistance Training",
+        "Young Adult"
+      ],
+      "puntaje": 40,
+      "retractado": false,
+      "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/28755103/",
+      "url_doi": "https://doi.org/10.1007/s40279-017-0762-7",
+      "landmark": true
+    },
+    {
+      "pmid": "42223147",
+      "doi": "10.1519/JPT.0000000000000500",
+      "slug": "effects-of-an-intervention-for-improving-toe-pressure-strength-on-the",
+      "titulo": "Effects of an Intervention for Improving Toe Pressure Strength on the Physical Function of Older Adults Requiring Long-Term Care: A Double-Blind Randomized Controlled Trial.",
+      "autores": [
+        "Kamasaki Taishiro",
+        "Otao Hiroshi",
+        "Hachiya Mizuki",
+        "Maruta Michio",
+        "Shimokihara Suguru",
+        "Maeda Noriaki",
+        "Komiya Makoto",
+        "Ochishi Kohei",
+        "Kumamaru Hironobu",
+        "Tabira Takayuki"
+      ],
+      "revista": "Journal of geriatric physical therapy (2001)",
+      "anio": null,
+      "tipos": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "abstract": "BACKGROUND AND PURPOSE: Toe pressure strength measured in the standing position has been shown to contribute more to health promotion and disease prevention in older adults than conventional toe grip strength. Toe pressure strength in the standing position was associated with standing ability and walking speed. However, it remains unclear whether interventions designed to improve toe pressure strength in the standing position (ie, assessed while standing) increase muscle strength and improve physical function. This study aimed to examine the effects of interventions on toe pressure strength in the standing position among community-dwelling older adults participating in a day program.\nMETHODS: This double-blind randomized controlled trial was conducted among community-dwelling older adults participating in a day program. The 40 participants selected for analysis were randomly divided into a control group (n = 20) and an intervention group (n = 20). The control group received standard rehabilitation, whereas the intervention group received standard rehabilitation plus toe pressure strength training (5 seconds × 10 repetitions for 3 sets over 12 weeks). Two-way repeated-measures analysis of variance was conducted to compare changes in variables after the intervention between groups.\nRESULTS AND DISCUSSION: 18 participants in each group completed the intervention and were included in the final analysis (control: 82 ± 6 years, 67% female; intervention: 85 ± 5 years, 61% female). A significant interaction was observed between toe pressure strength in the standing position and maximum walking speed. The post hoc tests showed no significant differences in any of the variables at baseline between the groups. Conversely, significant differences only in toe pressure strength in the standing position and maximum walking speed was observed between the groups after 12 weeks.\nCONCLUSIONS: Toe pressure strength training improved toe pressure strength in the standing position and maximum walking speed. This has been the first study to clarify the effects of toe pressure strength training, with our results highlighting its importance in the community-dwelling older adults.",
+      "temas": [
+        "fuerza"
+      ],
+      "mesh": [
+        "Humans",
+        "Female",
+        "Double-Blind Method",
+        "Male",
+        "Toes",
+        "Muscle Strength",
+        "Aged",
+        "Aged, 80 and over",
+        "Long-Term Care",
+        "Standing Position",
+        "Resistance Training",
+        "Independent Living"
+      ],
+      "puntaje": 25,
+      "retractado": false,
+      "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42223147/",
+      "url_doi": "https://doi.org/10.1519/JPT.0000000000000500",
+      "landmark": false
     }
   ]
 }

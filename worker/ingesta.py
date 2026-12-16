@@ -233,6 +233,7 @@ def main() -> None:
     estudios = [parsear(art) for art in raiz.findall("PubmedArticle")]
 
     semillas = set(config.get("semilla_pmids", []))
+    landmarks = set(config.get("landmark_pmids", []))
     estudios = [e for e in estudios
                 if e["pmid"] in semillas or es_relevante(e["titulo"], e["abstract"], e["tipos"])]
 
@@ -257,6 +258,8 @@ def main() -> None:
     # actualización (las semillas siempre se conservan).
     fusion = [e for e in fusion
               if e["pmid"] in semillas or es_relevante(e["titulo"], e["abstract"], e["tipos"])]
+    for e in fusion:
+        e["landmark"] = e["pmid"] in landmarks
 
     salida = {
         "generado_en": datetime.now(timezone.utc).isoformat(),

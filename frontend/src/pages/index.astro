@@ -14,6 +14,7 @@ const conteo = new Map();
 for (const e of estudios) for (const t of e.temas) conteo.set(t, (conteo.get(t) ?? 0) + 1);
 const temas = [...conteo.entries()].sort((a, b) => b[1] - a[1]);
 const altoRespaldo = estudios.filter((e) => e.puntaje >= 35).length;
+const landmarks = estudios.filter((e) => e.landmark).sort((a, b) => (b.anio ?? 0) - (a.anio ?? 0));
 const nivelDestacado = destacado ? nivelRespaldo(destacado.puntaje) : null;
 ---
 <Layout>
@@ -51,6 +52,24 @@ const nivelDestacado = destacado ? nivelRespaldo(destacado.puntaje) : null;
         <a class="ver-ficha" href={`/estudios/${destacado.slug}/`}>Ver ficha completa <Icon nombre="flecha" tamano={15} /></a>
       </div>
     </article>
+  )}
+
+
+  {landmarks.length > 0 && (
+    <>
+      <h2 class="seccion-titulo"><Icon nombre="estrella" tamano={22} /> Estudios landmark</h2>
+      <p>Los metaanálisis de referencia que dan el panorama completo, no solo lo reciente: volumen, frecuencia, cargas, fallo, descanso, proteína y rango de movimiento.</p>
+      <div class="rejilla">
+        {landmarks.map((e) => (
+          <article class="tarjeta tema-tarjeta">
+            <span class="sello"><Icon nombre="estrella" tamano={13} /> Landmark · {e.anio}</span>
+            <h3><a href={`/estudios/${e.slug}/`}>{e.titulo}</a></h3>
+            <p>{e.revista} · Respaldo {e.puntaje}/40</p>
+            <div class="estudio-pie"><span class="pmid">PMID {e.pmid}</span><a class="ver-ficha" href={`/estudios/${e.slug}/`}>Ver ficha <Icon nombre="flecha" tamano={15} /></a></div>
+          </article>
+        ))}
+      </div>
+    </>
   )}
 
   <h2 class="seccion-titulo"><Icon nombre="capas" tamano={22} /> Explorar por tema</h2>
